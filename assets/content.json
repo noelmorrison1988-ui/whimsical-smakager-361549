@@ -1,0 +1,506 @@
+[
+  {
+    "id": "focus",
+    "topic": "Productivity",
+    "title": "Protect your attention",
+    "subtitle": "Less noise. More meaningful work.",
+    "symbol": "◎",
+    "style": 0,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "focus-1",
+        "title": "Attention has a switching cost",
+        "text": "Every time you leave a demanding task to check a message, you must rebuild the context when you return. A busy day can therefore contain very little uninterrupted thinking. Protect a short focus window and give it one clear outcome.",
+        "action": "Close your inbox for 20 minutes and write down the single result you want before you begin."
+      },
+      {
+        "id": "focus-2",
+        "title": "Decide what done means",
+        "text": "A vague task such as “work on the report” has no natural stopping point. Define a visible result: reconcile one account, draft one page or explain one variance. A clear finish makes it easier to start and easier to judge progress.",
+        "action": "Turn one task on your list into a sentence that starts with “Done means…”"
+      },
+      {
+        "id": "focus-3",
+        "title": "Make distraction inconvenient",
+        "text": "Willpower changes during the day. Your environment can carry some of the load: put your phone out of reach, close spare tabs and leave the materials for your next task ready. Small changes remove repeated decisions.",
+        "action": "Move your most distracting app away from your home screen before your next work session."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "You have 20 minutes for a difficult report. What best protects that time?",
+        "options": [
+          "Check every message immediately",
+          "Choose one outcome and silence interruptions",
+          "Open several unrelated tasks"
+        ],
+        "answer": 1,
+        "explanation": "One outcome and fewer interruptions reduce the need to rebuild context."
+      },
+      {
+        "question": "Which task has the clearest finish?",
+        "options": [
+          "Work on finances",
+          "Be more productive",
+          "Reconcile the March bank account"
+        ],
+        "answer": 2,
+        "explanation": "A defined deliverable creates a visible stopping point."
+      },
+      {
+        "question": "Why change your environment?",
+        "options": [
+          "It reduces repeated reliance on willpower",
+          "It guarantees perfect concentration",
+          "It removes the need to plan"
+        ],
+        "answer": 0,
+        "explanation": "Environmental changes make useful choices easier; they do not guarantee performance."
+      }
+    ]
+  },
+  {
+    "id": "cash",
+    "topic": "Money",
+    "title": "Profit is not cash",
+    "subtitle": "Understand what keeps a business moving.",
+    "symbol": "◈",
+    "style": 1,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "cash-1",
+        "title": "A sale and a payment are different events",
+        "text": "A business can record revenue before the customer pays. Meanwhile, wages and suppliers still need cash. Profit measures performance under accounting rules; available cash determines which payments can be made today.",
+        "action": "Pick an unpaid invoice and note both its invoice date and expected payment date."
+      },
+      {
+        "id": "cash-2",
+        "title": "Working capital ties money up",
+        "text": "Inventory and unpaid customer balances absorb cash. Supplier credit can temporarily reduce the pressure. Rapid growth can increase this funding gap because you may pay to deliver more before your customers pay you.",
+        "action": "List one practical way to collect sooner, hold less idle stock or agree clearer supplier terms."
+      },
+      {
+        "id": "cash-3",
+        "title": "Forecast the timing, not just the total",
+        "text": "A monthly total can hide a shortfall halfway through the month. A rolling cash forecast places expected receipts and payments in the periods when they are likely to happen. Update it when the facts change.",
+        "action": "Map next week’s expected receipts and essential payments by day."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A profitable company cannot pay wages today. Which explanation is plausible?",
+        "options": [
+          "Its customers have not yet paid",
+          "Profit always equals bank balance",
+          "Revenue never includes credit sales"
+        ],
+        "answer": 0,
+        "explanation": "Receivables can create a gap between recognised revenue and cash collected."
+      },
+      {
+        "question": "Which event typically releases cash tied up in working capital?",
+        "options": [
+          "Buying more slow-moving inventory",
+          "Collecting an overdue invoice",
+          "Offering every customer longer payment terms"
+        ],
+        "answer": 1,
+        "explanation": "Collection converts a receivable into cash."
+      },
+      {
+        "question": "Why forecast cash by week or day?",
+        "options": [
+          "To guarantee every customer pays",
+          "To replace accounting records",
+          "To reveal timing gaps hidden by monthly totals"
+        ],
+        "answer": 2,
+        "explanation": "Timing determines whether cash is available when an obligation falls due."
+      }
+    ]
+  },
+  {
+    "id": "habits",
+    "topic": "Habits",
+    "title": "Build a habit that survives Monday",
+    "subtitle": "Start small enough to repeat.",
+    "symbol": "↻",
+    "style": 2,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "habits-1",
+        "title": "Choose an action you can repeat",
+        "text": "An ambitious plan is useful only if it can survive an ordinary day. Start with a small, specific action attached to a clear cue. A five-minute walk after lunch is easier to execute than a promise to “get fit”.",
+        "action": "Choose a two-minute version of a habit you want to build."
+      },
+      {
+        "id": "habits-2",
+        "title": "Give the habit a place in your day",
+        "text": "A cue connects an existing moment to a new action: after you make coffee, open your learning app; after brushing your teeth, prepare tomorrow’s clothes. Pick a cue that already happens reliably.",
+        "action": "Complete this sentence: After I ___, I will ___."
+      },
+      {
+        "id": "habits-3",
+        "title": "Plan your return before you miss",
+        "text": "Missing once does not erase previous practice. Decide how you will restart after travel, fatigue or a busy day. A recovery plan turns a lapse into a manageable event rather than a reason to abandon the habit.",
+        "action": "Write a fallback action for your busiest day this week."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which habit is easiest to recognise and repeat?",
+        "options": [
+          "Read for two minutes after coffee",
+          "Become a better person",
+          "Always feel motivated"
+        ],
+        "answer": 0,
+        "explanation": "A specific action and cue reduce ambiguity."
+      },
+      {
+        "question": "What makes a useful cue?",
+        "options": [
+          "It happens only occasionally",
+          "It already happens reliably",
+          "It requires perfect motivation"
+        ],
+        "answer": 1,
+        "explanation": "A reliable existing event gives the new behaviour a predictable place."
+      },
+      {
+        "question": "You missed yesterday. What helps most?",
+        "options": [
+          "Abandon the goal",
+          "Double every future target",
+          "Return with your planned small action"
+        ],
+        "answer": 2,
+        "explanation": "A manageable restart supports consistency without treating one lapse as failure."
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "topic": "AI & Technology",
+    "title": "Automate the right problem",
+    "subtitle": "Start with the workflow, then choose the tool.",
+    "symbol": "✳",
+    "style": 3,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "ai-1",
+        "title": "Map the work before buying the tool",
+        "text": "Automation is easier when the inputs, decisions and outputs are clear. Describe the current process, including exceptions and approvals. Otherwise you may speed up a process whose errors and unnecessary steps are still intact.",
+        "action": "Write five steps for one recurring administrative task."
+      },
+      {
+        "id": "ai-2",
+        "title": "Keep a person at important decisions",
+        "text": "A system that drafts a message is different from one that sends it or approves a payment. Set an approval boundary where an error has meaningful consequences. Give the reviewer the context needed to make a real decision.",
+        "action": "Identify one action in your proposed workflow that should require approval."
+      },
+      {
+        "id": "ai-3",
+        "title": "Judge results with a useful baseline",
+        "text": "A compelling demo does not establish business value. Compare time taken, errors and rework before and after a small trial. Include the effort required to check outputs and maintain the workflow.",
+        "action": "Choose one measurable result for a small automation pilot."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should usually come before choosing an automation tool?",
+        "options": [
+          "Mapping the process and exceptions",
+          "Removing every approval",
+          "Buying the most expensive plan"
+        ],
+        "answer": 0,
+        "explanation": "Process mapping shows what actually needs to happen."
+      },
+      {
+        "question": "An AI drafts supplier payments. Where is a sensible approval boundary?",
+        "options": [
+          "After sending money",
+          "Before releasing the payment",
+          "No review is ever useful"
+        ],
+        "answer": 1,
+        "explanation": "Consequential actions need a deliberate review point."
+      },
+      {
+        "question": "Which measurement best tests a pilot?",
+        "options": [
+          "How impressive the demo looks",
+          "Number of features purchased",
+          "Time and errors including review effort"
+        ],
+        "answer": 2,
+        "explanation": "Net value includes checking and maintenance, as well as execution time."
+      }
+    ]
+  },
+  {
+    "id": "communication",
+    "topic": "Communication",
+    "title": "Be clear without being harsh",
+    "subtitle": "Better conversations start with better structure.",
+    "symbol": "❝",
+    "style": 4,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "communication-1",
+        "title": "Separate observation from interpretation",
+        "text": "“The report arrived two days after the agreed date” describes an event. “You do not care” assigns a motive. Begin with observable facts, explain the impact and invite the other person’s perspective.",
+        "action": "Rewrite one complaint using only what a camera or record could confirm."
+      },
+      {
+        "id": "communication-2",
+        "title": "Ask for a concrete next step",
+        "text": "A difficult conversation becomes more useful when it ends with a specific request. Name the action, the owner and the timing. Then check that the other person understood and can realistically commit.",
+        "action": "Replace “communicate better” with one action and an agreed time."
+      },
+      {
+        "id": "communication-3",
+        "title": "Listen for the constraint",
+        "text": "Repeating your point more loudly rarely uncovers a hidden problem. Ask what made the task difficult and summarise what you heard before proposing a fix. Understanding a constraint does not remove accountability; it improves the response.",
+        "action": "Try: “What got in the way, and what would help next time?”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which sentence is an observation?",
+        "options": [
+          "You never care",
+          "You are unreliable",
+          "The report arrived on Thursday; we agreed Tuesday"
+        ],
+        "answer": 2,
+        "explanation": "Dates and an agreement describe events without assigning a motive."
+      },
+      {
+        "question": "Which request is most actionable?",
+        "options": [
+          "Send the updated figures by 14:00 tomorrow",
+          "Do better",
+          "Be more professional"
+        ],
+        "answer": 0,
+        "explanation": "It identifies an action and a deadline."
+      },
+      {
+        "question": "Why ask what got in the way?",
+        "options": [
+          "To avoid all accountability",
+          "To identify the constraint before choosing a fix",
+          "To prove your first assumption"
+        ],
+        "answer": 1,
+        "explanation": "A useful response addresses the actual cause while retaining accountability."
+      }
+    ]
+  },
+  {
+    "id": "decisions",
+    "topic": "Psychology",
+    "title": "Make a better decision",
+    "subtitle": "Think clearly when certainty is unavailable.",
+    "symbol": "◇",
+    "style": 5,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "decisions-1",
+        "title": "Separate the decision from the outcome",
+        "text": "A careful decision can have a poor result when uncertainty is involved. A careless decision can get lucky. Evaluate the information and process available at the time, then use the result to update your thinking.",
+        "action": "Review one recent choice: what did you know then, and what did you learn later?"
+      },
+      {
+        "id": "decisions-2",
+        "title": "Look for disconfirming evidence",
+        "text": "Once you prefer an option, supportive facts can feel more persuasive. Deliberately ask what would change your mind. A small search for contrary evidence is often cheaper than defending a weak assumption later.",
+        "action": "Write one fact that would make your preferred option less attractive."
+      },
+      {
+        "id": "decisions-3",
+        "title": "Match effort to reversibility",
+        "text": "A small experiment that can be undone may need a different process from a long contract or expensive commitment. Consider both the cost of being wrong and the cost of delaying. Use a limited trial when it meaningfully reduces uncertainty.",
+        "action": "Classify one pending decision as easy or difficult to reverse, and explain why."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A careful choice has a bad result. What follows?",
+        "options": [
+          "The process was automatically bad",
+          "Review both the process and what uncertainty revealed",
+          "Ignore the result entirely"
+        ],
+        "answer": 1,
+        "explanation": "Process quality and outcome are related but not identical."
+      },
+      {
+        "question": "What helps challenge confirmation bias?",
+        "options": [
+          "Only reading supportive reviews",
+          "Defending the first idea",
+          "Looking for evidence that would change your mind"
+        ],
+        "answer": 2,
+        "explanation": "Disconfirming evidence tests your preferred explanation."
+      },
+      {
+        "question": "When might a small trial help?",
+        "options": [
+          "When it reduces uncertainty before a larger commitment",
+          "When it guarantees success",
+          "When no learning is possible"
+        ],
+        "answer": 0,
+        "explanation": "A reversible trial can provide information at a limited cost."
+      }
+    ]
+  },
+  {
+    "id": "stoic",
+    "topic": "Philosophy",
+    "title": "Meditations: attention and action",
+    "subtitle": "Reading notes on Marcus Aurelius.",
+    "symbol": "☉",
+    "style": 0,
+    "source": "Book notes · Meditations",
+    "sourceURL": "https://www.gutenberg.org/ebooks/2680",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "stoic-1",
+        "title": "Distinguish your actions from events",
+        "text": "Marcus Aurelius repeatedly directs attention toward one’s judgments and conduct. External events may be beyond your command, but how you interpret a situation and what you choose to do next offer a practical place to begin.",
+        "action": "Divide a current problem into what you can influence and what you cannot directly change."
+      },
+      {
+        "id": "stoic-2",
+        "title": "Bring the question back to today",
+        "text": "These private reflections often return to the present task and the shortness of life. The useful question is what action is available now, rather than whether every future condition will become favourable.",
+        "action": "Choose one useful step you can take today without waiting for a perfect situation."
+      },
+      {
+        "id": "stoic-3",
+        "title": "Treat other people as part of the work",
+        "text": "The text places personal discipline alongside duties to others. Expecting friction in human relationships can make patient, fair responses easier to practise. This is not a reason to accept mistreatment; it is a prompt to choose your response deliberately.",
+        "action": "Plan a calm opening sentence for a conversation you have been avoiding."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where do these reading notes place practical attention?",
+        "options": [
+          "Controlling everyone’s feelings",
+          "Your judgments and next actions",
+          "Predicting every event"
+        ],
+        "answer": 1,
+        "explanation": "The emphasis is on your conduct and interpretation."
+      },
+      {
+        "question": "What is a useful present-focused question?",
+        "options": [
+          "What useful step can I take today?",
+          "When will every condition be perfect?",
+          "How can I undo all uncertainty?"
+        ],
+        "answer": 0,
+        "explanation": "Present action can proceed without perfect circumstances."
+      },
+      {
+        "question": "How should these notes be understood?",
+        "options": [
+          "A medical treatment",
+          "A promise of constant happiness",
+          "An original interpretation of a philosophical text"
+        ],
+        "answer": 2,
+        "explanation": "These are reading notes, not a guarantee or a clinical intervention."
+      }
+    ]
+  },
+  {
+    "id": "strategy",
+    "topic": "Business",
+    "title": "The Art of War: prepare before acting",
+    "subtitle": "Reading notes on Sun Tzu.",
+    "symbol": "♜",
+    "style": 1,
+    "source": "Book notes · The Art of War",
+    "sourceURL": "https://www.gutenberg.org/ebooks/132",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "strategy-1",
+        "title": "Preparation changes the contest",
+        "text": "Sun Tzu gives sustained attention to assessment before action: conditions, resources, leadership and relative strengths. In a business setting, the transferable question is whether you understand the situation before committing resources.",
+        "action": "Before a proposal, list three facts you still need to verify."
+      },
+      {
+        "id": "strategy-2",
+        "title": "Avoid unnecessary contests",
+        "text": "The text values achieving an objective without wasteful confrontation. A business analogy is choosing a better market, changing the offer or negotiating a workable agreement rather than treating every disagreement as a contest to win.",
+        "action": "Identify a current conflict where changing the approach could reduce wasted effort."
+      },
+      {
+        "id": "strategy-3",
+        "title": "Adapt to the actual conditions",
+        "text": "A fixed plan can become a liability when the situation changes. Preparation should include signals that would trigger an adjustment. Adaptation is more disciplined when those signals are clear before the pressure arrives.",
+        "action": "Write one condition that would make you pause or change a project plan."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the central practical role of preparation here?",
+        "options": [
+          "Understanding conditions before committing resources",
+          "Avoiding all action forever",
+          "Guaranteeing that competitors lose"
+        ],
+        "answer": 0,
+        "explanation": "Assessment improves the basis for action; it does not guarantee success."
+      },
+      {
+        "question": "Which business analogy fits avoiding unnecessary contests?",
+        "options": [
+          "Arguing until everyone agrees",
+          "Changing the offer to meet an underserved need",
+          "Treating every negotiation as a fight"
+        ],
+        "answer": 1,
+        "explanation": "A better approach can achieve an objective with less waste."
+      },
+      {
+        "question": "What helps disciplined adaptation?",
+        "options": [
+          "Never changing a plan",
+          "Changing direction at random",
+          "Defining signals that trigger a review"
+        ],
+        "answer": 2,
+        "explanation": "Clear signals connect a change of plan to changing facts."
+      }
+    ]
+  }
+]

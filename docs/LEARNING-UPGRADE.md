@@ -1,0 +1,53 @@
+# EDGE by NM learning upgrade
+
+The original video player now links to `/learn.html`. The learning area adds topic discovery, reading cards, original book notes, device speech, guided paths, personal ideas, private reflections, collections, offline downloads, OCR book notes, quizzes and learning history. It links back to the original saved-video and 48-hour-news feeds. Existing video bookmarks are bridged into learning-account sync.
+
+## Content and quizzes
+
+The initial catalogue contains eight lessons, 24 original idea cards and 24 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
+
+Adding curated lessons requires editing `assets/content.json` with unique lesson/idea IDs and a quiz. `npm test` validates all bundled questions. A large ongoing catalogue, editorial workflow, licensed modern-book coverage and automatic AI summarisation remain future content work; they are not represented by fake content counts or generated community activity.
+
+## Accounts and cloud features
+
+`netlify/functions/edge.mjs` uses Netlify Blobs via a tested, independently injectable handler in `server/edge-core.mjs`. Netlify provisions its runtime context on deployment; no new vendor API key is embedded in the browser. Existing `YOUTUBE_API_KEY` is unchanged.
+
+- Username/password accounts with scrypt password hashes, a one-time recovery code, hashed opaque session tokens and Secure/HttpOnly/SameSite cookies.
+- Origin checking, JSON/body limits, atomic account creation, authentication throttling and password-change session invalidation.
+- Private learning sync merges records by timestamp, with tombstones and conditional-write retries. Independent device quiz attempts are retained. Concurrent edits to the same note/collection use the newest record; exports provide an additional user-controlled backup.
+- Cloud snapshots have a 1.8 MB safety limit. This is a small-app implementation, not an unlimited-scale database.
+- Community publishing is opt-in and requires confirmation. Profiles, follow lists, original posts, shared collections, private saves, unpublishing and reporting are implemented. Private reflections and quiz results are never included in public posts.
+- A report is stored in the Blobs `reports/` prefix for owner review; a dedicated moderation dashboard is not included. Enable a public community only with an appropriate moderation process.
+- New accounts import guest data. Existing-account sign-in uses that account's own state. Sign-out switches to the separate guest namespace. Learning backups exclude authentication credentials and recovery codes.
+- Production uses store `nm-edge-production`. Each preview uses `nm-edge-<DEPLOY_ID>` and cannot overwrite production learning. Preview accounts do not transfer to production.
+
+## Build and deploy
+
+```
+npm ci
+npm run check
+npm test
+npm run build
+```
+
+Netlify reads `netlify.toml`, installs locked dependencies, publishes `public/`, and bundles the existing YouTube function plus the new learning function. The backend source, tests and dependencies are excluded from the static publish directory. Runtime: Node 22 or newer.
+
+After deployment, verify registration/login/logout/recovery, account sync from two devices, publication/unpublishing, and the existing YouTube feed. Unit tests exercise the real handler against an in-memory Blobs adapter; they do not establish that the hosting account's live storage is provisioned or that billing/configuration permits requests.
+
+## Offline, listening and scanning
+
+The service worker caches only the learning shell and starter content. It never caches account APIs or community responses. Download success is acknowledged only after all shell assets are cached. Personal learning uses localStorage with explicit backup/import. Videos still need the network. New site versions must bump the service-worker cache name.
+
+Audio uses device speech synthesis with speed and voice selection, pause/resume and lesson queues. Voice quality, background playback and offline availability depend on the browser and installed voices; no studio audio catalogue is claimed.
+
+Book recognition uses the pinned Tesseract.js dependency. The build copies its browser worker and WebAssembly core into public/vendor; the first English scan downloads language data. A selected photo is processed locally and is never uploaded to Edge storage. Users review and save OCR text privately. Device support and actual photograph recognition need physical-device verification.
+
+## Verification performed
+
+- Syntax checks, content validation and backend/core automated tests.
+- Browser checks of Discover, reading a lesson, a deliberately imperfect quiz submission (2/3 = 67%), explanations, saved quiz history, private idea creation and collection creation.
+- Local preview is static: hosted account/storage integration has not been verified there.
+
+## Additional work before claiming complete Deepstash parity
+
+A full-scale curated catalogue, continuous content delivery, native Android packaging/background-audio behaviour, production moderation operations, full analytics and broader device/accessibility verification. This release is the functional foundation for that expanded scope, not a claim that every Deepstash behaviour or subscription service has been reproduced.
