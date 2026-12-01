@@ -51,3 +51,10 @@ Book recognition uses the pinned Tesseract.js dependency. The build copies its b
 ## Additional work before claiming complete Deepstash parity
 
 A full-scale curated catalogue, continuous content delivery, native Android packaging/background-audio behaviour, production moderation operations, full analytics and broader device/accessibility verification. This release is the functional foundation for that expanded scope, not a claim that every Deepstash behaviour or subscription service has been reproduced.
+
+
+## Review and video navigation update
+
+The learning header and primary navigation now both expose Watch videos, and the original player links back to Read & quiz. The original video catalogue, playback controls, TV mode and 48-hour news discovery remain intact.
+
+Review uses saved, available ideas. New saves are immediately due; after revealing a card, Needs practice schedules one day, Remembered schedules at least three days (doubling the previous interval), and Easy schedules at least seven days (tripling it), capped at 60 days. Reviews are stored in the `reviews` state section, backed up and merged across signed-in devices. Unsave or delete an idea to remove it from review. The home screen shows a due count and a shortcut. Mobile keeps Watch videos, Discover, My library, Review and Quizzes visible, with the remaining destinations in settings.

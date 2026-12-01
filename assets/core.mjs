@@ -1,5 +1,5 @@
 export const VERSION=1;
-export const sections=['saves','reads','attempts','notes','collections','drafts','preferences','follows','videos'];
+export const sections=['saves','reads','attempts','notes','collections','drafts','preferences','follows','videos','reviews'];
 export function emptyState(){return Object.fromEntries(sections.map(k=>[k,{}]));}
 export function mergeState(a={},b={}){
  const out=emptyState();
@@ -37,4 +37,16 @@ export function validateState(value){
   }
  }
  return result;
+}
+
+// Saved ideas enter review immediately, then return after the selected interval.
+export function dueIdeas(ids,reviews={},today=localDay()){
+ return [...new Set(ids)].filter(id=>!reviews[id]?.due||reviews[id].deleted||reviews[id].due<=today)
+  .sort((a,b)=>(reviews[a]?.due||'').localeCompare(reviews[b]?.due||''));
+}
+export function scheduleReview(previous={},rating,today=localDay()){
+ if(!['again','good','easy'].includes(rating))throw new Error('Choose a review rating.');
+ const old=Number.isInteger(previous.interval)&&previous.interval>0?previous.interval:0;
+ const interval=rating==='again'?1:rating==='easy'?Math.min(60,Math.max(7,old*3)):Math.min(60,Math.max(3,old*2));
+ return {interval,due:dayOffset(today,interval),day:today,rating,count:(Number.isInteger(previous.count)?previous.count:0)+1};
 }
