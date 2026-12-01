@@ -880,5 +880,887 @@
         "explanation": "An observable action is easier to practise and evaluate."
       }
     ]
+  },
+  {
+    "id": "office-politics",
+    "topic": "Workplace Politics",
+    "title": "Read the room without losing yourself",
+    "subtitle": "Understand influence while keeping your standards.",
+    "symbol": "◈",
+    "style": 4,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "office-politics-1",
+        "title": "Map influence, not just job titles",
+        "text": "The person who signs off a decision may rely on someone else for technical judgment, historical context or team support. Ask who owns the decision, whose input matters and who will have to implement it. Treat this as a working map to check, not a theory about hidden motives.",
+        "action": "For one project, list the decision owner, advisers, implementers and people affected."
+      },
+      {
+        "id": "office-politics-2",
+        "title": "Find the interest behind the position",
+        "text": "“We cannot change that” may mean a team lacks capacity, fears disruption or needs a different approval. Ask what the proposal puts at risk before arguing for your preferred solution. You may find a smaller change that addresses the real concern.",
+        "action": "Ask: “What would need to be protected for this change to work?”"
+      },
+      {
+        "id": "office-politics-3",
+        "title": "Build trust before the urgent request",
+        "text": "Share relevant information, recognise useful work and follow through on small commitments. Relationships built only when you need a favour can feel transactional. Be helpful without promising special treatment or joining a faction.",
+        "action": "Choose one colleague to understand better; ask about their team’s current priorities."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Who belongs on a useful influence map?",
+        "options": [
+          "Only the most senior manager",
+          "Decision owners, advisers and people affected",
+          "Only colleagues who agree with you"
+        ],
+        "answer": 1,
+        "explanation": "Implementation and advice can matter as much as formal authority."
+      },
+      {
+        "question": "Someone rejects your proposal. What helps clarify the objection?",
+        "options": [
+          "Ask what risk they need to protect against",
+          "Assume they dislike you",
+          "Repeat the proposal more loudly"
+        ],
+        "answer": 0,
+        "explanation": "A specific concern is easier to address than an assumed motive."
+      },
+      {
+        "question": "Which approach builds a more dependable relationship?",
+        "options": [
+          "Contact people only during emergencies",
+          "Promise favours you cannot deliver",
+          "Follow through and exchange useful information"
+        ],
+        "answer": 2,
+        "explanation": "Reliable, ordinary interactions make later collaboration easier."
+      }
+    ]
+  },
+  {
+    "id": "credit-and-gossip",
+    "topic": "Workplace Politics",
+    "title": "Handle gossip, credit and competing stories",
+    "subtitle": "Keep your contribution visible without making enemies.",
+    "symbol": "◇",
+    "style": 5,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "credit-and-gossip-1",
+        "title": "Do not turn uncertainty into gossip",
+        "text": "When a rumour affects your work, separate what you observed from what someone inferred. Ask the relevant owner for a practical update. You do not need to repeat a claim about a colleague’s motives to resolve a deadline or responsibility.",
+        "action": "Try: “I have not confirmed that. What do we need to clarify for this project?”"
+      },
+      {
+        "id": "credit-and-gossip-2",
+        "title": "Make credit specific and shared",
+        "text": "Record who produced the analysis, checked the figures and made the decision. Clear attribution can protect your contribution while acknowledging others. If a summary leaves your work out, correct the record calmly with the deliverable and date.",
+        "action": "Write a project update that names both your contribution and a colleague’s."
+      },
+      {
+        "id": "credit-and-gossip-3",
+        "title": "Keep a factual working record",
+        "text": "Useful notes capture agreements, owners and dates. Avoid turning your records into a collection of insults or guesses about intent. Follow your workplace’s rules for handling information and use an appropriate channel when an issue needs escalation.",
+        "action": "After your next important meeting, send a short decisions-and-actions recap."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A rumour may affect your deadline. What is the strongest first step?",
+        "options": [
+          "Forward it widely",
+          "Add your own theory",
+          "Check the practical facts with the relevant owner"
+        ],
+        "answer": 2,
+        "explanation": "Verify the work impact before spreading an unconfirmed story."
+      },
+      {
+        "question": "How can you correct missing credit constructively?",
+        "options": [
+          "Identify the deliverable and contribution calmly",
+          "Attack the presenter in public",
+          "Pretend others did no work"
+        ],
+        "answer": 0,
+        "explanation": "Specific attribution corrects the record without inventing motives."
+      },
+      {
+        "question": "What belongs in a useful project record?",
+        "options": [
+          "A guess about someone’s personality",
+          "Agreements, owners and dates",
+          "Every private conversation you hear"
+        ],
+        "answer": 1,
+        "explanation": "Work records should support clear decisions and follow-through."
+      }
+    ]
+  },
+  {
+    "id": "jargon-decisions",
+    "topic": "Corporate Jargon",
+    "title": "Translate the meeting: what do they want?",
+    "subtitle": "Turn office shorthand into a clear next step.",
+    "symbol": "▤",
+    "style": 0,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "jargon-decisions-1",
+        "title": "Alignment, buy-in and socialising an idea",
+        "text": "Alignment usually means reaching a shared understanding of direction. Buy-in means support from people whose cooperation matters. Socialising an idea means discussing it before a formal decision. None of these phrases, on its own, tells you who has approved the work.",
+        "action": "Ask: “Who needs to support this, and who gives final approval?”"
+      },
+      {
+        "id": "jargon-decisions-2",
+        "title": "Circle back, take it offline and parking lot",
+        "text": "Circle back means return to a subject later. Take it offline means discuss it outside the current meeting, not necessarily without internet. A parking lot is a list of topics deferred. Each becomes useful when paired with an owner and a return time.",
+        "action": "Translate “circle back” into “Alex will send an answer by Thursday.”"
+      },
+      {
+        "id": "jargon-decisions-3",
+        "title": "Bandwidth, scope creep and boiling the ocean",
+        "text": "Bandwidth usually means available time or capacity. Scope creep is work expanding beyond what was agreed. Boiling the ocean describes trying to solve too much at once. These are prompts to clarify capacity and boundaries, rather than reasons to stop asking questions.",
+        "action": "Ask: “What will we leave out so the agreed deliverable can be finished?”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does “socialise the proposal” usually mean?",
+        "options": [
+          "Discuss it with relevant people before a decision",
+          "Post it on social media",
+          "Treat it as formally approved"
+        ],
+        "answer": 0,
+        "explanation": "It usually means gathering reactions and support before formal review."
+      },
+      {
+        "question": "What makes “take this offline” actionable?",
+        "options": [
+          "Removing everyone’s internet access",
+          "Naming who will discuss it and when they will report back",
+          "Never mentioning it again"
+        ],
+        "answer": 1,
+        "explanation": "The follow-up needs an owner and a time."
+      },
+      {
+        "question": "A team says it has no bandwidth. What should you clarify?",
+        "options": [
+          "The office Wi-Fi speed only",
+          "Whether staff are sufficiently loyal",
+          "Available capacity and which priority can move"
+        ],
+        "answer": 2,
+        "explanation": "In workplace shorthand, bandwidth commonly means time or capacity."
+      }
+    ]
+  },
+  {
+    "id": "jargon-delivery",
+    "topic": "Corporate Jargon",
+    "title": "Decode targets, projects and progress",
+    "subtitle": "Know what the acronym leaves unsaid.",
+    "symbol": "▦",
+    "style": 1,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "jargon-delivery-1",
+        "title": "KPI, OKR and north-star metric",
+        "text": "A KPI is a key performance indicator used to monitor an important aspect of performance. OKR means objectives and key results: a direction paired with measurable results. A north-star metric is a central measure chosen to represent value or progress. Definitions and usage vary between organisations.",
+        "action": "For one target, ask what is measured, why it matters and how often it is reviewed."
+      },
+      {
+        "id": "jargon-delivery-2",
+        "title": "Deliverable, milestone and dependency",
+        "text": "A deliverable is a specific output, such as a reconciled account or a signed-off report. A milestone marks an important point in the work. A dependency means progress relies on something else happening first. A milestone date does not guarantee that a missing dependency will resolve itself.",
+        "action": "Name the output, next milestone and one dependency for your current task."
+      },
+      {
+        "id": "jargon-delivery-3",
+        "title": "Quick win, low-hanging fruit and moving the needle",
+        "text": "A quick win is a useful result that can be achieved soon. Low-hanging fruit refers to relatively easy opportunities. Moving the needle means making a noticeable difference to a chosen result. Ask which result matters so that easy work does not crowd out important work.",
+        "action": "Rewrite “move the needle” with the actual outcome you want to improve."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which example is a deliverable?",
+        "options": [
+          "A vague wish to improve finance",
+          "A reconciled bank account ready for review",
+          "A team feeling busy"
+        ],
+        "answer": 1,
+        "explanation": "A deliverable is a specific output that can be checked."
+      },
+      {
+        "question": "What does a dependency tell you?",
+        "options": [
+          "Something else must happen before progress can continue",
+          "A project is guaranteed to fail",
+          "The deadline is irrelevant"
+        ],
+        "answer": 0,
+        "explanation": "A dependency identifies a condition or input the work relies on."
+      },
+      {
+        "question": "Someone promises to “move the needle.” What should you ask?",
+        "options": [
+          "Can we add more jargon?",
+          "Can we skip measurement?",
+          "Which outcome will change, and how will we judge it?"
+        ],
+        "answer": 2,
+        "explanation": "A meaningful claim needs a named result and a way to assess change."
+      }
+    ]
+  },
+  {
+    "id": "jargon-money",
+    "topic": "Corporate Jargon",
+    "title": "Speak the language of business numbers",
+    "subtitle": "Understand the terms before accepting the conclusion.",
+    "symbol": "◉",
+    "style": 3,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "jargon-money-1",
+        "title": "Revenue, profit and cash flow",
+        "text": "Revenue records income from sales or services under the applicable accounting approach. Profit reflects revenue less relevant expenses. Cash flow tracks money moving in and out. A profitable business can still struggle to pay bills when customer receipts arrive after supplier payments.",
+        "action": "When reviewing a result, ask whether the discussion concerns sales, earnings or available cash."
+      },
+      {
+        "id": "jargon-money-2",
+        "title": "Budget, forecast and variance",
+        "text": "A budget is an agreed financial plan. A forecast is an updated estimate of what is likely to happen. A variance is a difference between figures, often actual results and budget. A difference is a signal to investigate, not a complete explanation.",
+        "action": "For one variance, write the amount, likely driver and what you still need to confirm."
+      },
+      {
+        "id": "jargon-money-3",
+        "title": "ROI, business case and payback",
+        "text": "ROI means return on investment, comparing a return with an investment using a stated calculation. A business case explains the proposed benefits, costs, alternatives and assumptions. Payback asks how long it takes to recover the initial outlay under the chosen assumptions. Ask what was included before comparing figures.",
+        "action": "Ask: “Which costs, time period and assumptions are included in this estimate?”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can profit and available cash differ?",
+        "options": [
+          "Profit is always cash in the bank",
+          "Revenue has no connection to business",
+          "Receipts and payments can occur at different times"
+        ],
+        "answer": 2,
+        "explanation": "Timing can create a gap between reported earnings and cash available."
+      },
+      {
+        "question": "What is a forecast?",
+        "options": [
+          "A guaranteed result",
+          "An updated estimate of likely outcomes",
+          "A replacement for every budget approval"
+        ],
+        "answer": 1,
+        "explanation": "A forecast is an estimate, not a promise."
+      },
+      {
+        "question": "What should you check before comparing ROI figures?",
+        "options": [
+          "The calculation, costs and time period used",
+          "Only the larger percentage",
+          "Whether the slide looks professional"
+        ],
+        "answer": 0,
+        "explanation": "Different assumptions or calculations can make figures incomparable."
+      }
+    ]
+  },
+  {
+    "id": "managing-up",
+    "topic": "Career Skills",
+    "title": "Manage up without becoming a yes-person",
+    "subtitle": "Help your manager make decisions with useful information.",
+    "symbol": "◎",
+    "style": 2,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "managing-up-1",
+        "title": "Agree on what good looks like",
+        "text": "Clarify the output, quality standard and deadline before investing heavily in a task. Your manager may need a quick decision brief rather than an exhaustive report. Checking the purpose early can prevent avoidable rework.",
+        "action": "Ask: “What decision will this support, and what would make it ready for you?”"
+      },
+      {
+        "id": "managing-up-2",
+        "title": "Send a decision-ready update",
+        "text": "Use a simple structure: result so far, relevant risk, next step and decision needed. Match the level of detail to the recipient. If you need a choice, explain the options and your recommendation rather than hiding the request at the bottom.",
+        "action": "Draft a four-line update for a current piece of work."
+      },
+      {
+        "id": "managing-up-3",
+        "title": "Raise a risk while choices remain",
+        "text": "Flag a likely delay with its cause, impact and recovery options. Avoid promising that everything is fine while hoping the problem disappears. An early warning should be proportionate and grounded in what you know.",
+        "action": "Try: “The input is a day late. We can reduce scope or move review to Friday. I recommend…”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is worth clarifying before starting?",
+        "options": [
+          "Only the document font",
+          "The output, purpose and deadline",
+          "Whether you can avoid every question"
+        ],
+        "answer": 1,
+        "explanation": "Purpose and expectations help you produce useful work."
+      },
+      {
+        "question": "Which update best supports a decision?",
+        "options": [
+          "A long chronology without a request",
+          "Everything is fine, despite a known delay",
+          "Progress, risk, options and the decision needed"
+        ],
+        "answer": 2,
+        "explanation": "A decision-ready update makes the required action visible."
+      },
+      {
+        "question": "When should a material delivery risk be raised?",
+        "options": [
+          "While there are still practical choices",
+          "Only after the deadline passes",
+          "After it becomes someone else’s fault"
+        ],
+        "answer": 0,
+        "explanation": "Earlier information gives the team more options."
+      }
+    ]
+  },
+  {
+    "id": "stakeholder-influence",
+    "topic": "Career Skills",
+    "title": "Influence across teams",
+    "subtitle": "Make cooperation easier when nobody reports to you.",
+    "symbol": "◌",
+    "style": 4,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "stakeholder-influence-1",
+        "title": "Translate the value for each team",
+        "text": "A finance team may need traceability; operations may need a workable process; a customer team may need speed. Explain how your proposal affects their work rather than repeating the same benefit to everyone. Check your assumptions with them.",
+        "action": "Write one sentence about the value and cost of your proposal for another team."
+      },
+      {
+        "id": "stakeholder-influence-2",
+        "title": "Ask for a small, testable commitment",
+        "text": "A limited pilot or a review of one example can be easier to assess than a request for permanent adoption. Specify what the test will show and what would make you change course.",
+        "action": "Propose a short trial with a named owner and a review date."
+      },
+      {
+        "id": "stakeholder-influence-3",
+        "title": "Make the handover explicit",
+        "text": "Cross-team work often stalls where responsibility changes hands. Agree what will be supplied, in what form, by when and how receipt will be confirmed. Avoid assuming that copying someone into an email assigns them the task.",
+        "action": "Write: “We send X by Tuesday; your team confirms Y by Wednesday.”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How should you explain a proposal to another team?",
+        "options": [
+          "In terms of their work, after checking their priorities",
+          "Only in your own department’s jargon",
+          "As a favour they owe you"
+        ],
+        "answer": 0,
+        "explanation": "Relevant value and costs are easier to evaluate than assumed obligations."
+      },
+      {
+        "question": "What makes a pilot useful?",
+        "options": [
+          "It has no end date",
+          "It guarantees permanent adoption",
+          "A bounded test and a clear review point"
+        ],
+        "answer": 2,
+        "explanation": "A pilot should produce evidence for a later choice."
+      },
+      {
+        "question": "Does copying someone into an email assign ownership?",
+        "options": [
+          "Always",
+          "No; ownership should be agreed explicitly",
+          "Only if the subject is in capitals"
+        ],
+        "answer": 1,
+        "explanation": "Visibility and responsibility are different."
+      }
+    ]
+  },
+  {
+    "id": "work-negotiation",
+    "topic": "Career Skills",
+    "title": "Negotiate scope, time and support",
+    "subtitle": "Make trade-offs visible before agreeing.",
+    "symbol": "◇",
+    "style": 5,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "work-negotiation-1",
+        "title": "Know your priorities before the conversation",
+        "text": "List what you need, what you prefer and what you can adjust. A negotiation becomes harder when you discover your own limits in the middle of it. Consider the practical alternative if you cannot reach agreement.",
+        "action": "Write your essential outcome, flexible items and workable fallback."
+      },
+      {
+        "id": "work-negotiation-2",
+        "title": "Trade rather than silently absorbing more",
+        "text": "When a deadline tightens or the scope grows, discuss what changes elsewhere. You may be able to offer an earlier summary in exchange for a later detailed report. Be explicit about quality and capacity rather than agreeing to an impossible combination.",
+        "action": "Try: “For Thursday, I can deliver A. For A and B, I need Monday or another reviewer.”"
+      },
+      {
+        "id": "work-negotiation-3",
+        "title": "Confirm the actual agreement",
+        "text": "A friendly ending is not the same as a shared commitment. Summarise the scope, dates, resources and unresolved points. Ask the other person to correct anything you misunderstood.",
+        "action": "Send a short recap of the agreement and the next review point."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should you clarify before negotiating?",
+        "options": [
+          "Your priorities, flexible items and fallback",
+          "How to win every point",
+          "Only what the other person earns"
+        ],
+        "answer": 0,
+        "explanation": "Preparation makes trade-offs more deliberate."
+      },
+      {
+        "question": "A deadline moves forward. What is useful to discuss?",
+        "options": [
+          "How to hide the risk",
+          "Which scope or support can change",
+          "Why planning is always pointless"
+        ],
+        "answer": 1,
+        "explanation": "Time, scope, quality and resources affect each other."
+      },
+      {
+        "question": "How do you confirm an agreement?",
+        "options": [
+          "Assume a smile means approval",
+          "Avoid documenting details",
+          "Summarise commitments and invite corrections"
+        ],
+        "answer": 2,
+        "explanation": "A recap checks that both sides understood the same commitments."
+      }
+    ]
+  },
+  {
+    "id": "work-feedback",
+    "topic": "Career Skills",
+    "title": "Give feedback someone can use",
+    "subtitle": "Move from labels to a specific next attempt.",
+    "symbol": "✧",
+    "style": 0,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "work-feedback-1",
+        "title": "Describe the behaviour and effect",
+        "text": "“You are unprofessional” leaves the other person guessing. “The draft arrived after review closed, so we could not check the figures” identifies an event and its impact. Be accurate about what you personally observed.",
+        "action": "Replace one personality label with an observable example."
+      },
+      {
+        "id": "work-feedback-2",
+        "title": "Ask for context before deciding the cause",
+        "text": "A missed expectation may involve unclear instructions, competing deadlines or a skill gap. Ask what happened without turning the question into a verdict. Understanding the cause helps you choose a practical response.",
+        "action": "Ask: “What got in the way, and what was unclear?”"
+      },
+      {
+        "id": "work-feedback-3",
+        "title": "Agree on the next attempt",
+        "text": "Finish with a specific change and a chance to review it. When receiving feedback, summarise what you heard and ask for an example if the request is vague. You can seek clarity without immediately agreeing with every interpretation.",
+        "action": "Agree on one behaviour to try and when to check whether it helped."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which feedback is most specific?",
+        "options": [
+          "You have a bad attitude",
+          "Your update arrived after review closed",
+          "You are always impossible"
+        ],
+        "answer": 1,
+        "explanation": "An observable event is more actionable than a personality label."
+      },
+      {
+        "question": "Why ask for context?",
+        "options": [
+          "To identify a practical cause and response",
+          "To guarantee there was no mistake",
+          "To avoid discussing the issue"
+        ],
+        "answer": 0,
+        "explanation": "Different causes may require different changes."
+      },
+      {
+        "question": "What makes a next step useful?",
+        "options": [
+          "A demand to improve everything",
+          "No opportunity to ask questions",
+          "A specific behaviour and review point"
+        ],
+        "answer": 2,
+        "explanation": "A focused next attempt is easier to practise and assess."
+      }
+    ]
+  },
+  {
+    "id": "difficult-colleagues",
+    "topic": "Workplace Politics",
+    "title": "Handle friction without feeding the drama",
+    "subtitle": "Respond to the work problem with calm boundaries.",
+    "symbol": "▱",
+    "style": 1,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "difficult-colleagues-1",
+        "title": "Separate impact from assumed intent",
+        "text": "A blunt message may feel dismissive, but the message alone may not establish why it was written. Address the missing information, interruption or delay directly. Naming the work impact keeps the conversation grounded.",
+        "action": "Try: “I need the supporting figures to complete the review. Can you send them by two?”"
+      },
+      {
+        "id": "difficult-colleagues-2",
+        "title": "Address a pattern with examples",
+        "text": "If a behaviour keeps affecting the work, bring a small number of specific examples to an appropriate conversation. Explain the effect and ask for a clear change. Avoid collecting an audience before trying to understand the problem.",
+        "action": "Prepare two factual examples and one practical request."
+      },
+      {
+        "id": "difficult-colleagues-3",
+        "title": "Choose a proportionate route",
+        "text": "A routine misunderstanding may be resolved directly. Repeated or serious conduct may require an established workplace channel. Match the route to the issue and follow your organisation’s process; do not turn every disagreement into a public contest.",
+        "action": "Identify the appropriate contact or process before you need it urgently."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which response stays grounded in the task?",
+        "options": [
+          "You are trying to sabotage me",
+          "Everyone knows what you are like",
+          "I need the missing figures to complete review"
+        ],
+        "answer": 2,
+        "explanation": "It identifies a requirement without claiming to know someone’s intent."
+      },
+      {
+        "question": "What helps explain a recurring problem?",
+        "options": [
+          "Two specific examples and a clear requested change",
+          "A list of insults",
+          "A rumour about their previous job"
+        ],
+        "answer": 0,
+        "explanation": "Examples make the pattern and desired change easier to discuss."
+      },
+      {
+        "question": "How should you choose an escalation route?",
+        "options": [
+          "Use the largest public audience",
+          "Match it to the issue and workplace process",
+          "Treat every disagreement as misconduct"
+        ],
+        "answer": 1,
+        "explanation": "Different issues need proportionate handling."
+      }
+    ]
+  },
+  {
+    "id": "better-meetings",
+    "topic": "Career Skills",
+    "title": "Leave the meeting with a decision",
+    "subtitle": "Turn conversation into clear ownership.",
+    "symbol": "▦",
+    "style": 2,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "better-meetings-1",
+        "title": "Name the outcome before inviting people",
+        "text": "Is the meeting for a decision, input, coordination or sharing information? Put that purpose in the invitation and include the material people need. A meeting for input should not pretend the decision is already open if it has been settled.",
+        "action": "Complete this sentence: “By the end, we need…”"
+      },
+      {
+        "id": "better-meetings-2",
+        "title": "Separate decisions, actions and open questions",
+        "text": "A decision is a choice made. An action is work somebody has agreed to do. An open question remains unresolved. Keeping these distinct avoids treating discussion as approval or treating an unresolved issue as a task without an owner.",
+        "action": "Keep three headings in your meeting notes: decisions, actions, questions."
+      },
+      {
+        "id": "better-meetings-3",
+        "title": "Read the commitments back",
+        "text": "Before people leave, confirm the owner, output and due date for each action. Ask whether a dependency could prevent delivery. Send a concise recap that makes corrections easy.",
+        "action": "Ask: “Who owns this, what will be delivered and when?”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should a meeting invitation make clear?",
+        "options": [
+          "Only the room number",
+          "The intended outcome and preparation",
+          "That attendance proves commitment"
+        ],
+        "answer": 1,
+        "explanation": "A clear purpose helps people decide what contribution is needed."
+      },
+      {
+        "question": "Is discussing an option the same as approving it?",
+        "options": [
+          "Yes, always",
+          "Only if nobody speaks loudly",
+          "No, a decision should be explicit"
+        ],
+        "answer": 2,
+        "explanation": "Discussion, action and approval are different states."
+      },
+      {
+        "question": "What belongs with an action?",
+        "options": [
+          "Owner, output and due date",
+          "Only an enthusiastic phrase",
+          "A promise that someone will handle it"
+        ],
+        "answer": 0,
+        "explanation": "Clear commitments need a person, a result and a time."
+      }
+    ]
+  },
+  {
+    "id": "work-email",
+    "topic": "Career Skills",
+    "title": "Write messages that get useful replies",
+    "subtitle": "Make the request easy to find and answer.",
+    "symbol": "▤",
+    "style": 3,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "work-email-1",
+        "title": "Lead with the purpose",
+        "text": "Give the reader the point before the history. A subject such as “Decision needed: review date by Wednesday” explains why the message matters. Then supply only the context needed for the request.",
+        "action": "Rewrite one draft so the first sentence states its purpose."
+      },
+      {
+        "id": "work-email-2",
+        "title": "Replace vague urgency with a real time",
+        "text": "ASAP, EOD and COB can mean different things to different people. State the date, time and time zone where relevant. Explain the dependency so the recipient can judge the request rather than just feel pressure.",
+        "action": "Write: “Please confirm by 14:00 SAST on Thursday so we can release the report.”"
+      },
+      {
+        "id": "work-email-3",
+        "title": "Make ownership and response explicit",
+        "text": "FYI usually signals information; “for action” implies a task. Say which you mean. Name the person you need a response from and describe the answer you need. Avoid assigning a job only through a crowded CC list.",
+        "action": "End with: “Sam, please reply with approval or the specific changes needed.”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which subject makes the purpose clearest?",
+        "options": [
+          "Hello",
+          "Important stuff",
+          "Decision needed: confirm Friday review"
+        ],
+        "answer": 2,
+        "explanation": "It tells the reader what the message is asking for."
+      },
+      {
+        "question": "Why replace “ASAP” with a specific deadline?",
+        "options": [
+          "It removes ambiguity about timing",
+          "It makes all requests equally urgent",
+          "It guarantees a reply"
+        ],
+        "answer": 0,
+        "explanation": "A concrete time makes the request easier to interpret."
+      },
+      {
+        "question": "What should a “for action” message identify?",
+        "options": [
+          "Everyone’s job title",
+          "The owner and the response or output needed",
+          "Only the people copied in"
+        ],
+        "answer": 1,
+        "explanation": "A task needs clear ownership and an expected result."
+      }
+    ]
+  },
+  {
+    "id": "career-visibility",
+    "topic": "Career Skills",
+    "title": "Make your work visible without boasting",
+    "subtitle": "Connect your contribution to outcomes people understand.",
+    "symbol": "◈",
+    "style": 4,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "career-visibility-1",
+        "title": "Describe the problem, action and result",
+        "text": "A list of activities tells people you were busy. A clear example explains what needed attention, what you changed and what happened. Use evidence you can support, and distinguish a measured result from an estimate.",
+        "action": "Turn one task into a three-line problem, action and result example."
+      },
+      {
+        "id": "career-visibility-2",
+        "title": "Share progress before appraisal season",
+        "text": "Use ordinary updates to show completed work, risks handled and what is next. Give collaborators credit. A steady, useful record is easier to assess than a last-minute claim that you did everything.",
+        "action": "Add one outcome and one shared contribution to your next progress update."
+      },
+      {
+        "id": "career-visibility-3",
+        "title": "Ask for the next level in concrete terms",
+        "text": "“What do I need for promotion?” can start a useful conversation, but ask for examples of scope, judgment and delivery expected at the next level. Agree on opportunities to demonstrate those expectations and when to review progress.",
+        "action": "Ask: “What would stronger performance look like in my next project?”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which achievement statement is easiest to assess?",
+        "options": [
+          "I worked extremely hard",
+          "I am the best person here",
+          "A specific problem, action and supported result"
+        ],
+        "answer": 2,
+        "explanation": "Evidence gives someone a way to judge the contribution."
+      },
+      {
+        "question": "When should you keep a record of outcomes?",
+        "options": [
+          "Only the night before an appraisal",
+          "During normal progress updates",
+          "Only when someone complains"
+        ],
+        "answer": 1,
+        "explanation": "A current record is more reliable than a rushed reconstruction."
+      },
+      {
+        "question": "What makes a development conversation concrete?",
+        "options": [
+          "Examples of expectations and chances to demonstrate them",
+          "A promise of immediate promotion",
+          "Comparing yourself with every colleague"
+        ],
+        "answer": 0,
+        "explanation": "Specific expectations can guide the next piece of work."
+      }
+    ]
+  },
+  {
+    "id": "presenting-upwards",
+    "topic": "Career Skills",
+    "title": "Present the point before the spreadsheet",
+    "subtitle": "Help decision-makers understand what changes next.",
+    "symbol": "◎",
+    "style": 5,
+    "source": "NM Original · Workplace practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "presenting-upwards-1",
+        "title": "Start with the conclusion you can support",
+        "text": "State the issue, your recommendation and the reason it matters. Then show the evidence behind it. If the evidence is incomplete, say what remains uncertain rather than making the opening sound more definite than the analysis allows.",
+        "action": "Write a two-sentence opening before designing your next slide."
+      },
+      {
+        "id": "presenting-upwards-2",
+        "title": "Use a number with context",
+        "text": "“Costs rose by 8%” invites questions. Compared with which period or plan? What drove the change? Is it temporary or recurring? Provide the comparison and the driver you can substantiate, and keep speculation separate.",
+        "action": "For one figure, add its comparison period and the main confirmed driver."
+      },
+      {
+        "id": "presenting-upwards-3",
+        "title": "End with the choice or next step",
+        "text": "Make it clear whether you want approval, direction, resources or simply awareness. Present options where a choice exists and name the practical consequence of waiting. Do not make the audience search through the appendix to discover your request.",
+        "action": "Finish with: “The decision needed today is…”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should lead a decision-focused presentation?",
+        "options": [
+          "A supported conclusion and why it matters",
+          "Every calculation in working-paper order",
+          "An unexplained acronym list"
+        ],
+        "answer": 0,
+        "explanation": "The opening should orient the audience before the detail."
+      },
+      {
+        "question": "What makes “costs rose by 8%” interpretable?",
+        "options": [
+          "A larger font only",
+          "A comparison period and supported explanation",
+          "A claim that percentages explain themselves"
+        ],
+        "answer": 1,
+        "explanation": "A number needs context to support a useful judgment."
+      },
+      {
+        "question": "What should the ending make clear?",
+        "options": [
+          "That the presenter used many slides",
+          "That nobody may ask questions",
+          "The decision or next step required"
+        ],
+        "answer": 2,
+        "explanation": "A clear request connects the analysis to action."
+      }
+    ]
   }
 ]

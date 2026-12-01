@@ -4,7 +4,7 @@ The original video player now links to `/learn.html`. The learning area adds top
 
 ## Content and quizzes
 
-The initial catalogue contains 14 lessons, 42 original idea cards and 42 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
+The initial catalogue contains 28 lessons, 84 original idea cards and 84 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
 
 Adding curated lessons requires editing `assets/content.json` with unique lesson/idea IDs and a quiz. `npm test` validates all bundled questions. A large ongoing catalogue, editorial workflow, licensed modern-book coverage and automatic AI summarisation remain future content work; they are not represented by fake content counts or generated community activity.
 
@@ -67,3 +67,8 @@ People & relationships adds six original lessons: active listening, assertivenes
 Listening remains free and device-based, as requested. Automatic selection favours English voices with natural/neural/enhanced labels when present, waits for asynchronous voice discovery, and offers a preview. Sentence-sized chunks, a 0.95 default rate and brief pauses improve delivery. Installed voice quality, background operation and actual Samsung audio remain device-dependent; no cloud narration or paid service is enabled.
 
 Share opens an image/text choice. Images render locally as 1080×1350 portrait or 1080×1080 square PNGs in olive or plum, with Edge branding, an orbital emblem and source credit. Users can edit an excerpt, preview, use native file sharing or download a PNG. Private reflections are excluded. Overflow is rejected rather than silently clipping. Actual share-sheet availability depends on the browser; the local browser verified a PNG download, both layout previews and the settings UI.
+
+
+## Workplace Edge content expansion
+
+Adds 14 original lessons, 42 idea cards and 42 explained quiz questions. A dedicated Workplace Edge page groups Workplace Politics, Corporate Jargon and Career Skills, with topic filters, search, a home shortcut, settings link and a guided learning path. It covers influence maps, gossip and credit, common meeting/delivery/financial terminology, managing up, cross-team influence, negotiation, feedback, difficult colleagues, meetings, email, career visibility and presenting to decision-makers. Definitions are general educational explanations; the scenarios do not claim to describe an employer’s specific policies. All existing listening, saving, reviews, image sharing and quizzes apply to the new lessons.
