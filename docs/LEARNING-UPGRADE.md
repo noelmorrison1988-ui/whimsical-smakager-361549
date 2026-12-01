@@ -4,7 +4,7 @@ The original video player now links to `/learn.html`. The learning area adds top
 
 ## Content and quizzes
 
-The initial catalogue contains eight lessons, 24 original idea cards and 24 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
+The initial catalogue contains 14 lessons, 42 original idea cards and 42 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
 
 Adding curated lessons requires editing `assets/content.json` with unique lesson/idea IDs and a quiz. `npm test` validates all bundled questions. A large ongoing catalogue, editorial workflow, licensed modern-book coverage and automatic AI summarisation remain future content work; they are not represented by fake content counts or generated community activity.
 
@@ -58,3 +58,12 @@ A full-scale curated catalogue, continuous content delivery, native Android pack
 The learning header and primary navigation now both expose Watch videos, and the original player links back to Read & quiz. The original video catalogue, playback controls, TV mode and 48-hour news discovery remain intact.
 
 Review uses saved, available ideas. New saves are immediately due; after revealing a card, Needs practice schedules one day, Remembered schedules at least three days (doubling the previous interval), and Easy schedules at least seven days (tripling it), capped at 60 days. Reviews are stored in the `reviews` state section, backed up and merged across signed-in devices. Unsave or delete an idea to remove it from review. The home screen shows a due count and a shortcut. Mobile keeps Watch videos, Discover, My library, Review and Quizzes visible, with the remaining destinations in settings.
+
+
+## People, free narration and share images
+
+People & relationships adds six original lessons: active listening, assertiveness, boundaries, gentle conflict, everyday connection and repair. Each has three idea cards and three explained quiz questions. Selected lessons link to further reading from Barnard College and The Gottman Institute; these are original educational notes and examples, not Deepstash catalogue imports. The same public source types (books, articles, podcasts and videos) can support editorial work, but no Deepstash content API or internal pipeline is integrated, and automatic source-to-lesson generation is not claimed.
+
+Listening remains free and device-based, as requested. Automatic selection favours English voices with natural/neural/enhanced labels when present, waits for asynchronous voice discovery, and offers a preview. Sentence-sized chunks, a 0.95 default rate and brief pauses improve delivery. Installed voice quality, background operation and actual Samsung audio remain device-dependent; no cloud narration or paid service is enabled.
+
+Share opens an image/text choice. Images render locally as 1080×1350 portrait or 1080×1080 square PNGs in olive or plum, with Edge branding, an orbital emblem and source credit. Users can edit an excerpt, preview, use native file sharing or download a PNG. Private reflections are excluded. Overflow is rejected rather than silently clipping. Actual share-sheet availability depends on the browser; the local browser verified a PNG download, both layout previews and the settings UI.

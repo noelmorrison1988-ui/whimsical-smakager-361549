@@ -502,5 +502,383 @@
         "explanation": "Clear signals connect a change of plan to changing facts."
       }
     ]
+  },
+  {
+    "id": "listening",
+    "topic": "Interpersonal Skills",
+    "title": "Listen to understand, not to reload",
+    "subtitle": "Give someone the experience of being heard.",
+    "symbol": "◉",
+    "style": 2,
+    "source": "NM Original · Further reading: Barnard, Active Listening",
+    "sourceURL": "https://cep.barnard.edu/active-listening",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "listening-1",
+        "title": "Let the thought finish",
+        "text": "Give the speaker space to complete their point. Notice when you start preparing your defence or your next story. Bring your attention back before responding.",
+        "action": "In your next conversation, wait a beat before you answer."
+      },
+      {
+        "id": "listening-2",
+        "title": "Check the meaning",
+        "text": "Put the main point into your own words and invite a correction. A summary is a check, not proof that you already understand.",
+        "action": "Try: “Have I understood that the deadline worries you most?”"
+      },
+      {
+        "id": "listening-3",
+        "title": "Stay curious",
+        "text": "Ask a question that helps the speaker explain, rather than one that supplies your preferred answer.",
+        "action": "Ask: “Which part would you like me to understand better?”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A colleague pauses while explaining a concern. What helps?",
+        "options": [
+          "Immediately tell a similar story",
+          "Allow a moment before responding",
+          "Finish their sentence"
+        ],
+        "answer": 1,
+        "explanation": "A pause gives the speaker room to finish."
+      },
+      {
+        "question": "What is a useful summary followed by?",
+        "options": [
+          "A chance to correct your understanding",
+          "A verdict about their personality",
+          "An unrelated solution"
+        ],
+        "answer": 0,
+        "explanation": "Invite correction so you can check meaning."
+      },
+      {
+        "question": "Which question leaves room for their perspective?",
+        "options": [
+          "You agree with me, right?",
+          "Why are you so difficult?",
+          "What matters most to you here?"
+        ],
+        "answer": 2,
+        "explanation": "An open question lets them explain their priorities."
+      }
+    ]
+  },
+  {
+    "id": "assertiveness",
+    "topic": "Interpersonal Skills",
+    "title": "Be direct without becoming demanding",
+    "subtitle": "Say what you need while leaving room for a real answer.",
+    "symbol": "◇",
+    "style": 0,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "assertiveness-1",
+        "title": "Make a request people can answer",
+        "text": "“Be more supportive” is difficult to act on. “Can you check this draft before three?” gives the other person a clear choice. State the task and the time, then listen to the answer.",
+        "action": "Turn one vague wish into a specific request."
+      },
+      {
+        "id": "assertiveness-2",
+        "title": "Separate your view from a verdict",
+        "text": "You can speak firmly without claiming that your interpretation is the only possible one. Describe what you noticed, explain its effect and ask how the other person sees it.",
+        "action": "Try: “The figures changed after sign-off. That affects my deadline. What happened?”"
+      },
+      {
+        "id": "assertiveness-3",
+        "title": "Allow a genuine no",
+        "text": "A request leaves room for refusal or negotiation. If the answer must be yes, acknowledge the requirement and explain why, rather than disguising it as a free choice.",
+        "action": "Before asking, decide which parts are negotiable."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which request is easiest to respond to?",
+        "options": [
+          "Be helpful",
+          "Care more about this",
+          "Can you review page two by 14:00?"
+        ],
+        "answer": 2,
+        "explanation": "A clear task and time make a request actionable."
+      },
+      {
+        "question": "How can you express an interpretation accurately?",
+        "options": [
+          "Present it as your view and invite their perspective",
+          "Label the other person",
+          "Say everyone agrees with you"
+        ],
+        "answer": 0,
+        "explanation": "Own your interpretation rather than treating it as an established fact."
+      },
+      {
+        "question": "What distinguishes a request from a demand?",
+        "options": [
+          "A request is always quiet",
+          "A request allows a genuine answer",
+          "A request never mentions a deadline"
+        ],
+        "answer": 1,
+        "explanation": "Requests can be firm and specific while allowing negotiation."
+      }
+    ]
+  },
+  {
+    "id": "boundaries",
+    "topic": "Interpersonal Skills",
+    "title": "Boundaries you can actually keep",
+    "subtitle": "Define your availability with clarity and care.",
+    "symbol": "▱",
+    "style": 4,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "boundaries-1",
+        "title": "Describe your own limit",
+        "text": "A useful boundary tells someone what you can do or what action you will take. You can decide when to answer messages; you cannot control whether another person ever feels disappointed.",
+        "action": "Write: “I answer work messages until 17:00 and again the next morning.”"
+      },
+      {
+        "id": "boundaries-2",
+        "title": "Give an honest alternative",
+        "text": "You do not have to say yes to the whole request to offer something useful. Offer a smaller contribution only if it fits your real capacity.",
+        "action": "Try: “I cannot take over the project. I can review the plan for 15 minutes.”"
+      },
+      {
+        "id": "boundaries-3",
+        "title": "Repeat without building a courtroom",
+        "text": "A short explanation can be respectful. Repeatedly defending every detail can turn a practical limit into an argument. Restate the limit calmly and act consistently.",
+        "action": "Rehearse one sentence you can repeat without adding blame."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which boundary is within your control?",
+        "options": [
+          "You must never be upset",
+          "I will reply during my working hours",
+          "You must always understand me"
+        ],
+        "answer": 1,
+        "explanation": "Your actions and availability are within your control."
+      },
+      {
+        "question": "When is an alternative helpful?",
+        "options": [
+          "Whenever it avoids saying no",
+          "Only if it guarantees approval",
+          "When it fits your actual capacity"
+        ],
+        "answer": 2,
+        "explanation": "An alternative should be an honest offer, not another impossible commitment."
+      },
+      {
+        "question": "Someone asks again after you stated a limit. What can you do?",
+        "options": [
+          "Calmly repeat the limit",
+          "Invent an emergency",
+          "Attack their character"
+        ],
+        "answer": 0,
+        "explanation": "Consistency can be clearer than adding more justifications."
+      }
+    ]
+  },
+  {
+    "id": "gentle-conflict",
+    "topic": "Relationships",
+    "title": "Start the difficult conversation gently",
+    "subtitle": "Raise a problem while keeping respect in the room.",
+    "symbol": "◌",
+    "style": 5,
+    "source": "NM Original · Further reading: The Gottman Institute, Softening Start-Up",
+    "sourceURL": "https://www.gottman.com/blog/softening-startup/",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "gentle-conflict-1",
+        "title": "Name one concrete situation",
+        "text": "Describe a specific event rather than making a judgment about your partner’s character.",
+        "action": "Replace a global accusation with one observable example."
+      },
+      {
+        "id": "gentle-conflict-2",
+        "title": "Say what you feel and need",
+        "text": "Speak about your experience and make a clear, positive request. An accusation remains an accusation even when it starts with “I feel.”",
+        "action": "Try: “I felt rushed this morning. Could we plan tomorrow tonight?”"
+      },
+      {
+        "id": "gentle-conflict-3",
+        "title": "Keep warmth in the conversation",
+        "text": "A concern and an expression of appreciation can coexist. Courtesy does not require pretending the problem is unimportant.",
+        "action": "Name one thing you appreciate before asking for a change."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which opening describes a situation?",
+        "options": [
+          "You are selfish",
+          "You never care",
+          "We did not agree on tonight’s plans"
+        ],
+        "answer": 2,
+        "explanation": "A specific situation avoids a character judgment."
+      },
+      {
+        "question": "Which is a clear request?",
+        "options": [
+          "Could we choose a time together?",
+          "You should know already",
+          "Stop being impossible"
+        ],
+        "answer": 0,
+        "explanation": "A concrete request explains what you need."
+      },
+      {
+        "question": "Does “I feel you are useless” avoid blame?",
+        "options": [
+          "Yes, because it begins with I",
+          "No, it still judges the person",
+          "Only if said quietly"
+        ],
+        "answer": 1,
+        "explanation": "The content still attacks character."
+      }
+    ]
+  },
+  {
+    "id": "connection",
+    "topic": "Relationships",
+    "title": "Notice the small invitations",
+    "subtitle": "Make room for everyday moments of connection.",
+    "symbol": "✧",
+    "style": 3,
+    "source": "NM Original · Further reading: The Gottman Institute, Turn Towards Instead of Away",
+    "sourceURL": "https://www.gottman.com/blog/turn-toward-instead-of-away/",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "connection-1",
+        "title": "Notice a small invitation",
+        "text": "A comment, smile or request to look at something can be an invitation to connect. Notice it before returning to your task.",
+        "action": "When someone shares something small today, give it a moment of attention."
+      },
+      {
+        "id": "connection-2",
+        "title": "Respond in a workable way",
+        "text": "You may be busy and still acknowledge the invitation. If now is difficult, suggest a realistic time and follow through.",
+        "action": "Try: “I want to hear this. Can we talk when I finish in ten minutes?”"
+      },
+      {
+        "id": "connection-3",
+        "title": "Make your invitation clear",
+        "text": "Do not leave every wish for connection to guesswork. Explain what kind of attention you would value.",
+        "action": "Ask for a short walk, a conversation or a few uninterrupted minutes."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What might be a small invitation to connect?",
+        "options": [
+          "Sharing an interesting moment",
+          "Only announcing a crisis",
+          "Only a formal appointment"
+        ],
+        "answer": 0,
+        "explanation": "Everyday comments can invite attention."
+      },
+      {
+        "question": "You cannot talk immediately. What is a practical response?",
+        "options": [
+          "Ignore the person",
+          "Acknowledge them and suggest a realistic time",
+          "Promise to talk whenever"
+        ],
+        "answer": 1,
+        "explanation": "Recognition and follow-through make the response concrete."
+      },
+      {
+        "question": "How can you make your own invitation easier to recognise?",
+        "options": [
+          "Expect mind-reading",
+          "Test whether they notice silence",
+          "Ask clearly for the time or attention you want"
+        ],
+        "answer": 2,
+        "explanation": "A clear request reduces guesswork."
+      }
+    ]
+  },
+  {
+    "id": "repair",
+    "topic": "Relationships",
+    "title": "Repair the moment, not just the wording",
+    "subtitle": "Take responsibility and make the next conversation easier.",
+    "symbol": "↻",
+    "style": 1,
+    "source": "NM Original",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "repair-1",
+        "title": "Own the part you can change",
+        "text": "You can acknowledge interrupting or speaking sharply without agreeing with every claim in the argument. Be precise about your own action.",
+        "action": "Try: “I interrupted you twice. I want to hear the rest.”"
+      },
+      {
+        "id": "repair-2",
+        "title": "Ask what was missed",
+        "text": "Before defending your intention, find out what the other person heard and what remains unresolved. Their explanation gives you something specific to respond to.",
+        "action": "Ask: “What did I miss when you were explaining that?”"
+      },
+      {
+        "id": "repair-3",
+        "title": "Agree on a small next step",
+        "text": "An apology is easier to assess when it connects to a visible action. Choose something specific and check whether it actually helps.",
+        "action": "Agree on one change for the next conversation, such as taking turns to finish."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which response takes specific responsibility?",
+        "options": [
+          "Sorry you are so sensitive",
+          "I interrupted; please finish your point",
+          "You made me react"
+        ],
+        "answer": 1,
+        "explanation": "It identifies your action without assigning blame."
+      },
+      {
+        "question": "What can you ask before defending your intention?",
+        "options": [
+          "Why are you always wrong?",
+          "Can we pretend nothing happened?",
+          "What did you hear me saying?"
+        ],
+        "answer": 2,
+        "explanation": "It helps you understand the effect of your words."
+      },
+      {
+        "question": "Which next step is easiest to check?",
+        "options": [
+          "Let each person finish before replying",
+          "Never disagree again",
+          "Just be better"
+        ],
+        "answer": 0,
+        "explanation": "An observable action is easier to practise and evaluate."
+      }
+    ]
   }
 ]
