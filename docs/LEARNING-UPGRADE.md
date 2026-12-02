@@ -4,7 +4,7 @@ The original video player now links to `/learn.html`. The learning area adds top
 
 ## Content and quizzes
 
-The initial catalogue contains 44 lessons, 132 original idea cards and 132 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
+The initial catalogue contains 87 lessons, 261 original idea cards and 261 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
 
 Adding curated lessons requires editing `assets/content.json` with unique lesson/idea IDs and a quiz. `npm test` validates all bundled questions. A large ongoing catalogue, editorial workflow, licensed modern-book coverage and automatic AI summarisation remain future content work; they are not represented by fake content counts or generated community activity.
 
@@ -79,3 +79,14 @@ Adds 14 original lessons, 42 idea cards and 42 explained quiz questions. A dedic
 Adds 16 lessons with 48 cards, practical prompts and 48 explained quiz questions: four interpersonal lessons, four life skills lessons, four confidence lessons and four selected-book-idea lessons. Personal Growth has topic filters, author/content search, home and settings shortcuts and four guided paths. Existing classic book notes also appear in its book filter.
 
 New book lessons cover selected ideas from Atomic Habits (the author’s published Chapter 2 excerpt), Mindset (concepts cross-checked against Stanford’s explanation), How to Live on 24 Hours a Day (a selected premise and labelled modern application, with the 1910 preview) and The Enchiridion (selected sections, Carter translation via MIT). Each has an explicit scope note and source attribution. These are concise original educational notes and quizzes, not complete modern-book synopses or copied catalogue text. Confidence lessons offer ordinary practice prompts, not promises of treatment or guaranteed outcomes.
+
+
+## Leadership, careers, business and the 33-book collection
+
+Adds twelve applied lessons: two each for Leadership, Team Management, Interviews, Salary Negotiation, Entrepreneurship and Sales. Six guided paths connect these modules to relevant book notes. Salary notes concern preparation and comparing terms; they make no salary guarantee or jurisdiction-specific legal/tax claim.
+
+The Book Shelf contains the three reference titles (Building a StoryBrand, Atomic Habits and The Millionaire Next Door) and 30 related selections. Two existing book lessons are reused; 31 new selected-idea lessons add 93 cards and 93 explained questions. With the applied modules, this update adds 43 lessons, 129 cards and 129 questions. Total catalogue: 87 lessons, 261 cards and 261 questions.
+
+`assets/books.json` records title, author, category, source URL, lesson link, selection reason and scope for all 33 entries. `docs/BOOK-COLLECTION.md` lists the collection. The selection is curated by topic relevance, not a claimed objective top-30 sales ranking. Book notes paraphrase a small selection of concepts checked against public author/publisher overviews or excerpts. Edge exercises and quizzes are original applications. No full modern books, paid summaries or third-party cover artwork are republished. Covers on the shelf are original typographic UI artwork.
+
+Book Shelf has category and author/title search, direct read and quiz controls, source links, and reference/related labels. The catalogue is cached for offline access with the existing learning shell. Existing saves, reading history, quiz history, reviews, listening and image sharing work with the new lesson IDs. New library navigation is available on desktop, the home banners and learning settings; mobile retains its existing compact bottom navigation.

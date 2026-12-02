@@ -2774,5 +2774,2776 @@
       }
     ],
     "summaryScope": "Selected ideas from sections 1 and 49, Elizabeth Carter translation; modern practice prompts are Edge applications, not quotations."
+  },
+  {
+    "id": "book-storybrand",
+    "topic": "Book Ideas",
+    "title": "Building a StoryBrand: selected ideas",
+    "subtitle": "Ideas from Donald Miller · Entrepreneurship & Sales",
+    "symbol": "✧",
+    "style": 1,
+    "source": "Book ideas · Building a StoryBrand — Donald Miller",
+    "sourceURL": "https://storybrand.com/building-a-storybrand-book-old/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "storybrand",
+    "ideas": [
+      {
+        "id": "book-storybrand-1",
+        "title": "Make the customer central",
+        "text": "Miller frames the customer as the person pursuing a goal, with the business helping rather than claiming the spotlight.",
+        "action": "Edge practice: Rewrite your offer around the customer’s desired result."
+      },
+      {
+        "id": "book-storybrand-2",
+        "title": "Explain your help clearly",
+        "text": "The framework favours a message that makes the problem, help offered and next step understandable.",
+        "action": "Edge practice: Remove one vague claim from your homepage."
+      },
+      {
+        "id": "book-storybrand-3",
+        "title": "Invite an appropriate next step",
+        "text": "A clear invitation gives an interested person a way to proceed. The invitation should match what the service actually offers.",
+        "action": "Edge practice: Write one concrete call to action."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which opening is most customer-centred?",
+        "options": [
+          "We are amazing",
+          "Here is the problem we help you solve",
+          "Our logo has changed"
+        ],
+        "answer": 1,
+        "explanation": "Begin with the customer’s situation, not company praise."
+      },
+      {
+        "question": "A visitor cannot explain your service. What helps?",
+        "options": [
+          "Add more acronyms",
+          "List every internal achievement",
+          "Describe the problem and next step plainly"
+        ],
+        "answer": 2,
+        "explanation": "Clarity makes the proposed help easier to understand."
+      },
+      {
+        "question": "Which invitation tells a reader what to do?",
+        "options": [
+          "Book a discovery call",
+          "Achieve limitless greatness",
+          "Explore revolutionary synergy"
+        ],
+        "answer": 0,
+        "explanation": "A concrete action is easier to follow."
+      }
+    ]
+  },
+  {
+    "id": "book-millionaire-next-door",
+    "topic": "Book Ideas",
+    "title": "The Millionaire Next Door: selected ideas",
+    "subtitle": "Ideas from Thomas J. Stanley & William D. Danko · Money & Decisions",
+    "symbol": "◎",
+    "style": 2,
+    "source": "Book ideas · The Millionaire Next Door — Stanley & Danko",
+    "sourceURL": "https://www.simonandschuster.com/books/The-Millionaire-Next-Door/Thomas-J-Stanley/9781589795471",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "millionaire-next-door",
+    "ideas": [
+      {
+        "id": "book-millionaire-next-door-1",
+        "title": "Appearance is not a balance sheet",
+        "text": "Stanley and Danko challenge the assumption that conspicuous spending reliably reveals accumulated wealth. Their observations describe a particular researched population.",
+        "action": "Edge practice: Separate visible possessions from what you actually know."
+      },
+      {
+        "id": "book-millionaire-next-door-2",
+        "title": "Income and accumulated wealth differ",
+        "text": "The book distinguishes earning a substantial income from retaining resources over time. They are related but not identical.",
+        "action": "Edge practice: Label a financial figure as income, spending or assets."
+      },
+      {
+        "id": "book-millionaire-next-door-3",
+        "title": "Examine habits, not status signals",
+        "text": "The authors draw attention to ordinary financial behaviours behind outward impressions. A historical observation is not a guarantee about any individual.",
+        "action": "Edge practice: Notice one assumption you make from appearances."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Does an expensive car establish someone’s net worth?",
+        "options": [
+          "Yes, always",
+          "Only if it is new",
+          "No, possessions alone do not show assets and debts"
+        ],
+        "answer": 2,
+        "explanation": "Visible spending is incomplete financial information."
+      },
+      {
+        "question": "Which distinction is useful?",
+        "options": [
+          "Income is a flow; accumulated wealth is different",
+          "Income and wealth are identical",
+          "Spending proves saving"
+        ],
+        "answer": 0,
+        "explanation": "Different measures answer different questions."
+      },
+      {
+        "question": "How should you use the book’s observations?",
+        "options": [
+          "As proof about every wealthy person",
+          "As prompts to question assumptions",
+          "As a guaranteed investment plan"
+        ],
+        "answer": 1,
+        "explanation": "Observations should not become universal predictions."
+      }
+    ]
+  },
+  {
+    "id": "book-seven-habits",
+    "topic": "Book Ideas",
+    "title": "The 7 Habits of Highly Effective People: selected ideas",
+    "subtitle": "Ideas from Stephen R. Covey · Habits & Life Skills",
+    "symbol": "☉",
+    "style": 4,
+    "source": "Book ideas · The 7 Habits of Highly Effective People — Stephen R. Covey",
+    "sourceURL": "https://www.franklincovey.com/books/the-7-habits-of-highly-effective-people/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "seven-habits",
+    "ideas": [
+      {
+        "id": "book-seven-habits-1",
+        "title": "Choose a response deliberately",
+        "text": "Covey emphasises personal responsibility and action rather than treating every response as dictated by circumstances.",
+        "action": "Edge practice: Identify one response you can choose today."
+      },
+      {
+        "id": "book-seven-habits-2",
+        "title": "Know the intended destination",
+        "text": "Clarifying the result you want can help you judge which activities serve it. Busyness alone does not establish direction.",
+        "action": "Edge practice: Define the outcome before making a task list."
+      },
+      {
+        "id": "book-seven-habits-3",
+        "title": "Understand before pressing your case",
+        "text": "The habits include giving another person’s meaning serious attention before trying to persuade them.",
+        "action": "Edge practice: Summarise their view and invite correction."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A deadline changes. What is within your next action?",
+        "options": [
+          "Control everyone’s feelings",
+          "Clarify priorities and your response",
+          "Erase the change"
+        ],
+        "answer": 1,
+        "explanation": "Focus on the part you can act on."
+      },
+      {
+        "question": "What should guide a project’s activity list?",
+        "options": [
+          "The longest possible list",
+          "Who sounds busiest",
+          "A clear intended result"
+        ],
+        "answer": 2,
+        "explanation": "Activities need a purpose."
+      },
+      {
+        "question": "What is a useful first step in disagreement?",
+        "options": [
+          "Check what the other person means",
+          "Prepare a rebuttal immediately",
+          "Assume their motive"
+        ],
+        "answer": 0,
+        "explanation": "Understanding makes the actual difference clearer."
+      }
+    ]
+  },
+  {
+    "id": "book-win-friends",
+    "topic": "Book Ideas",
+    "title": "How to Win Friends and Influence People: selected ideas",
+    "subtitle": "Ideas from Dale Carnegie · Habits & Life Skills",
+    "symbol": "▦",
+    "style": 5,
+    "source": "Book ideas · How to Win Friends and Influence People — Dale Carnegie",
+    "sourceURL": "https://www.simonandschuster.com/books/How-to-Win-Friends-and-Influence-People/Dale-Carnegie/Dale-Carnegie-Books/9780671027032",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "win-friends",
+    "ideas": [
+      {
+        "id": "book-win-friends-1",
+        "title": "Take a genuine interest",
+        "text": "Carnegie’s relationship advice centres on attention to other people rather than constant self-promotion.",
+        "action": "Edge practice: Ask one follow-up about something someone mentioned."
+      },
+      {
+        "id": "book-win-friends-2",
+        "title": "Make appreciation specific",
+        "text": "Recognition is more meaningful when it names something real. Empty flattery is different from noticing a useful contribution.",
+        "action": "Edge practice: Thank someone for a concrete action."
+      },
+      {
+        "id": "book-win-friends-3",
+        "title": "Consider their perspective",
+        "text": "Persuasion can begin by understanding the other person’s concerns rather than assuming your own viewpoint is sufficient.",
+        "action": "Edge practice: Ask what matters most to them."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which response demonstrates interest?",
+        "options": [
+          "An unrelated boast",
+          "Finishing their sentence",
+          "A relevant follow-up question"
+        ],
+        "answer": 2,
+        "explanation": "Interest connects to their actual contribution."
+      },
+      {
+        "question": "Which appreciation is most grounded?",
+        "options": [
+          "Your checks caught the missing entry",
+          "You are perfect at everything",
+          "You must help because I praised you"
+        ],
+        "answer": 0,
+        "explanation": "Specific recognition is based on an observable contribution."
+      },
+      {
+        "question": "Before proposing a change, what helps?",
+        "options": [
+          "Ignore their priorities",
+          "Understand the person’s concern",
+          "Repeat your demand"
+        ],
+        "answer": 1,
+        "explanation": "A proposal is easier to evaluate when concerns are understood."
+      }
+    ]
+  },
+  {
+    "id": "book-influence",
+    "topic": "Book Ideas",
+    "title": "Influence: selected ideas",
+    "subtitle": "Ideas from Robert B. Cialdini · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · Influence — Robert B. Cialdini",
+    "sourceURL": "https://cialdini.com/books/influence",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "influence",
+    "ideas": [
+      {
+        "id": "book-influence-1",
+        "title": "Notice persuasive cues",
+        "text": "Cialdini describes recurring social cues that can affect agreement. Recognising a cue does not establish that a claim is true.",
+        "action": "Edge practice: Identify one cue in a recent advert."
+      },
+      {
+        "id": "book-influence-2",
+        "title": "Check authority and relevance",
+        "text": "An impressive title is useful only when the person’s expertise is relevant to the decision.",
+        "action": "Edge practice: Check the specific expertise behind a claim."
+      },
+      {
+        "id": "book-influence-3",
+        "title": "Use influence transparently",
+        "text": "An ethical application helps someone understand a real choice instead of inventing pressure or hiding information.",
+        "action": "Edge practice: Remove a misleading urgency claim."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Many people buy a product. What still needs checking?",
+        "options": [
+          "Whether it suits the actual need",
+          "Nothing; popularity proves fit",
+          "Only the logo"
+        ],
+        "answer": 0,
+        "explanation": "Social proof is not the same as product suitability."
+      },
+      {
+        "question": "What makes an expert’s view relevant?",
+        "options": [
+          "A title in any field",
+          "Appropriate expertise and evidence",
+          "A large follower count alone"
+        ],
+        "answer": 1,
+        "explanation": "Authority should be relevant to the question."
+      },
+      {
+        "question": "Which scarcity statement is responsible?",
+        "options": [
+          "Pretend the offer ends tonight",
+          "Hide that stock is plentiful",
+          "Only three appointments genuinely remain"
+        ],
+        "answer": 2,
+        "explanation": "A persuasive cue should reflect reality."
+      }
+    ]
+  },
+  {
+    "id": "book-never-split",
+    "topic": "Book Ideas",
+    "title": "Never Split the Difference: selected ideas",
+    "subtitle": "Ideas from Chris Voss & Tahl Raz · Career & Negotiation",
+    "symbol": "✧",
+    "style": 1,
+    "source": "Book ideas · Never Split the Difference — Chris Voss & Tahl Raz",
+    "sourceURL": "https://www.blackswanltd.com/never-split-the-difference",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "never-split",
+    "ideas": [
+      {
+        "id": "book-never-split-1",
+        "title": "Understand the other perspective",
+        "text": "Voss emphasises recognising the other person’s concerns and emotions in negotiation, without confusing recognition with agreement.",
+        "action": "Edge practice: State their concern and ask if you understood."
+      },
+      {
+        "id": "book-never-split-2",
+        "title": "Use questions to expose constraints",
+        "text": "Open questions can reveal how a proposed arrangement would work and what prevents it.",
+        "action": "Edge practice: Ask how an important constraint could be handled."
+      },
+      {
+        "id": "book-never-split-3",
+        "title": "Leave room for a real answer",
+        "text": "A pressured yes may conceal unresolved concerns. Explore the meaning of the answer rather than treating one word as completion.",
+        "action": "Edge practice: Ask what remains unresolved before confirming."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does acknowledging a concern establish?",
+        "options": [
+          "That you surrendered",
+          "That you heard it, not that you accepted every demand",
+          "That the concern is proven"
+        ],
+        "answer": 1,
+        "explanation": "Understanding and agreement are different."
+      },
+      {
+        "question": "A proposal seems impractical. What helps?",
+        "options": [
+          "Pretend it is feasible",
+          "Threaten immediately",
+          "Ask how it would work within the constraint"
+        ],
+        "answer": 2,
+        "explanation": "Questions can clarify feasibility."
+      },
+      {
+        "question": "Someone agrees hesitantly. What should you check?",
+        "options": [
+          "Whether concerns or implementation issues remain",
+          "Whether you can stop listening",
+          "How to increase pressure"
+        ],
+        "answer": 0,
+        "explanation": "An agreement needs more than an isolated yes."
+      }
+    ]
+  },
+  {
+    "id": "book-getting-yes",
+    "topic": "Book Ideas",
+    "title": "Getting to Yes: selected ideas",
+    "subtitle": "Ideas from Roger Fisher, William Ury & Bruce Patton · Career & Negotiation",
+    "symbol": "◎",
+    "style": 2,
+    "source": "Book ideas · Getting to Yes — Fisher, Ury & Patton",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "getting-yes",
+    "ideas": [
+      {
+        "id": "book-getting-yes-1",
+        "title": "Look beneath stated positions",
+        "text": "The book distinguishes a demand from the underlying interest it is intended to satisfy.",
+        "action": "Edge practice: Ask what the proposed deadline protects."
+      },
+      {
+        "id": "book-getting-yes-2",
+        "title": "Create options before choosing",
+        "text": "Considering several ways to meet important interests may reveal possibilities that one fixed proposal hides.",
+        "action": "Edge practice: List two workable packages before deciding."
+      },
+      {
+        "id": "book-getting-yes-3",
+        "title": "Use a defensible basis",
+        "text": "Criteria outside personal insistence can help evaluate a proposal. Clarify your practical alternative if agreement is unavailable.",
+        "action": "Edge practice: Name one relevant comparison and your fallback."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Two teams demand different dates. What helps first?",
+        "options": [
+          "Split the dates automatically",
+          "Attack the teams",
+          "Understand the reasons behind each date"
+        ],
+        "answer": 2,
+        "explanation": "Interests explain why a position matters."
+      },
+      {
+        "question": "Why develop more than one option?",
+        "options": [
+          "To compare ways of meeting the interests",
+          "To avoid ever deciding",
+          "To conceal the real request"
+        ],
+        "answer": 0,
+        "explanation": "Options give the negotiation something to compare."
+      },
+      {
+        "question": "What is a useful comparison for a proposal?",
+        "options": [
+          "Who speaks loudest",
+          "A relevant, explainable criterion",
+          "An invented number"
+        ],
+        "answer": 1,
+        "explanation": "Criteria should be relevant and defensible."
+      }
+    ]
+  },
+  {
+    "id": "book-crucial-conversations",
+    "topic": "Book Ideas",
+    "title": "Crucial Conversations: selected ideas",
+    "subtitle": "Ideas from Joseph Grenny, Kerry Patterson, Ron McMillan, Al Switzler & Emily Gregory · Leadership & Teams",
+    "symbol": "◇",
+    "style": 3,
+    "source": "Book ideas · Crucial Conversations — Grenny and colleagues",
+    "sourceURL": "https://cruciallearning.com/books/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "crucial-conversations",
+    "ideas": [
+      {
+        "id": "book-crucial-conversations-1",
+        "title": "Recognise a high-stakes conversation",
+        "text": "The book addresses discussions where important outcomes, differing views and strong emotions can make dialogue difficult.",
+        "action": "Edge practice: Name what matters in a difficult discussion."
+      },
+      {
+        "id": "book-crucial-conversations-2",
+        "title": "Keep dialogue possible",
+        "text": "When people withdraw or attack, the exchange loses useful information. A practical application is to clarify purpose and invite the missing perspective.",
+        "action": "Edge practice: Ask what would help the conversation continue respectfully."
+      },
+      {
+        "id": "book-crucial-conversations-3",
+        "title": "Move from discussion to clarity",
+        "text": "After exploring views, check what was decided and what remains open. Edge application: record the owner and next step.",
+        "action": "Edge practice: Summarise the decision and follow-up."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What makes a conversation crucial in this sense?",
+        "options": [
+          "Important stakes with differing views or strong emotion",
+          "Its length alone",
+          "The room size"
+        ],
+        "answer": 0,
+        "explanation": "The issue is the quality of dialogue under pressure."
+      },
+      {
+        "question": "A colleague stops contributing. What helps?",
+        "options": [
+          "Declare silence to be agreement",
+          "Check their concern and invite their view",
+          "Humiliate them"
+        ],
+        "answer": 1,
+        "explanation": "Participation should not be confused with compliance."
+      },
+      {
+        "question": "What should a closing recap clarify?",
+        "options": [
+          "Only who won",
+          "That no questions are allowed",
+          "Decision, owner and next action"
+        ],
+        "answer": 2,
+        "explanation": "A useful discussion needs a clear follow-through."
+      }
+    ]
+  },
+  {
+    "id": "book-radical-candor",
+    "topic": "Book Ideas",
+    "title": "Radical Candor: selected ideas",
+    "subtitle": "Ideas from Kim Scott · Leadership & Teams",
+    "symbol": "☉",
+    "style": 4,
+    "source": "Book ideas · Radical Candor — Kim Scott",
+    "sourceURL": "https://www.radicalcandor.com/frequently-asked-questions",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "radical-candor",
+    "ideas": [
+      {
+        "id": "book-radical-candor-1",
+        "title": "Combine care with directness",
+        "text": "Scott places personal care alongside a willingness to address a real issue directly. Either dimension alone is incomplete.",
+        "action": "Edge practice: State a concern with a specific example."
+      },
+      {
+        "id": "book-radical-candor-2",
+        "title": "Do not confuse honesty with aggression",
+        "text": "A blunt personal attack is not made useful merely by calling it honest. Focus on the work and the change needed.",
+        "action": "Edge practice: Replace a label with an observable behaviour."
+      },
+      {
+        "id": "book-radical-candor-3",
+        "title": "Invite feedback too",
+        "text": "A practical application is to ask how your own leadership is affecting others, then respond without punishing the answer.",
+        "action": "Edge practice: Ask for one thing you could improve."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which response combines care and directness?",
+        "options": [
+          "Hide the issue to remain liked",
+          "Discuss the missed standard respectfully",
+          "Insult the person"
+        ],
+        "answer": 1,
+        "explanation": "Kindness and clarity can coexist."
+      },
+      {
+        "question": "Which feedback stays useful?",
+        "options": [
+          "You are useless",
+          "Everyone dislikes you",
+          "The handover omitted the agreed figures"
+        ],
+        "answer": 2,
+        "explanation": "Describe the issue rather than attacking identity."
+      },
+      {
+        "question": "What supports a two-way feedback culture?",
+        "options": [
+          "Welcoming a specific concern about your own behaviour",
+          "Requesting praise only",
+          "Defending before listening"
+        ],
+        "answer": 0,
+        "explanation": "Feedback should not flow in only one direction."
+      }
+    ]
+  },
+  {
+    "id": "book-dare-lead",
+    "topic": "Book Ideas",
+    "title": "Dare to Lead: selected ideas",
+    "subtitle": "Ideas from Brené Brown · Leadership & Teams",
+    "symbol": "▦",
+    "style": 5,
+    "source": "Book ideas · Dare to Lead — Brené Brown",
+    "sourceURL": "https://brenebrown.com/hubs/dare-to-lead/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "dare-lead",
+    "ideas": [
+      {
+        "id": "book-dare-lead-1",
+        "title": "Treat courage as practice",
+        "text": "Brown presents courageous leadership as skills and behaviours to develop, rather than a title or a performance of invulnerability.",
+        "action": "Edge practice: Name one honest conversation you have avoided."
+      },
+      {
+        "id": "book-dare-lead-2",
+        "title": "Make values visible in conduct",
+        "text": "A stated value matters when decisions and behaviour express it. Edge application: define what the value would look like in a meeting.",
+        "action": "Edge practice: Turn one team value into a concrete behaviour."
+      },
+      {
+        "id": "book-dare-lead-3",
+        "title": "Acknowledge limits without abandoning responsibility",
+        "text": "A leader can recognise uncertainty while remaining responsible for the next step.",
+        "action": "Edge practice: Say what you know and what you will check."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which action practises courage?",
+        "options": [
+          "Pretend to know everything",
+          "Avoid every difficult topic",
+          "Raise a relevant concern respectfully"
+        ],
+        "answer": 2,
+        "explanation": "The practice is a behaviour, not a pose."
+      },
+      {
+        "question": "What makes a value operational?",
+        "options": [
+          "An observable way to act",
+          "A poster alone",
+          "A slogan nobody can explain"
+        ],
+        "answer": 0,
+        "explanation": "Values need behavioural meaning."
+      },
+      {
+        "question": "What is an accountable response to uncertainty?",
+        "options": [
+          "Invent certainty",
+          "Name the gap and the plan to check it",
+          "Blame the team"
+        ],
+        "answer": 1,
+        "explanation": "Honesty should be paired with follow-through."
+      }
+    ]
+  },
+  {
+    "id": "book-leaders-eat-last",
+    "topic": "Book Ideas",
+    "title": "Leaders Eat Last: selected ideas",
+    "subtitle": "Ideas from Simon Sinek · Leadership & Teams",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · Leaders Eat Last — Simon Sinek",
+    "sourceURL": "https://simonsinek.com/books/leaders-eat-last",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "leaders-eat-last",
+    "ideas": [
+      {
+        "id": "book-leaders-eat-last-1",
+        "title": "Look after the conditions for cooperation",
+        "text": "Sinek focuses on leadership that prioritises people’s well-being and supports trust within a group.",
+        "action": "Edge practice: Ask what makes cooperation harder for the team."
+      },
+      {
+        "id": "book-leaders-eat-last-2",
+        "title": "Respond constructively to concerns",
+        "text": "Edge application: when someone reports a problem, examine it before punishing the messenger.",
+        "action": "Edge practice: Thank someone for raising an early risk."
+      },
+      {
+        "id": "book-leaders-eat-last-3",
+        "title": "Share responsibility, not only benefits",
+        "text": "Edge application: review whether leaders take responsibility for difficult decisions instead of transferring every cost to others.",
+        "action": "Edge practice: Name the responsibility you will retain."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which priority fits this leadership idea?",
+        "options": [
+          "Improve conditions for people to work together",
+          "Demand loyalty without support",
+          "Ignore avoidable obstacles"
+        ],
+        "answer": 0,
+        "explanation": "Team conditions are a leadership concern."
+      },
+      {
+        "question": "A teammate reports a risk. What helps?",
+        "options": [
+          "Attack their attitude immediately",
+          "Listen and decide what needs checking",
+          "Hide the risk"
+        ],
+        "answer": 1,
+        "explanation": "A constructive response keeps information available."
+      },
+      {
+        "question": "What demonstrates responsibility?",
+        "options": [
+          "Take credit only for success",
+          "Blame others automatically",
+          "Explain a decision and own your part"
+        ],
+        "answer": 2,
+        "explanation": "Leadership includes responsibility for difficult outcomes."
+      }
+    ]
+  },
+  {
+    "id": "book-start-why",
+    "topic": "Book Ideas",
+    "title": "Start with Why: selected ideas",
+    "subtitle": "Ideas from Simon Sinek · Entrepreneurship & Sales",
+    "symbol": "✧",
+    "style": 1,
+    "source": "Book ideas · Start with Why — Simon Sinek",
+    "sourceURL": "https://simonsinek.com/books/start-with-why",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "start-why",
+    "ideas": [
+      {
+        "id": "book-start-why-1",
+        "title": "Explain the purpose",
+        "text": "Sinek distinguishes why an organisation exists from what it sells or does.",
+        "action": "Edge practice: Describe the contribution behind your offer."
+      },
+      {
+        "id": "book-start-why-2",
+        "title": "Connect purpose with method",
+        "text": "The Golden Circle connects why, how and what. A purpose should have a practical relationship to the way work is done.",
+        "action": "Edge practice: Link one method to the purpose it serves."
+      },
+      {
+        "id": "book-start-why-3",
+        "title": "Test the claim against actions",
+        "text": "Edge application: compare the stated purpose with ordinary decisions rather than treating words as proof.",
+        "action": "Edge practice: Identify one decision that supports your stated purpose."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which statement expresses purpose?",
+        "options": [
+          "We sell an app",
+          "We help people regain control of their time",
+          "We have three packages"
+        ],
+        "answer": 1,
+        "explanation": "Purpose explains the intended contribution."
+      },
+      {
+        "question": "What does the how describe?",
+        "options": [
+          "A guarantee of success",
+          "The owner’s job title",
+          "The approach used to deliver the purpose"
+        ],
+        "answer": 2,
+        "explanation": "Method connects purpose to delivery."
+      },
+      {
+        "question": "How can you check a purpose statement?",
+        "options": [
+          "Compare it with actual choices",
+          "Count repeated slogans",
+          "Ignore contradictions"
+        ],
+        "answer": 0,
+        "explanation": "Actions show whether the purpose affects decisions."
+      }
+    ]
+  },
+  {
+    "id": "book-multipliers",
+    "topic": "Book Ideas",
+    "title": "Multipliers: selected ideas",
+    "subtitle": "Ideas from Liz Wiseman · Leadership & Teams",
+    "symbol": "◎",
+    "style": 2,
+    "source": "Book ideas · Multipliers — Liz Wiseman",
+    "sourceURL": "https://thewisemangroup.com/books/multipliers/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "multipliers",
+    "ideas": [
+      {
+        "id": "book-multipliers-1",
+        "title": "Make room for other people’s thinking",
+        "text": "Wiseman contrasts leaders who draw out others’ capability with behaviours that suppress it.",
+        "action": "Edge practice: Ask for ideas before giving your own answer."
+      },
+      {
+        "id": "book-multipliers-2",
+        "title": "Offer a meaningful challenge",
+        "text": "Edge application: set a clear stretch task while checking the resources and boundaries needed.",
+        "action": "Edge practice: Agree a challenge and available support."
+      },
+      {
+        "id": "book-multipliers-3",
+        "title": "Review your unintended effects",
+        "text": "A helpful intention can still leave little space for others. Check the effect of your behaviour rather than assuming it.",
+        "action": "Edge practice: Ask whether your advice helps or crowds out thinking."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How can a leader invite more thinking?",
+        "options": [
+          "Answer every question first",
+          "Reward agreement only",
+          "Hear team proposals before prescribing the solution"
+        ],
+        "answer": 2,
+        "explanation": "Give people room to contribute."
+      },
+      {
+        "question": "What belongs with a challenging task?",
+        "options": [
+          "A clear outcome and support",
+          "No context",
+          "An impossible promise"
+        ],
+        "answer": 0,
+        "explanation": "Challenge should not mean abandonment."
+      },
+      {
+        "question": "What should a leader examine?",
+        "options": [
+          "Only their good intentions",
+          "The actual effect of their behaviour",
+          "Whether they spoke the most"
+        ],
+        "answer": 1,
+        "explanation": "Intent and impact can differ."
+      }
+    ]
+  },
+  {
+    "id": "book-high-output",
+    "topic": "Book Ideas",
+    "title": "High Output Management: selected ideas",
+    "subtitle": "Ideas from Andrew S. Grove · Leadership & Teams",
+    "symbol": "◇",
+    "style": 3,
+    "source": "Book ideas · High Output Management — Andrew S. Grove",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove-former-chairman-and-ceo-of-intel/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "high-output",
+    "ideas": [
+      {
+        "id": "book-high-output-1",
+        "title": "Think about team output",
+        "text": "Grove treats management as work that helps a team produce results, rather than a record of the manager’s busyness.",
+        "action": "Edge practice: Name the output your team is responsible for."
+      },
+      {
+        "id": "book-high-output-2",
+        "title": "Choose useful management activities",
+        "text": "Edge application: look for an intervention that removes a recurring obstacle or improves a team’s capability.",
+        "action": "Edge practice: Identify one recurring bottleneck you can address."
+      },
+      {
+        "id": "book-high-output-3",
+        "title": "Use conversations to improve work",
+        "text": "The book discusses practical management processes. Edge application: use regular conversations to understand obstacles and agree action.",
+        "action": "Edge practice: Bring one real obstacle to your next one-to-one."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which measure is closest to team output?",
+        "options": [
+          "The agreed result delivered",
+          "Hours spent in meetings alone",
+          "Messages sent alone"
+        ],
+        "answer": 0,
+        "explanation": "Activity and output are different."
+      },
+      {
+        "question": "Which action could support several future tasks?",
+        "options": [
+          "Attend an irrelevant meeting",
+          "Fix a repeated handover problem",
+          "Rewrite every person’s work forever"
+        ],
+        "answer": 1,
+        "explanation": "A recurring obstacle can affect many outputs."
+      },
+      {
+        "question": "What makes a management conversation useful?",
+        "options": [
+          "A status performance only",
+          "Avoiding all difficult issues",
+          "An obstacle, a decision and a next step"
+        ],
+        "answer": 2,
+        "explanation": "The discussion should improve the work."
+      }
+    ]
+  },
+  {
+    "id": "book-five-dysfunctions",
+    "topic": "Book Ideas",
+    "title": "The Five Dysfunctions of a Team: selected ideas",
+    "subtitle": "Ideas from Patrick Lencioni · Leadership & Teams",
+    "symbol": "☉",
+    "style": 4,
+    "source": "Book ideas · The Five Dysfunctions of a Team — Patrick Lencioni",
+    "sourceURL": "https://www.tablegroup.com/topics-and-resources/teamwork-5-dysfunctions/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "five-dysfunctions",
+    "ideas": [
+      {
+        "id": "book-five-dysfunctions-1",
+        "title": "Build trust that permits honesty",
+        "text": "Lencioni’s framework places trust beneath a team’s ability to address disagreement and commitment.",
+        "action": "Edge practice: Admit one relevant gap and ask for input."
+      },
+      {
+        "id": "book-five-dysfunctions-2",
+        "title": "Clarify disagreement and commitment",
+        "text": "A polite meeting can conceal unresolved differences. Edge application: invite concerns, then confirm the actual decision.",
+        "action": "Edge practice: Ask what objection has not yet been discussed."
+      },
+      {
+        "id": "book-five-dysfunctions-3",
+        "title": "Keep attention on shared results",
+        "text": "The framework links accountability to collective outcomes rather than individual status alone.",
+        "action": "Edge practice: Name one result the team shares."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which behaviour allows useful honesty?",
+        "options": [
+          "Pretending nobody makes mistakes",
+          "Acknowledging a mistake without attacking others",
+          "Punishing every question"
+        ],
+        "answer": 1,
+        "explanation": "Trust should allow relevant information to surface."
+      },
+      {
+        "question": "Does silence establish commitment?",
+        "options": [
+          "Yes, always",
+          "Only from junior staff",
+          "No, check the decision and concerns"
+        ],
+        "answer": 2,
+        "explanation": "Silence can have several meanings."
+      },
+      {
+        "question": "What should accountability connect to?",
+        "options": [
+          "Agreed contributions and the shared result",
+          "Personal popularity",
+          "Who claims the most credit"
+        ],
+        "answer": 0,
+        "explanation": "Accountability needs a common purpose."
+      }
+    ]
+  },
+  {
+    "id": "book-coaching-habit",
+    "topic": "Book Ideas",
+    "title": "The Coaching Habit: selected ideas",
+    "subtitle": "Ideas from Michael Bungay Stanier · Leadership & Teams",
+    "symbol": "▦",
+    "style": 5,
+    "source": "Book ideas · The Coaching Habit — Michael Bungay Stanier",
+    "sourceURL": "https://www.mbs.works/books/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "coaching-habit",
+    "ideas": [
+      {
+        "id": "book-coaching-habit-1",
+        "title": "Stay curious before advising",
+        "text": "Bungay Stanier encourages making coaching part of ordinary conversations, with questions rather than immediate prescriptions.",
+        "action": "Edge practice: Ask one question before offering a solution."
+      },
+      {
+        "id": "book-coaching-habit-2",
+        "title": "Find the real challenge",
+        "text": "A first description may contain several problems. Edge application: ask which difficulty is most important for the person now.",
+        "action": "Edge practice: Separate the main challenge from surrounding detail."
+      },
+      {
+        "id": "book-coaching-habit-3",
+        "title": "Help the person choose action",
+        "text": "Edge application: let the person identify a workable step and the support required rather than making every decision for them.",
+        "action": "Edge practice: Ask what they will try next."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Someone brings a problem. What is a useful opening?",
+        "options": [
+          "Give your favourite answer immediately",
+          "Take the task away",
+          "Ask what is happening and what matters"
+        ],
+        "answer": 2,
+        "explanation": "Curiosity can clarify the actual issue."
+      },
+      {
+        "question": "What should the next question help reveal?",
+        "options": [
+          "The central challenge to work on",
+          "Who is easiest to blame",
+          "How to end quickly"
+        ],
+        "answer": 0,
+        "explanation": "Focus makes the conversation more useful."
+      },
+      {
+        "question": "Which ending preserves ownership?",
+        "options": [
+          "You make every choice for them",
+          "They choose a next step with agreed support",
+          "Nothing is agreed"
+        ],
+        "answer": 1,
+        "explanation": "Coaching can support action without taking over."
+      }
+    ]
+  },
+  {
+    "id": "book-first-90",
+    "topic": "Book Ideas",
+    "title": "The First 90 Days: selected ideas",
+    "subtitle": "Ideas from Michael D. Watkins · Career & Negotiation",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · The First 90 Days — Michael D. Watkins",
+    "sourceURL": "https://www.imd.org/research-knowledge/leadership/books/first-90-days",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "first-90",
+    "ideas": [
+      {
+        "id": "book-first-90-1",
+        "title": "Treat a new role as a transition",
+        "text": "Watkins presents career moves as periods requiring deliberate learning and adjustment, not just faster performance of the old job.",
+        "action": "Edge practice: List what you must learn in the new role."
+      },
+      {
+        "id": "book-first-90-2",
+        "title": "Check expectations early",
+        "text": "Edge application: clarify priorities, stakeholders and what success will mean before committing to a large plan.",
+        "action": "Edge practice: Ask your manager how progress will be judged."
+      },
+      {
+        "id": "book-first-90-3",
+        "title": "Plan early contribution realistically",
+        "text": "Edge application: identify useful early work while continuing to learn. Do not mistake urgency for understanding.",
+        "action": "Edge practice: Choose a bounded early contribution."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should a new role prompt?",
+        "options": [
+          "Learning its expectations and context",
+          "Repeating the old job unchanged",
+          "Immediate promises about everything"
+        ],
+        "answer": 0,
+        "explanation": "A transition changes what needs to be learned."
+      },
+      {
+        "question": "What is worth clarifying early?",
+        "options": [
+          "Only your desk location",
+          "Expected outcomes and priorities",
+          "How to avoid meeting colleagues"
+        ],
+        "answer": 1,
+        "explanation": "Expectations guide the transition."
+      },
+      {
+        "question": "Which early promise is most responsible?",
+        "options": [
+          "Transform everything in a week",
+          "Avoid all action for months",
+          "A specific deliverable with checked assumptions"
+        ],
+        "answer": 2,
+        "explanation": "A bounded contribution can fit ongoing learning."
+      }
+    ]
+  },
+  {
+    "id": "book-parachute",
+    "topic": "Book Ideas",
+    "title": "What Color Is Your Parachute?: selected ideas",
+    "subtitle": "Ideas from Richard N. Bolles · Career & Negotiation",
+    "symbol": "✧",
+    "style": 1,
+    "source": "Book ideas · What Color Is Your Parachute? — Richard N. Bolles",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/706088/what-color-is-your-parachute-by-richard-n-bolles/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "parachute",
+    "ideas": [
+      {
+        "id": "book-parachute-1",
+        "title": "Inventory what you bring",
+        "text": "Bolles’s job-search approach includes examining transferable skills, interests and preferences rather than relying only on past job titles.",
+        "action": "Edge practice: List a skill and a concrete example."
+      },
+      {
+        "id": "book-parachute-2",
+        "title": "Describe a better fit",
+        "text": "A career choice includes working conditions and values as well as a title.",
+        "action": "Edge practice: Name two conditions that help you work well."
+      },
+      {
+        "id": "book-parachute-3",
+        "title": "Make exploration informative",
+        "text": "Edge application: speak with people doing relevant work and compare what you learn with your own inventory.",
+        "action": "Edge practice: Prepare two questions for an informational conversation."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What can transfer between roles?",
+        "options": [
+          "Only an identical job title",
+          "A demonstrated skill",
+          "Nothing from a different industry"
+        ],
+        "answer": 1,
+        "explanation": "Skills can be relevant beyond the original role."
+      },
+      {
+        "question": "What helps define a suitable role?",
+        "options": [
+          "Prestige alone",
+          "The first advertised title",
+          "Skills, interests and working conditions"
+        ],
+        "answer": 2,
+        "explanation": "Fit involves several dimensions."
+      },
+      {
+        "question": "What is the purpose of a career conversation?",
+        "options": [
+          "Learn about the work and its requirements",
+          "Demand an immediate offer",
+          "Pretend you know the role"
+        ],
+        "answer": 0,
+        "explanation": "Exploration should produce useful information."
+      }
+    ]
+  },
+  {
+    "id": "book-designing-life",
+    "topic": "Book Ideas",
+    "title": "Designing Your Life: selected ideas",
+    "subtitle": "Ideas from Bill Burnett & Dave Evans · Career & Negotiation",
+    "symbol": "◎",
+    "style": 2,
+    "source": "Book ideas · Designing Your Life — Burnett & Evans",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/249885/designing-your-life-by-bill-burnett-and-dave-evans/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "designing-life",
+    "ideas": [
+      {
+        "id": "book-designing-life-1",
+        "title": "Treat direction as something to explore",
+        "text": "Burnett and Evans apply design thinking to life and career choices instead of requiring a single perfect answer in advance.",
+        "action": "Edge practice: Write two plausible directions to explore."
+      },
+      {
+        "id": "book-designing-life-2",
+        "title": "Try a small prototype",
+        "text": "A limited experience or conversation can test an assumption before a major commitment.",
+        "action": "Edge practice: Try a short activity related to a possible direction."
+      },
+      {
+        "id": "book-designing-life-3",
+        "title": "Learn from the experience",
+        "text": "Edge application: record what was engaging, difficult or unexpected, then update your options.",
+        "action": "Edge practice: Note one finding that changes your next step."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Must a career choice begin with perfect certainty?",
+        "options": [
+          "Yes, always",
+          "Only if someone guarantees success",
+          "No, you can learn through exploration"
+        ],
+        "answer": 2,
+        "explanation": "Exploration can inform a decision."
+      },
+      {
+        "question": "Which is a low-commitment test?",
+        "options": [
+          "Speak with someone doing the work",
+          "Quit immediately without information",
+          "Assume the title tells everything"
+        ],
+        "answer": 0,
+        "explanation": "A prototype can provide information before commitment."
+      },
+      {
+        "question": "What should follow a prototype?",
+        "options": [
+          "Ignore uncomfortable findings",
+          "Review what it taught you",
+          "Declare the first attempt destiny"
+        ],
+        "answer": 1,
+        "explanation": "The value comes from learning and revision."
+      }
+    ]
+  },
+  {
+    "id": "book-lean-startup",
+    "topic": "Book Ideas",
+    "title": "The Lean Startup: selected ideas",
+    "subtitle": "Ideas from Eric Ries · Entrepreneurship & Sales",
+    "symbol": "◇",
+    "style": 3,
+    "source": "Book ideas · The Lean Startup — Eric Ries",
+    "sourceURL": "https://theleanstartup.com/book",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "lean-startup",
+    "ideas": [
+      {
+        "id": "book-lean-startup-1",
+        "title": "Test assumptions before scaling",
+        "text": "Ries treats a startup as a setting for learning under uncertainty. Progress includes testing important assumptions, not only shipping features.",
+        "action": "Edge practice: Name your riskiest business assumption."
+      },
+      {
+        "id": "book-lean-startup-2",
+        "title": "Build to learn",
+        "text": "A minimum viable product is used to test an assumption through a build, measure and learn cycle.",
+        "action": "Edge practice: Define the behaviour you will measure."
+      },
+      {
+        "id": "book-lean-startup-3",
+        "title": "Use findings to choose direction",
+        "text": "The approach distinguishes continuing from changing course in response to what is learned.",
+        "action": "Edge practice: Set a review point before the test."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should an early test address?",
+        "options": [
+          "A consequential assumption",
+          "Only a cosmetic preference",
+          "How to claim certainty"
+        ],
+        "answer": 0,
+        "explanation": "An experiment should reduce important uncertainty."
+      },
+      {
+        "question": "What makes a small product test informative?",
+        "options": [
+          "The most features possible",
+          "A learning question and observable result",
+          "Compliments alone"
+        ],
+        "answer": 1,
+        "explanation": "The test needs evidence tied to its question."
+      },
+      {
+        "question": "When should you consider changing direction?",
+        "options": [
+          "Whenever one person dislikes the colour",
+          "Never",
+          "When evidence challenges the assumption"
+        ],
+        "answer": 2,
+        "explanation": "A change should respond to relevant learning."
+      }
+    ]
+  },
+  {
+    "id": "book-e-myth",
+    "topic": "Book Ideas",
+    "title": "The E-Myth Revisited: selected ideas",
+    "subtitle": "Ideas from Michael E. Gerber · Entrepreneurship & Sales",
+    "symbol": "☉",
+    "style": 4,
+    "source": "Book ideas · The E-Myth Revisited — Michael E. Gerber",
+    "sourceURL": "https://michaelegerbercompanies.com/product/the-e-myth-revisited/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "e-myth",
+    "ideas": [
+      {
+        "id": "book-e-myth-1",
+        "title": "Separate doing the work from building the business",
+        "text": "Gerber distinguishes delivering today’s service from developing the enterprise that delivers it.",
+        "action": "Edge practice: Identify one task in each category."
+      },
+      {
+        "id": "book-e-myth-2",
+        "title": "Reduce dependence on memory",
+        "text": "Edge application: document a recurring task so a reliable result does not depend on remembering every detail.",
+        "action": "Edge practice: Write a checklist for a repeated task."
+      },
+      {
+        "id": "book-e-myth-3",
+        "title": "Improve a process using feedback",
+        "text": "Edge application: compare the actual result with the promised standard and revise the process where needed.",
+        "action": "Edge practice: Review one delivery failure for a process change."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which activity works on the business?",
+        "options": [
+          "Doing another isolated delivery only",
+          "Improving the repeatable delivery process",
+          "Ignoring customers"
+        ],
+        "answer": 1,
+        "explanation": "Business development includes how work is organised."
+      },
+      {
+        "question": "What helps repeat a known process?",
+        "options": [
+          "Unwritten assumptions only",
+          "A different method every time",
+          "A usable documented sequence"
+        ],
+        "answer": 2,
+        "explanation": "Documentation can make agreed work repeatable."
+      },
+      {
+        "question": "What should a process review examine?",
+        "options": [
+          "The gap between result and standard",
+          "Only who to blame",
+          "Whether the checklist looks impressive"
+        ],
+        "answer": 0,
+        "explanation": "A process should support the intended result."
+      }
+    ]
+  },
+  {
+    "id": "book-zero-one",
+    "topic": "Book Ideas",
+    "title": "Zero to One: selected ideas",
+    "subtitle": "Ideas from Peter Thiel with Blake Masters · Entrepreneurship & Sales",
+    "symbol": "▦",
+    "style": 5,
+    "source": "Book ideas · Zero to One — Thiel & Masters",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "zero-one",
+    "ideas": [
+      {
+        "id": "book-zero-one-1",
+        "title": "Ask what is meaningfully new",
+        "text": "Thiel and Masters distinguish creating a new kind of value from copying an existing approach.",
+        "action": "Edge practice: Describe the difference your offer makes."
+      },
+      {
+        "id": "book-zero-one-2",
+        "title": "Make differentiation specific",
+        "text": "Edge application: state which customer problem is handled differently and why that matters.",
+        "action": "Edge practice: Replace a vague innovation claim with a concrete difference."
+      },
+      {
+        "id": "book-zero-one-3",
+        "title": "Treat a thesis as a hypothesis",
+        "text": "Edge application: being different does not prove demand. Look for evidence that the distinction creates useful value.",
+        "action": "Edge practice: Plan a customer test of your claimed difference."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question examines new value?",
+        "options": [
+          "How can we copy every detail?",
+          "Can we avoid asking customers?",
+          "What can this do that existing options do not?"
+        ],
+        "answer": 2,
+        "explanation": "The issue is a substantive difference."
+      },
+      {
+        "question": "Which claim is most testable?",
+        "options": [
+          "This removes the duplicate entry step",
+          "We are revolutionary",
+          "We are the future"
+        ],
+        "answer": 0,
+        "explanation": "A specific difference can be examined."
+      },
+      {
+        "question": "Does novelty establish a viable business?",
+        "options": [
+          "Yes, always",
+          "No, usefulness and demand still need evidence",
+          "Only if the logo is new"
+        ],
+        "answer": 1,
+        "explanation": "Novelty and viability are different questions."
+      }
+    ]
+  },
+  {
+    "id": "book-mom-test",
+    "topic": "Book Ideas",
+    "title": "The Mom Test: selected ideas",
+    "subtitle": "Ideas from Rob Fitzpatrick · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · The Mom Test — Rob Fitzpatrick",
+    "sourceURL": "https://www.momtestbook.com/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "mom-test",
+    "ideas": [
+      {
+        "id": "book-mom-test-1",
+        "title": "Ask about real experience",
+        "text": "Fitzpatrick focuses on customer conversations that produce reliable information rather than flattering reactions to an idea.",
+        "action": "Edge practice: Ask about the last time the problem occurred."
+      },
+      {
+        "id": "book-mom-test-2",
+        "title": "Separate compliments from evidence",
+        "text": "A positive reaction does not establish urgency, purchase intent or a current problem.",
+        "action": "Edge practice: Record behaviour separately from opinions."
+      },
+      {
+        "id": "book-mom-test-3",
+        "title": "Let the conversation challenge you",
+        "text": "Edge application: make room for facts that contradict the plan instead of steering every answer towards approval.",
+        "action": "Edge practice: Write one question that could disconfirm your assumption."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question is more informative?",
+        "options": [
+          "What happened the last time you faced this?",
+          "Would you love my brilliant idea?",
+          "Can you praise the design?"
+        ],
+        "answer": 0,
+        "explanation": "A concrete experience is less hypothetical."
+      },
+      {
+        "question": "A friend says the idea sounds great. What does that prove?",
+        "options": [
+          "That they will definitely pay",
+          "Only that they expressed a positive opinion",
+          "That every customer wants it"
+        ],
+        "answer": 1,
+        "explanation": "Compliments and commitments are different."
+      },
+      {
+        "question": "What should useful discovery allow?",
+        "options": [
+          "Only confirmation",
+          "No mention of alternatives",
+          "An answer that changes your plan"
+        ],
+        "answer": 2,
+        "explanation": "Learning requires room for contrary information."
+      }
+    ]
+  },
+  {
+    "id": "book-business-model",
+    "topic": "Book Ideas",
+    "title": "Business Model Generation: selected ideas",
+    "subtitle": "Ideas from Alexander Osterwalder & Yves Pigneur · Entrepreneurship & Sales",
+    "symbol": "✧",
+    "style": 1,
+    "source": "Book ideas · Business Model Generation — Osterwalder & Pigneur",
+    "sourceURL": "https://www.wiley.com/en-us/business-model-generation-a-handbook-for-visionaries-game-changers-and-challengers-p-9780470876411",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "business-model",
+    "ideas": [
+      {
+        "id": "book-business-model-1",
+        "title": "Look at the whole model",
+        "text": "Osterwalder and Pigneur examine how an organisation creates and delivers value and how its activities connect economically.",
+        "action": "Edge practice: Sketch the customer, value offered and way money flows."
+      },
+      {
+        "id": "book-business-model-2",
+        "title": "Check the connections",
+        "text": "Customers, channels, partners, activities, revenue and costs affect each other.",
+        "action": "Edge practice: Trace one customer interaction through delivery and cost."
+      },
+      {
+        "id": "book-business-model-3",
+        "title": "Treat the sketch as something to test",
+        "text": "Edge application: a plausible diagram is not proof. Mark assumptions and find a practical way to investigate them.",
+        "action": "Edge practice: Mark one uncertain part of your model."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is broader than a product description?",
+        "options": [
+          "A feature list only",
+          "How the business creates and delivers value",
+          "The colour palette"
+        ],
+        "answer": 1,
+        "explanation": "A business model links several parts."
+      },
+      {
+        "question": "Why examine channels alongside costs?",
+        "options": [
+          "They are always unrelated",
+          "Costs do not matter",
+          "Delivery choices affect resources and economics"
+        ],
+        "answer": 2,
+        "explanation": "The model’s parts interact."
+      },
+      {
+        "question": "What should follow an untested model?",
+        "options": [
+          "An evidence-gathering test",
+          "Immediate certainty",
+          "Ignoring contradictions"
+        ],
+        "answer": 0,
+        "explanation": "A diagram organises assumptions; it does not validate them."
+      }
+    ]
+  },
+  {
+    "id": "book-spin-selling",
+    "topic": "Book Ideas",
+    "title": "SPIN Selling: selected ideas",
+    "subtitle": "Ideas from Neil Rackham · Entrepreneurship & Sales",
+    "symbol": "◎",
+    "style": 2,
+    "source": "Book ideas · SPIN Selling — Neil Rackham",
+    "sourceURL": "https://www.mheducation.com/highered/mhp/product/spin-selling.html",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "spin-selling",
+    "ideas": [
+      {
+        "id": "book-spin-selling-1",
+        "title": "Understand the situation and problem",
+        "text": "Rackham’s SPIN framework distinguishes situation and problem questions from later exploration of consequences and value.",
+        "action": "Edge practice: Ask a relevant question about the current process."
+      },
+      {
+        "id": "book-spin-selling-2",
+        "title": "Explore the implication",
+        "text": "Implication questions examine what a problem leads to, helping clarify its significance.",
+        "action": "Edge practice: Ask what the delay affects downstream."
+      },
+      {
+        "id": "book-spin-selling-3",
+        "title": "Let the customer describe useful improvement",
+        "text": "Need-payoff questions explore the value of resolving a problem. Avoid putting an unsupported benefit into the customer’s mouth.",
+        "action": "Edge practice: Ask how resolving the issue would help."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which is a problem question?",
+        "options": [
+          "What is your postcode?",
+          "Can I close this now?",
+          "Where does the current process cause difficulty?"
+        ],
+        "answer": 2,
+        "explanation": "It explores a difficulty, not only background."
+      },
+      {
+        "question": "What does an implication question explore?",
+        "options": [
+          "The effect of the problem",
+          "Only a contact detail",
+          "A fictional deadline"
+        ],
+        "answer": 0,
+        "explanation": "Consequences help establish significance."
+      },
+      {
+        "question": "Which question explores value?",
+        "options": [
+          "You agree it saves millions, right?",
+          "What would improving this enable your team to do?",
+          "Can we skip your priorities?"
+        ],
+        "answer": 1,
+        "explanation": "Let the customer explain the relevant benefit."
+      }
+    ]
+  },
+  {
+    "id": "book-sell-human",
+    "topic": "Book Ideas",
+    "title": "To Sell Is Human: selected ideas",
+    "subtitle": "Ideas from Daniel H. Pink · Entrepreneurship & Sales",
+    "symbol": "◇",
+    "style": 3,
+    "source": "Book ideas · To Sell Is Human — Daniel H. Pink",
+    "sourceURL": "https://www.danpink.com/books/to-sell-is-human/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "sell-human",
+    "ideas": [
+      {
+        "id": "book-sell-human-1",
+        "title": "Recognise everyday persuasion",
+        "text": "Pink treats moving others as part of many kinds of work, not only a formal sales role.",
+        "action": "Edge practice: Identify a request that asks someone to act."
+      },
+      {
+        "id": "book-sell-human-2",
+        "title": "Understand before framing",
+        "text": "The book discusses perspective, clarity and helping people identify a useful problem.",
+        "action": "Edge practice: Ask how the person currently sees the issue."
+      },
+      {
+        "id": "book-sell-human-3",
+        "title": "Make service part of the outcome",
+        "text": "Pink places emphasis on serving rather than merely securing agreement.",
+        "action": "Edge practice: Check whether the proposed next step actually helps."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which activity includes persuasion?",
+        "options": [
+          "Proposing a new process",
+          "Only selling a car",
+          "Only signing a sales contract"
+        ],
+        "answer": 0,
+        "explanation": "Many ordinary requests seek a change in action."
+      },
+      {
+        "question": "What helps you frame a relevant proposal?",
+        "options": [
+          "A generic pitch to everyone",
+          "Understanding their perspective",
+          "An invented benefit"
+        ],
+        "answer": 1,
+        "explanation": "Relevant framing begins with their situation."
+      },
+      {
+        "question": "Which result best reflects service?",
+        "options": [
+          "Any yes at any cost",
+          "A hidden condition",
+          "A suitable solution the person understands"
+        ],
+        "answer": 2,
+        "explanation": "Agreement should not replace usefulness."
+      }
+    ]
+  },
+  {
+    "id": "book-psychology-money",
+    "topic": "Book Ideas",
+    "title": "The Psychology of Money: selected ideas",
+    "subtitle": "Ideas from Morgan Housel · Money & Decisions",
+    "symbol": "☉",
+    "style": 4,
+    "source": "Book ideas · The Psychology of Money — Morgan Housel",
+    "sourceURL": "https://www.harriman-house.com/authors/morgan-housel/the-psychology-of-money/9780857197696",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "psychology-money",
+    "ideas": [
+      {
+        "id": "book-psychology-money-1",
+        "title": "Notice behaviour around numbers",
+        "text": "Housel explores how history, emotions and incentives affect financial choices rather than treating decisions as calculations alone.",
+        "action": "Edge practice: Name one influence on a recent ordinary purchase."
+      },
+      {
+        "id": "book-psychology-money-2",
+        "title": "Avoid judging from a single story",
+        "text": "Edge application: a person’s experience may shape the risks they notice. Ask before assuming their choice has no reasoning.",
+        "action": "Edge practice: Ask what experience shaped a preference."
+      },
+      {
+        "id": "book-psychology-money-3",
+        "title": "Make assumptions visible",
+        "text": "Edge application: explain what you are assuming before comparing options. These notes do not supply an investment recommendation.",
+        "action": "Edge practice: List an assumption and what could change it."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What can influence a financial decision besides arithmetic?",
+        "options": [
+          "Nothing",
+          "Experience and incentives",
+          "Only the calculator brand"
+        ],
+        "answer": 1,
+        "explanation": "Numbers are interpreted by people in context."
+      },
+      {
+        "question": "Why can two people view a risk differently?",
+        "options": [
+          "One must always be foolish",
+          "Risk has no context",
+          "Their experience and circumstances can differ"
+        ],
+        "answer": 2,
+        "explanation": "Different perspectives can reflect different histories."
+      },
+      {
+        "question": "What improves a comparison?",
+        "options": [
+          "Stating relevant assumptions",
+          "Promising a certain return",
+          "Ignoring uncertainty"
+        ],
+        "answer": 0,
+        "explanation": "A clear comparison exposes its assumptions."
+      }
+    ]
+  },
+  {
+    "id": "book-essentialism",
+    "topic": "Book Ideas",
+    "title": "Essentialism: selected ideas",
+    "subtitle": "Ideas from Greg McKeown · Habits & Life Skills",
+    "symbol": "▦",
+    "style": 5,
+    "source": "Book ideas · Essentialism — Greg McKeown",
+    "sourceURL": "https://gregmckeown.com/books/essentialism/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "essentialism",
+    "ideas": [
+      {
+        "id": "book-essentialism-1",
+        "title": "Choose what matters most",
+        "text": "McKeown argues for deliberate selection rather than treating every demand as equally important.",
+        "action": "Edge practice: Name the contribution that matters most this week."
+      },
+      {
+        "id": "book-essentialism-2",
+        "title": "Acknowledge trade-offs",
+        "text": "Giving time to one commitment means it is unavailable for another.",
+        "action": "Edge practice: State what must move if a new task is accepted."
+      },
+      {
+        "id": "book-essentialism-3",
+        "title": "Remove work that does not earn its place",
+        "text": "Edge application: stop or reduce a low-value activity to protect the chosen contribution.",
+        "action": "Edge practice: Remove one unnecessary step."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question helps prioritise?",
+        "options": [
+          "Which request is loudest?",
+          "How can everything be first?",
+          "Which task serves the most important outcome?"
+        ],
+        "answer": 2,
+        "explanation": "Selection requires a criterion."
+      },
+      {
+        "question": "What accompanies an additional commitment?",
+        "options": [
+          "A trade-off in limited time or resources",
+          "Unlimited extra capacity",
+          "No consequences"
+        ],
+        "answer": 0,
+        "explanation": "Capacity is finite."
+      },
+      {
+        "question": "What makes a reduction useful?",
+        "options": [
+          "It removes every responsibility",
+          "It protects a more important contribution",
+          "It avoids all difficult work"
+        ],
+        "answer": 1,
+        "explanation": "Doing less should serve a deliberate purpose."
+      }
+    ]
+  },
+  {
+    "id": "book-deep-work",
+    "topic": "Book Ideas",
+    "title": "Deep Work: selected ideas",
+    "subtitle": "Ideas from Cal Newport · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · Deep Work — Cal Newport",
+    "sourceURL": "https://www.hachettebookgroup.com/titles/cal-newport/deep-work/9781455586677/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "deep-work",
+    "ideas": [
+      {
+        "id": "book-deep-work-1",
+        "title": "Protect demanding concentration",
+        "text": "Newport describes deep work as focused attention on cognitively demanding activity without distraction.",
+        "action": "Edge practice: Choose one task needing sustained thought."
+      },
+      {
+        "id": "book-deep-work-2",
+        "title": "Make attention a scheduled practice",
+        "text": "Edge application: reserve a realistic focus period and reduce avoidable interruptions.",
+        "action": "Edge practice: Set one protected focus block."
+      },
+      {
+        "id": "book-deep-work-3",
+        "title": "Judge the output, not the appearance of busyness",
+        "text": "Edge application: define what useful progress should exist at the end of the session.",
+        "action": "Edge practice: Write a concrete finish before starting."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which task best fits deep work?",
+        "options": [
+          "A focused analysis of a difficult problem",
+          "Constant inbox checking",
+          "Switching tabs without a goal"
+        ],
+        "answer": 0,
+        "explanation": "The concept concerns sustained cognitive effort."
+      },
+      {
+        "question": "What helps protect a focus period?",
+        "options": [
+          "Every notification enabled",
+          "A clear task and fewer interruptions",
+          "Several unrelated tasks open"
+        ],
+        "answer": 1,
+        "explanation": "The environment should support the chosen task."
+      },
+      {
+        "question": "How can you review a focus session?",
+        "options": [
+          "Count tabs opened",
+          "Judge only time at the desk",
+          "Check the useful output produced"
+        ],
+        "answer": 2,
+        "explanation": "A focus block should serve meaningful work."
+      }
+    ]
+  },
+  {
+    "id": "book-grit",
+    "topic": "Book Ideas",
+    "title": "Grit: selected ideas",
+    "subtitle": "Ideas from Angela Duckworth · Habits & Life Skills",
+    "symbol": "◎",
+    "style": 2,
+    "source": "Book ideas · Grit — Angela Duckworth",
+    "sourceURL": "https://www.angeladuckworth.com/grit/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "grit",
+    "ideas": [
+      {
+        "id": "book-grit-1",
+        "title": "Connect persistence with a meaningful direction",
+        "text": "Duckworth uses grit to describe passion and perseverance for long-term goals, rather than effort at an arbitrary task.",
+        "action": "Edge practice: Name a goal and why it matters."
+      },
+      {
+        "id": "book-grit-2",
+        "title": "Practise an actual skill",
+        "text": "The author’s discussion includes interest, practice, purpose and hope. Edge application: isolate a skill you can improve.",
+        "action": "Edge practice: Choose one specific aspect to practise."
+      },
+      {
+        "id": "book-grit-3",
+        "title": "Keep circumstances in view",
+        "text": "Duckworth also acknowledges the importance of external circumstances. Persistence is not a guarantee or a reason to ignore constraints.",
+        "action": "Edge practice: Name one needed resource or support."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What connects persistence to direction?",
+        "options": [
+          "Doing anything indefinitely",
+          "Refusing every change",
+          "A meaningful long-term aim"
+        ],
+        "answer": 2,
+        "explanation": "The aim gives persistence a purpose."
+      },
+      {
+        "question": "Which practice goal is most concrete?",
+        "options": [
+          "Improve the opening of a presentation",
+          "Become perfect overnight",
+          "Never need feedback"
+        ],
+        "answer": 0,
+        "explanation": "A focused skill gives practice a target."
+      },
+      {
+        "question": "Does persistence remove every obstacle?",
+        "options": [
+          "Yes",
+          "No, context and support still matter",
+          "Only if you never rest"
+        ],
+        "answer": 1,
+        "explanation": "A fair account includes circumstances."
+      }
+    ]
+  },
+  {
+    "id": "book-drive",
+    "topic": "Book Ideas",
+    "title": "Drive: selected ideas",
+    "subtitle": "Ideas from Daniel H. Pink · Leadership & Teams",
+    "symbol": "◇",
+    "style": 3,
+    "source": "Book ideas · Drive — Daniel H. Pink",
+    "sourceURL": "https://www.danpink.com/books/drive/",
+    "minutes": 2,
+    "summaryScope": "A brief introduction to selected concepts, checked against the linked public author/publisher overview. Edge practice prompts and quizzes are original applications, not quotations or a full-book summary.",
+    "bookId": "drive",
+    "ideas": [
+      {
+        "id": "book-drive-1",
+        "title": "Allow meaningful choice",
+        "text": "Pink identifies autonomy as one part of motivation: room to direct aspects of work. It need not remove all shared constraints.",
+        "action": "Edge practice: Offer a choice within an agreed outcome."
+      },
+      {
+        "id": "book-drive-2",
+        "title": "Make progress in skill possible",
+        "text": "Mastery concerns getting better at something that matters. Edge application: provide practice and useful feedback.",
+        "action": "Edge practice: Agree on a learning goal."
+      },
+      {
+        "id": "book-drive-3",
+        "title": "Connect the work to contribution",
+        "text": "Purpose gives work a relationship to something beyond the immediate task.",
+        "action": "Edge practice: Explain who benefits from a routine task."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which supports autonomy within a team?",
+        "options": [
+          "Choice of method within clear boundaries",
+          "No responsibility at all",
+          "Every step dictated unnecessarily"
+        ],
+        "answer": 0,
+        "explanation": "Autonomy can coexist with accountability."
+      },
+      {
+        "question": "Which goal concerns mastery?",
+        "options": [
+          "Look busy",
+          "Explain a complex idea more clearly",
+          "Collect praise without learning"
+        ],
+        "answer": 1,
+        "explanation": "Mastery concerns improving capability."
+      },
+      {
+        "question": "What helps express purpose?",
+        "options": [
+          "A slogan with no connection",
+          "An unexplained instruction",
+          "The contribution the task supports"
+        ],
+        "answer": 2,
+        "explanation": "Purpose should connect to actual work."
+      }
+    ]
+  },
+  {
+    "id": "lead-direction",
+    "topic": "Leadership",
+    "title": "Lead with direction people can use",
+    "subtitle": "Make the outcome, priorities and decision rights visible.",
+    "symbol": "◈",
+    "style": 0,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "lead-direction-1",
+        "title": "Explain the result and its purpose",
+        "text": "Describe what the team must achieve, why it matters and what is outside the current scope. A slogan such as “be excellent” does not tell people how to choose between competing tasks.",
+        "action": "Write one result and one boundary for the week."
+      },
+      {
+        "id": "lead-direction-2",
+        "title": "Make decision rights explicit",
+        "text": "Clarify which choices the team can make and which require agreement elsewhere. People cannot act confidently if a hidden approval can reverse every reasonable decision.",
+        "action": "Name one decision the team owns and one it must escalate."
+      },
+      {
+        "id": "lead-direction-3",
+        "title": "Adjust with evidence",
+        "text": "Check progress and obstacles, then update the plan when information changes. Explain what changed rather than pretending that every new priority was always part of the original instruction.",
+        "action": "Share one evidence-based adjustment and its reason."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Two urgent requests compete. What helps the team choose?",
+        "options": [
+          "A clear priority and its reason",
+          "A motivational poster alone",
+          "Saying everything is first"
+        ],
+        "answer": 0,
+        "explanation": "Direction includes an order of priorities."
+      },
+      {
+        "question": "What supports responsible initiative?",
+        "options": [
+          "Hidden approvals",
+          "Known authority and escalation boundaries",
+          "No clarity about ownership"
+        ],
+        "answer": 1,
+        "explanation": "Decision rights connect initiative with accountability."
+      },
+      {
+        "question": "A key assumption proves wrong. What should a leader do?",
+        "options": [
+          "Hide the finding",
+          "Blame the team for the assumption",
+          "Explain the finding and adjust the plan"
+        ],
+        "answer": 2,
+        "explanation": "A change should be understandable and grounded."
+      }
+    ]
+  },
+  {
+    "id": "lead-delegation",
+    "topic": "Leadership",
+    "title": "Delegate ownership, not just a task list",
+    "subtitle": "Agree on outcomes and support without taking every decision back.",
+    "symbol": "▦",
+    "style": 1,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "lead-delegation-1",
+        "title": "Describe the finish",
+        "text": "Agree what completed work should look like, when it is needed and how quality will be checked. Let the person explain their understanding before the work begins.",
+        "action": "Ask: “What will you deliver, and what will show it is ready?”"
+      },
+      {
+        "id": "lead-delegation-2",
+        "title": "Match authority and resources",
+        "text": "Check that the person has the information, time and permission needed. Delegating responsibility while withholding every useful decision can create a bottleneck.",
+        "action": "Ask what access or decision they need."
+      },
+      {
+        "id": "lead-delegation-3",
+        "title": "Agree on checkpoints",
+        "text": "Set proportionate review points and situations requiring early contact. Avoid either disappearing completely or taking over at every small variation in method.",
+        "action": "Agree one checkpoint and one escalation trigger."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which delegation brief is clearest?",
+        "options": [
+          "Handle it somehow",
+          "An output, date and quality standard",
+          "Do whatever I am imagining"
+        ],
+        "answer": 1,
+        "explanation": "A clear finish reduces guesswork."
+      },
+      {
+        "question": "Someone owns delivery but lacks access. What is needed?",
+        "options": [
+          "Repeat the deadline",
+          "Assume effort fixes access",
+          "Resolve access or change the assignment"
+        ],
+        "answer": 2,
+        "explanation": "Responsibility needs workable conditions."
+      },
+      {
+        "question": "What makes a checkpoint useful?",
+        "options": [
+          "A time to review progress and material risks",
+          "A demand to copy every keystroke",
+          "A surprise inspection only"
+        ],
+        "answer": 0,
+        "explanation": "A checkpoint should support delivery without replacing ownership."
+      }
+    ]
+  },
+  {
+    "id": "team-one-to-ones",
+    "topic": "Team Management",
+    "title": "Make one-to-ones worth having",
+    "subtitle": "Use the conversation to understand work, support and development.",
+    "symbol": "◎",
+    "style": 2,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "team-one-to-ones-1",
+        "title": "Ask about the work behind the update",
+        "text": "A status list does not always reveal what is difficult. Ask where the work is getting stuck and what needs a decision. Leave room for the person’s priorities too.",
+        "action": "Ask: “What is harder than it needs to be right now?”"
+      },
+      {
+        "id": "team-one-to-ones-2",
+        "title": "Separate support from ownership",
+        "text": "Agree what the team member will do and what you will provide. Helping does not always mean taking the work away; sometimes it means a decision, access or a second perspective.",
+        "action": "Record one action for each person."
+      },
+      {
+        "id": "team-one-to-ones-3",
+        "title": "Close and follow through",
+        "text": "Summarise commitments and revisit them at the next appropriate point. Repeatedly asking about a problem without acting on your own promise can weaken the usefulness of the conversation.",
+        "action": "Review the last commitment before adding a new one."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What can reveal more than a status list?",
+        "options": [
+          "Only checking attendance",
+          "Requesting a polished success story",
+          "A question about obstacles"
+        ],
+        "answer": 2,
+        "explanation": "The discussion should surface what needs attention."
+      },
+      {
+        "question": "What is a clear support agreement?",
+        "options": [
+          "They revise the draft; you confirm the missing policy owner",
+          "You will somehow help",
+          "They must solve everything alone"
+        ],
+        "answer": 0,
+        "explanation": "A useful agreement names contributions."
+      },
+      {
+        "question": "What should be revisited next time?",
+        "options": [
+          "Only new topics",
+          "The actions both people agreed",
+          "Whether the meeting felt formal"
+        ],
+        "answer": 1,
+        "explanation": "Follow-through gives the conversation practical value."
+      }
+    ]
+  },
+  {
+    "id": "team-accountability",
+    "topic": "Team Management",
+    "title": "Build accountability without a blame ritual",
+    "subtitle": "Make agreements clear and investigate gaps fairly.",
+    "symbol": "◇",
+    "style": 3,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "team-accountability-1",
+        "title": "Agree on the standard beforehand",
+        "text": "Accountability is easier to discuss when the expected output, owner and deadline were clear. Check whether the person had the same understanding.",
+        "action": "Write the standard before reviewing performance."
+      },
+      {
+        "id": "team-accountability-2",
+        "title": "Investigate the gap",
+        "text": "Ask what happened and distinguish skill, capacity, dependencies and choices. Different causes call for different responses. Do not assume every problem is a motivation problem.",
+        "action": "List one possible cause and how to verify it."
+      },
+      {
+        "id": "team-accountability-3",
+        "title": "Agree repair and prevention",
+        "text": "Identify what must happen now and what should change next time. Follow the relevant workplace process for serious or recurring issues rather than improvising consequences.",
+        "action": "Agree a recovery action and a review date."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should come before judging a missed standard?",
+        "options": [
+          "Check what was agreed and understood",
+          "Assume deliberate failure",
+          "Invent a new standard afterwards"
+        ],
+        "answer": 0,
+        "explanation": "A fair review starts with the actual agreement."
+      },
+      {
+        "question": "The input never arrived. What should you investigate?",
+        "options": [
+          "Only the person’s attitude",
+          "The dependency and communication around it",
+          "Whether blame can be reassigned"
+        ],
+        "answer": 1,
+        "explanation": "Understand the cause before choosing the response."
+      },
+      {
+        "question": "What makes the next step useful?",
+        "options": [
+          "A general demand to improve",
+          "A public accusation",
+          "A recovery action, owner and review point"
+        ],
+        "answer": 2,
+        "explanation": "Specific follow-through makes accountability actionable."
+      }
+    ]
+  },
+  {
+    "id": "interview-evidence",
+    "topic": "Interviews",
+    "title": "Answer interview questions with evidence",
+    "subtitle": "Make your contribution clear without inventing a story.",
+    "symbol": "✧",
+    "style": 4,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "interview-evidence-1",
+        "title": "Map requirements to examples",
+        "text": "Read the role requirements and identify real examples showing the skills involved. A story is useful when it answers the question, not merely because it is impressive.",
+        "action": "Match three requirements with real situations."
+      },
+      {
+        "id": "interview-evidence-2",
+        "title": "Separate context, action and result",
+        "text": "Give enough background to understand the problem, explain your own actions and state the result. Distinguish your contribution from the team’s work. If a figure is an estimate, say so.",
+        "action": "Practise a concise example with your specific contribution."
+      },
+      {
+        "id": "interview-evidence-3",
+        "title": "Discuss learning honestly",
+        "text": "A difficult result can still show judgment if you explain what you learned and changed. Do not disguise every weakness as a boast or pretend nothing ever went wrong.",
+        "action": "Prepare one example of an adjustment after a mistake."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which example should you choose?",
+        "options": [
+          "The longest story you know",
+          "A relevant situation showing the requested skill",
+          "A fictional success"
+        ],
+        "answer": 1,
+        "explanation": "Relevance and accuracy come first."
+      },
+      {
+        "question": "How should you describe a team achievement?",
+        "options": [
+          "Claim every action as yours",
+          "Avoid explaining what you did",
+          "Explain both the team outcome and your part"
+        ],
+        "answer": 2,
+        "explanation": "Credit and personal evidence can coexist."
+      },
+      {
+        "question": "What helps answer a setback question?",
+        "options": [
+          "A factual example and what changed afterwards",
+          "Denying all mistakes",
+          "Blaming unnamed colleagues"
+        ],
+        "answer": 0,
+        "explanation": "Learning should be demonstrated through a change."
+      }
+    ]
+  },
+  {
+    "id": "interview-fit",
+    "topic": "Interviews",
+    "title": "Interview the role as well as the employer",
+    "subtitle": "Ask questions that clarify what you are considering.",
+    "symbol": "☉",
+    "style": 5,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "interview-fit-1",
+        "title": "Clarify success",
+        "text": "Ask about the outcomes expected in the first few months and how performance will be assessed. Listen for specifics rather than assuming the title explains the job.",
+        "action": "Prepare: “What would a strong first three months look like?”"
+      },
+      {
+        "id": "interview-fit-2",
+        "title": "Understand the working conditions",
+        "text": "Ask about the team, decision process, workload patterns and support relevant to the role. Use neutral questions rather than leading the interviewer towards the answer you hope to hear.",
+        "action": "Ask how priorities are handled when deadlines conflict."
+      },
+      {
+        "id": "interview-fit-3",
+        "title": "Confirm what remains open",
+        "text": "Before deciding, identify questions that still need an answer. A pleasant conversation does not establish an agreed working arrangement. Confirm important details through the appropriate recruitment process.",
+        "action": "List the three details you must clarify before accepting."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question clarifies expectations?",
+        "options": [
+          "How soon can I avoid responsibility?",
+          "Is this title impressive?",
+          "What outcomes matter in the first three months?"
+        ],
+        "answer": 2,
+        "explanation": "Expectations reveal the work behind the title."
+      },
+      {
+        "question": "Which question is neutral?",
+        "options": [
+          "How are competing priorities decided?",
+          "You never have unrealistic deadlines, right?",
+          "Everyone is happy here, correct?"
+        ],
+        "answer": 0,
+        "explanation": "A neutral question leaves room for an informative answer."
+      },
+      {
+        "question": "What should you do with an unresolved important term?",
+        "options": [
+          "Assume your preferred interpretation",
+          "Ask for clarification before relying on it",
+          "Treat friendliness as confirmation"
+        ],
+        "answer": 1,
+        "explanation": "Important terms should be explicit."
+      }
+    ]
+  },
+  {
+    "id": "salary-case",
+    "topic": "Salary Negotiation",
+    "title": "Prepare a pay conversation with a clear case",
+    "subtitle": "Discuss the role, evidence and a reasoned request.",
+    "symbol": "◈",
+    "style": 0,
+    "source": "NM Original · Further reading: Harvard MCS",
+    "sourceURL": "https://careerservices.fas.harvard.edu/resources/gsas-evaluating-and-negotiating-job-offers/",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "salary-case-1",
+        "title": "Check the comparison",
+        "text": "When researching compensation, compare role scope, location, seniority and package components. Do not treat one headline salary as a precise match. Distinguish current evidence from an anecdote.",
+        "action": "Record the scope and date behind a comparison."
+      },
+      {
+        "id": "salary-case-2",
+        "title": "Connect the request to contribution",
+        "text": "Explain the responsibilities and supported results behind your request. Prepare a clear range or amount and the reasoning, without inventing competing offers or claiming guarantees.",
+        "action": "Draft a short evidence-based request."
+      },
+      {
+        "id": "salary-case-3",
+        "title": "Plan alternatives and limits",
+        "text": "Decide what is negotiable: timing, role scope, development or other package elements. A review date is more useful when linked to a clear process and criteria, not a vague assurance.",
+        "action": "List a preferred outcome and acceptable alternatives."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What makes a salary comparison more relevant?",
+        "options": [
+          "Similar scope, location and package basis",
+          "The largest number online",
+          "An unrelated title alone"
+        ],
+        "answer": 0,
+        "explanation": "Comparable terms matter more than a headline."
+      },
+      {
+        "question": "Which request is grounded?",
+        "options": [
+          "I invented another offer",
+          "Here are the expanded responsibilities and results behind my request",
+          "I guarantee every future result"
+        ],
+        "answer": 1,
+        "explanation": "Use supportable evidence rather than a bluff."
+      },
+      {
+        "question": "What makes a later pay review concrete?",
+        "options": [
+          "We will see eventually",
+          "A smile without details",
+          "A date, process and agreed criteria"
+        ],
+        "answer": 2,
+        "explanation": "A review needs terms that can be checked."
+      }
+    ]
+  },
+  {
+    "id": "salary-package",
+    "topic": "Salary Negotiation",
+    "title": "Compare the whole offer before deciding",
+    "subtitle": "Make sure the figures describe the same thing.",
+    "symbol": "▦",
+    "style": 1,
+    "source": "NM Original · Further reading: Berkeley Career Engagement",
+    "sourceURL": "https://career.berkeley.edu/find-opportunities/negotiating-offers/decision-time/",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "salary-package-1",
+        "title": "Separate package components",
+        "text": "Base pay, variable pay, employer contributions and benefits are different components. Ask how each is calculated and whether a figure is guaranteed or conditional. Do not assume take-home pay equals the advertised package.",
+        "action": "Make a component-by-component comparison."
+      },
+      {
+        "id": "salary-package-2",
+        "title": "Clarify timing and obligations",
+        "text": "Check relevant working arrangements, review timing and any terms you do not understand. Ask the appropriate person to explain them rather than filling gaps with assumptions.",
+        "action": "Write the unresolved questions in one message."
+      },
+      {
+        "id": "salary-package-3",
+        "title": "Confirm the agreed version",
+        "text": "If a term changes during negotiation, ensure the final written version reflects the agreement before you decide. A general lesson is to compare the actual documents, not memory alone.",
+        "action": "Check the final version against your agreed points."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Is variable pay automatically guaranteed?",
+        "options": [
+          "Yes, if advertised",
+          "No, check the conditions",
+          "Only when expressed annually"
+        ],
+        "answer": 1,
+        "explanation": "Conditional and guaranteed amounts differ."
+      },
+      {
+        "question": "An offer contains an unclear condition. What helps?",
+        "options": [
+          "Ignore it because the salary is attractive",
+          "Assume it cannot apply",
+          "Ask for an explanation and clear wording"
+        ],
+        "answer": 2,
+        "explanation": "Clarity should come before reliance."
+      },
+      {
+        "question": "What should you compare before deciding?",
+        "options": [
+          "The final written terms and agreed changes",
+          "Only the initial advert",
+          "Only the conversation’s tone"
+        ],
+        "answer": 0,
+        "explanation": "The final version should reflect what was agreed."
+      }
+    ]
+  },
+  {
+    "id": "venture-offer",
+    "topic": "Entrepreneurship",
+    "title": "Turn a business idea into a testable offer",
+    "subtitle": "Find a specific customer problem before scaling the pitch.",
+    "symbol": "◎",
+    "style": 2,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "venture-offer-1",
+        "title": "Name a narrow starting customer",
+        "text": "Describe who experiences the problem and in what situation. “Everyone who wants success” is too broad to test meaningfully.",
+        "action": "Choose one customer group and one recurring problem."
+      },
+      {
+        "id": "venture-offer-2",
+        "title": "Learn about current behaviour",
+        "text": "Ask how the customer handles the problem now, what it costs in effort and what they have already tried. A polite compliment is not the same as evidence of a buying need.",
+        "action": "Ask about the last time the problem occurred."
+      },
+      {
+        "id": "venture-offer-3",
+        "title": "Test a bounded promise",
+        "text": "Offer a small, clearly defined result you can deliver. Decide what evidence would support continuing, changing or stopping before investing heavily.",
+        "action": "Define one small paid or unpaid pilot with clear terms."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which starting customer is specific?",
+        "options": [
+          "Everyone everywhere",
+          "Anyone who likes innovation",
+          "Small training centres reconciling monthly payments"
+        ],
+        "answer": 2,
+        "explanation": "A concrete group makes discovery more focused."
+      },
+      {
+        "question": "Which evidence is more concrete?",
+        "options": [
+          "A recent problem and current workaround",
+          "A friend’s encouragement only",
+          "Likes on a logo"
+        ],
+        "answer": 0,
+        "explanation": "Real behaviour is more informative than general approval."
+      },
+      {
+        "question": "What should a pilot specify?",
+        "options": [
+          "Unlimited work for everyone",
+          "The result, boundaries and learning question",
+          "A guaranteed business outcome"
+        ],
+        "answer": 1,
+        "explanation": "A bounded test should clarify a consequential assumption."
+      }
+    ]
+  },
+  {
+    "id": "venture-economics",
+    "topic": "Entrepreneurship",
+    "title": "Check whether the offer can support itself",
+    "subtitle": "Connect delivery effort, costs and realistic sales.",
+    "symbol": "◇",
+    "style": 3,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "venture-economics-1",
+        "title": "Map the cost of delivery",
+        "text": "List the resources required to serve one customer, including your time and any support needed. Separate costs that vary with each sale from those that continue regardless of sales.",
+        "action": "List variable and ongoing costs separately."
+      },
+      {
+        "id": "venture-economics-2",
+        "title": "Compare price with what remains",
+        "text": "Revenue is not the same as money available to pay every other expense. Review what remains after the relevant delivery costs, using clearly stated assumptions.",
+        "action": "Calculate a simple example and label what is excluded."
+      },
+      {
+        "id": "venture-economics-3",
+        "title": "Check capacity and payment timing",
+        "text": "A profitable-looking offer can still create problems if delivery capacity or payment timing is unrealistic. Test both before promising more volume.",
+        "action": "Estimate how many customers you can serve reliably."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which cost usually varies directly with another delivery?",
+        "options": [
+          "Materials consumed for that delivery",
+          "A fixed monthly subscription alone",
+          "A sunk historical cost"
+        ],
+        "answer": 0,
+        "explanation": "Consider what changes when another unit is delivered."
+      },
+      {
+        "question": "What should a margin example identify?",
+        "options": [
+          "Only the selling price",
+          "Included costs and assumptions",
+          "A promise of future profits"
+        ],
+        "answer": 1,
+        "explanation": "A calculation is meaningful only with its basis."
+      },
+      {
+        "question": "What can constrain a viable-looking offer?",
+        "options": [
+          "Nothing if the price is high",
+          "Only the logo",
+          "Capacity and when payments arrive"
+        ],
+        "answer": 2,
+        "explanation": "Economics includes practical delivery and timing."
+      }
+    ]
+  },
+  {
+    "id": "sales-discovery",
+    "topic": "Sales",
+    "title": "Run a discovery conversation that earns its place",
+    "subtitle": "Establish whether the customer actually needs your help.",
+    "symbol": "✧",
+    "style": 4,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "sales-discovery-1",
+        "title": "Agree on the purpose",
+        "text": "Explain what you want to understand and give the customer room to say the service is not relevant. Avoid disguising a fixed pitch as a conversation.",
+        "action": "Open with a clear, permission-based purpose."
+      },
+      {
+        "id": "sales-discovery-2",
+        "title": "Understand impact and priorities",
+        "text": "Ask what the problem affects and how it compares with other priorities. Do not inflate the cost or urgency to make the sale look easier.",
+        "action": "Ask which consequence matters most."
+      },
+      {
+        "id": "sales-discovery-3",
+        "title": "Recommend only when there is a fit",
+        "text": "Connect the proposed service with a need you have actually understood. If you cannot help, explain the limitation.",
+        "action": "Summarise the need before proposing an option."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which opening supports discovery?",
+        "options": [
+          "You obviously need my product",
+          "May I ask how you handle this today?",
+          "I will explain why you must buy"
+        ],
+        "answer": 1,
+        "explanation": "A real conversation permits a different conclusion."
+      },
+      {
+        "question": "What should establish urgency?",
+        "options": [
+          "An invented deadline",
+          "Your monthly target alone",
+          "The customer’s actual consequences and timing"
+        ],
+        "answer": 2,
+        "explanation": "Urgency should reflect the situation, not manufactured pressure."
+      },
+      {
+        "question": "What makes a recommendation relevant?",
+        "options": [
+          "A connection to the customer’s stated need",
+          "The most expensive package by default",
+          "A generic pitch"
+        ],
+        "answer": 0,
+        "explanation": "Fit should determine the recommendation."
+      }
+    ]
+  },
+  {
+    "id": "sales-follow-through",
+    "topic": "Sales",
+    "title": "Handle objections and proposals with clarity",
+    "subtitle": "Turn concerns into a decision someone can understand.",
+    "symbol": "☉",
+    "style": 5,
+    "source": "NM Original · Applied practice",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "sales-follow-through-1",
+        "title": "Clarify the objection",
+        "text": "“Too expensive” may concern budget, value, timing or comparison with another option. Ask which issue the customer means before immediately discounting.",
+        "action": "Ask what the price is being compared with."
+      },
+      {
+        "id": "sales-follow-through-2",
+        "title": "Write the promise and the limits",
+        "text": "A proposal should make the result, scope, price, assumptions and next steps clear. Do not let an attractive headline conceal a significant exclusion.",
+        "action": "Check one proposal for an unstated assumption."
+      },
+      {
+        "id": "sales-follow-through-3",
+        "title": "Follow up with a purpose",
+        "text": "Agree when and why you will reconnect. A useful follow-up answers a question or checks a decision rather than applying endless pressure.",
+        "action": "End with a mutually understood follow-up date."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A customer says the price is high. What helps first?",
+        "options": [
+          "Cut the price immediately",
+          "Argue that they are wrong",
+          "Clarify the comparison and concern"
+        ],
+        "answer": 2,
+        "explanation": "The phrase may hide several different concerns."
+      },
+      {
+        "question": "Which proposal is easiest to evaluate?",
+        "options": [
+          "Scope, price, assumptions and next step are explicit",
+          "Only a slogan and total",
+          "Key exclusions appear after agreement"
+        ],
+        "answer": 0,
+        "explanation": "Clarity supports an informed decision."
+      },
+      {
+        "question": "What makes a follow-up useful?",
+        "options": [
+          "Daily pressure without new information",
+          "A relevant purpose and agreed timing",
+          "Pretending a deadline exists"
+        ],
+        "answer": 1,
+        "explanation": "Follow-through should help the decision."
+      }
+    ]
   }
 ]
