@@ -4,7 +4,7 @@ The original video player now links to `/learn.html`. The learning area adds top
 
 ## Content and quizzes
 
-The initial catalogue contains 28 lessons, 84 original idea cards and 84 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
+The initial catalogue contains 44 lessons, 132 original idea cards and 132 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
 
 Adding curated lessons requires editing `assets/content.json` with unique lesson/idea IDs and a quiz. `npm test` validates all bundled questions. A large ongoing catalogue, editorial workflow, licensed modern-book coverage and automatic AI summarisation remain future content work; they are not represented by fake content counts or generated community activity.
 
@@ -72,3 +72,10 @@ Share opens an image/text choice. Images render locally as 1080×1350 portrait o
 ## Workplace Edge content expansion
 
 Adds 14 original lessons, 42 idea cards and 42 explained quiz questions. A dedicated Workplace Edge page groups Workplace Politics, Corporate Jargon and Career Skills, with topic filters, search, a home shortcut, settings link and a guided learning path. It covers influence maps, gossip and credit, common meeting/delivery/financial terminology, managing up, cross-team influence, negotiation, feedback, difficult colleagues, meetings, email, career visibility and presenting to decision-makers. Definitions are general educational explanations; the scenarios do not claim to describe an employer’s specific policies. All existing listening, saving, reviews, image sharing and quizzes apply to the new lessons.
+
+
+## Personal growth and book ideas expansion
+
+Adds 16 lessons with 48 cards, practical prompts and 48 explained quiz questions: four interpersonal lessons, four life skills lessons, four confidence lessons and four selected-book-idea lessons. Personal Growth has topic filters, author/content search, home and settings shortcuts and four guided paths. Existing classic book notes also appear in its book filter.
+
+New book lessons cover selected ideas from Atomic Habits (the author’s published Chapter 2 excerpt), Mindset (concepts cross-checked against Stanford’s explanation), How to Live on 24 Hours a Day (a selected premise and labelled modern application, with the 1910 preview) and The Enchiridion (selected sections, Carter translation via MIT). Each has an explicit scope note and source attribution. These are concise original educational notes and quizzes, not complete modern-book synopses or copied catalogue text. Confidence lessons offer ordinary practice prompts, not promises of treatment or guaranteed outcomes.

@@ -1762,5 +1762,1017 @@
         "explanation": "A clear request connects the analysis to action."
       }
     ]
+  },
+  {
+    "id": "rapport",
+    "topic": "Interpersonal Skills",
+    "title": "Start a conversation that feels natural",
+    "subtitle": "Move beyond performing and become interested.",
+    "symbol": "✧",
+    "style": 0,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "rapport-1",
+        "title": "Begin with shared context",
+        "text": "A conversation does not need a brilliant opening. A question about the event, task or place gives both people something concrete to discuss. Choose something they can answer without disclosing private information.",
+        "action": "Try: “What brought you to this event?”"
+      },
+      {
+        "id": "rapport-2",
+        "title": "Follow one detail",
+        "text": "Listen for something you would genuinely like to understand. Ask about that detail before changing the subject or introducing your own story. Interest works better when the other person has room to finish.",
+        "action": "Follow one answer with “What was that like?”"
+      },
+      {
+        "id": "rapport-3",
+        "title": "Share a little and leave a choice",
+        "text": "Conversation is an exchange, not an interview. Offer a short, relevant detail about yourself. Notice whether the person wants to continue, and make it easy to finish politely.",
+        "action": "Practise: “It was good chatting. I’ll let you get back to it.”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which opening fits a first conversation?",
+        "options": [
+          "Tell me your most private problem",
+          "What brought you to this event?",
+          "Why have you not spoken to me?"
+        ],
+        "answer": 1,
+        "explanation": "Shared context gives someone a manageable starting point."
+      },
+      {
+        "question": "What shows attention to their answer?",
+        "options": [
+          "Following a detail they mentioned",
+          "Interrupting with an unrelated achievement",
+          "Asking five questions without a pause"
+        ],
+        "answer": 0,
+        "explanation": "A relevant follow-up connects to what they actually said."
+      },
+      {
+        "question": "What makes a conversation an exchange?",
+        "options": [
+          "One person asks every question",
+          "Neither person can leave",
+          "Both can contribute and choose whether to continue"
+        ],
+        "answer": 2,
+        "explanation": "Mutual participation and choice keep the exchange respectful."
+      }
+    ]
+  },
+  {
+    "id": "empathy",
+    "topic": "Interpersonal Skills",
+    "title": "Understand a feeling without agreeing with everything",
+    "subtitle": "Recognise experience while keeping your own judgment.",
+    "symbol": "◉",
+    "style": 1,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "empathy-1",
+        "title": "Acknowledge the experience",
+        "text": "You can recognise that someone felt disappointed without deciding that their explanation is completely accurate. Describe what you heard tentatively so they can correct you.",
+        "action": "Try: “It sounds as if you felt left out. Have I understood?”"
+      },
+      {
+        "id": "empathy-2",
+        "title": "Check what support means",
+        "text": "Sometimes someone wants a practical solution; sometimes they want to be heard first. Ask rather than assuming your preferred form of help is the right one.",
+        "action": "Ask: “Would you like ideas, or would it help if I listened?”"
+      },
+      {
+        "id": "empathy-3",
+        "title": "Keep your perspective available",
+        "text": "Understanding another person does not require abandoning your own view. Once you have checked their meaning, explain your experience without turning the conversation into a contest over whose feelings count.",
+        "action": "Try: “I understand why that hurt. I saw the situation differently.”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Does acknowledging disappointment confirm every accusation?",
+        "options": [
+          "Yes",
+          "Only if you are friends",
+          "No, feelings and factual agreement are different"
+        ],
+        "answer": 2,
+        "explanation": "You can recognise an experience while still checking the explanation."
+      },
+      {
+        "question": "How can you find out what support is wanted?",
+        "options": [
+          "Ask whether they want listening or practical ideas",
+          "Immediately give instructions",
+          "Assume silence means agreement"
+        ],
+        "answer": 0,
+        "explanation": "A direct question checks the kind of support they want."
+      },
+      {
+        "question": "What can come after checking their perspective?",
+        "options": [
+          "A demand that they change their feelings",
+          "A respectful explanation of your own view",
+          "An unrelated criticism"
+        ],
+        "answer": 1,
+        "explanation": "Empathy can coexist with an honest difference of perspective."
+      }
+    ]
+  },
+  {
+    "id": "asking-help",
+    "topic": "Interpersonal Skills",
+    "title": "Ask for help without handing over the whole problem",
+    "subtitle": "Be specific about the obstacle and the support you need.",
+    "symbol": "◇",
+    "style": 2,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "asking-help-1",
+        "title": "Name the stuck point",
+        "text": "“I cannot do this” gives someone little to work with. Explain the goal, what you have tried and where you became stuck. This helps them offer useful support without reconstructing the entire problem.",
+        "action": "Write a three-line description of a current obstacle."
+      },
+      {
+        "id": "asking-help-2",
+        "title": "Request a bounded contribution",
+        "text": "Ask for a short explanation, a review of one example or a pointer to the right resource. A clear request lets someone judge whether they can help. Give them room to suggest another time or person.",
+        "action": "Try: “Could you check one example with me for ten minutes?”"
+      },
+      {
+        "id": "asking-help-3",
+        "title": "Use the help and close the loop",
+        "text": "Take notes, try the suggestion and explain what changed. If it did not work, say what happened rather than pretending the advice solved everything. Showing the outcome helps both people learn.",
+        "action": "Send a short thank-you with the result of the suggestion."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which help request gives useful context?",
+        "options": [
+          "Do everything for me",
+          "Here is my goal, what I tried and where I am stuck",
+          "You should already know"
+        ],
+        "answer": 1,
+        "explanation": "The helper can respond to a specific obstacle."
+      },
+      {
+        "question": "What makes a request easier to assess?",
+        "options": [
+          "A defined contribution and time",
+          "A hidden deadline",
+          "An expectation of unlimited availability"
+        ],
+        "answer": 0,
+        "explanation": "Boundaries help the other person decide what they can offer."
+      },
+      {
+        "question": "What closes the loop after help?",
+        "options": [
+          "Never mentioning it again",
+          "Claiming success even if it failed",
+          "Trying the advice and sharing the outcome"
+        ],
+        "answer": 2,
+        "explanation": "A factual update acknowledges the help and clarifies its effect."
+      }
+    ]
+  },
+  {
+    "id": "disagree-well",
+    "topic": "Interpersonal Skills",
+    "title": "Disagree without making it personal",
+    "subtitle": "Protect both the question and the relationship.",
+    "symbol": "◎",
+    "style": 3,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "disagree-well-1",
+        "title": "Find the actual difference",
+        "text": "You may agree on the goal but disagree about the method, evidence or priority. Identify the specific point before defending your entire position.",
+        "action": "Try: “Are we disagreeing about the deadline or the amount of work?”"
+      },
+      {
+        "id": "disagree-well-2",
+        "title": "Challenge the idea with reasons",
+        "text": "Explain the evidence or assumption that concerns you. Avoid replacing an argument with a label about the person. Ask what information would help both of you compare the options.",
+        "action": "Say: “My concern is this assumption. What supports it?”"
+      },
+      {
+        "id": "disagree-well-3",
+        "title": "Choose a fair next step",
+        "text": "Some disagreements need a small test, more information or a decision from the appropriate person. Agreement is not always immediate. Make the unresolved point and next step explicit.",
+        "action": "Propose a test and a date to compare the results."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should you clarify first?",
+        "options": [
+          "Who is the better person",
+          "The specific point of disagreement",
+          "How to avoid all future discussion"
+        ],
+        "answer": 1,
+        "explanation": "A focused difference is easier to examine."
+      },
+      {
+        "question": "Which challenge addresses an idea?",
+        "options": [
+          "You are clueless",
+          "Everyone dislikes your approach",
+          "What evidence supports that assumption?"
+        ],
+        "answer": 2,
+        "explanation": "It asks for reasons without attacking identity."
+      },
+      {
+        "question": "What can help when neither view is established?",
+        "options": [
+          "Agree on a small test",
+          "Declare both views facts",
+          "Repeat the argument indefinitely"
+        ],
+        "answer": 0,
+        "explanation": "A test may produce information for a better decision."
+      }
+    ]
+  },
+  {
+    "id": "everyday-priorities",
+    "topic": "Life Skills",
+    "title": "Choose what matters when everything feels urgent",
+    "subtitle": "Make a realistic plan for an ordinary busy day.",
+    "symbol": "▱",
+    "style": 4,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "everyday-priorities-1",
+        "title": "Separate urgency from consequence",
+        "text": "A loud request is not automatically the most important task. Ask what happens if each item waits and whether another person or deadline depends on it. Check the actual consequence rather than the emotional volume.",
+        "action": "Choose one task with a genuine deadline and one that can wait."
+      },
+      {
+        "id": "everyday-priorities-2",
+        "title": "Plan for the day you have",
+        "text": "Travel, meals, care responsibilities and interruptions take real time. Leave room for them before filling every gap with tasks. A plan that assumes uninterrupted attention can look efficient and fail before lunch.",
+        "action": "Block the fixed commitments before adding optional work."
+      },
+      {
+        "id": "everyday-priorities-3",
+        "title": "Choose a minimum useful finish",
+        "text": "When capacity is limited, define the smallest worthwhile result for the important task. This is a deliberate choice about scope, not a promise to do everything badly.",
+        "action": "Complete: “If today becomes difficult, the useful result I will finish is…”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question helps assess urgency?",
+        "options": [
+          "Who used the most capital letters?",
+          "Which task is easiest to postpone forever?",
+          "What happens if this waits?"
+        ],
+        "answer": 2,
+        "explanation": "Consequences and dependencies give urgency practical meaning."
+      },
+      {
+        "question": "What belongs in a realistic plan?",
+        "options": [
+          "Fixed commitments and time for transitions",
+          "Only ideal working time",
+          "Every possible task"
+        ],
+        "answer": 0,
+        "explanation": "Ordinary constraints should be included before optional work."
+      },
+      {
+        "question": "What is a minimum useful finish?",
+        "options": [
+          "An excuse never to complete the task",
+          "A bounded result that still provides value",
+          "A promise to finish every task"
+        ],
+        "answer": 1,
+        "explanation": "Reducing scope can preserve a meaningful outcome."
+      }
+    ]
+  },
+  {
+    "id": "solve-problems",
+    "topic": "Life Skills",
+    "title": "Solve the problem before buying the solution",
+    "subtitle": "Move from frustration to a testable next step.",
+    "symbol": "☉",
+    "style": 5,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "solve-problems-1",
+        "title": "Describe the gap",
+        "text": "State what is happening and what you need instead. “The system is terrible” is hard to investigate. “I enter the same figures three times” identifies a specific problem that can be measured or observed.",
+        "action": "Rewrite one frustration as a gap between current and desired results."
+      },
+      {
+        "id": "solve-problems-2",
+        "title": "Separate facts from guesses",
+        "text": "List what you know, what you assume and what you still need to check. A plausible cause can become a costly mistake if you treat it as established before looking at the process.",
+        "action": "Mark each proposed cause as observed, assumed or untested."
+      },
+      {
+        "id": "solve-problems-3",
+        "title": "Test a small change",
+        "text": "Choose a reversible action that could clarify the cause or improve the result. Decide what you will observe and when you will review it. A failed test can still rule out an explanation.",
+        "action": "Run one small test before committing to a large solution."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which description is easiest to investigate?",
+        "options": [
+          "I re-enter the same figures three times",
+          "Everything is awful",
+          "Nobody ever helps"
+        ],
+        "answer": 0,
+        "explanation": "A specific gap gives you something concrete to examine."
+      },
+      {
+        "question": "How should you treat an untested explanation?",
+        "options": [
+          "As proof",
+          "As a possibility to check",
+          "As someone else’s fault"
+        ],
+        "answer": 1,
+        "explanation": "A hypothesis still needs evidence."
+      },
+      {
+        "question": "What makes a small test useful?",
+        "options": [
+          "It cannot be reversed",
+          "It avoids observing the result",
+          "It produces information for the next choice"
+        ],
+        "answer": 2,
+        "explanation": "A test should help you decide what to do next."
+      }
+    ]
+  },
+  {
+    "id": "keep-commitments",
+    "topic": "Life Skills",
+    "title": "Make promises your future self can keep",
+    "subtitle": "Improve reliability without saying yes to everything.",
+    "symbol": "✧",
+    "style": 0,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "keep-commitments-1",
+        "title": "Check capacity before agreeing",
+        "text": "A request may take longer than the visible task because it includes preparation, travel or follow-up. Look at the whole commitment before giving an answer. Ask for time to check rather than offering an automatic yes.",
+        "action": "Try: “Let me check what is already committed, then I’ll confirm.”"
+      },
+      {
+        "id": "keep-commitments-2",
+        "title": "Capture the promise",
+        "text": "Put the action, date and relevant details somewhere you regularly review. A promise that lives only in a conversation is easy to lose among competing demands.",
+        "action": "Record one current promise as an action with a date."
+      },
+      {
+        "id": "keep-commitments-3",
+        "title": "Renegotiate while there is room",
+        "text": "If you cannot deliver, explain early and offer a realistic alternative. Do not replace one impossible promise with another. Ask whether the changed arrangement actually works for the other person.",
+        "action": "Send one early update if a commitment is at risk."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should you check before saying yes?",
+        "options": [
+          "Whether the request sounds flattering",
+          "Total effort and existing commitments",
+          "Whether you can remember it unaided"
+        ],
+        "answer": 1,
+        "explanation": "The whole commitment must fit your available capacity."
+      },
+      {
+        "question": "What makes a promise easier to track?",
+        "options": [
+          "An action, date and reliable review place",
+          "A vague intention",
+          "A note you never revisit"
+        ],
+        "answer": 0,
+        "explanation": "A clear record supports follow-through."
+      },
+      {
+        "question": "What helps when delivery becomes unlikely?",
+        "options": [
+          "Wait until someone complains",
+          "Give another unrealistic deadline",
+          "Raise it early and agree a workable alternative"
+        ],
+        "answer": 2,
+        "explanation": "Early information gives the other person more choices."
+      }
+    ]
+  },
+  {
+    "id": "learn-setbacks",
+    "topic": "Life Skills",
+    "title": "Turn a setback into a useful adjustment",
+    "subtitle": "Review what happened without writing off yourself.",
+    "symbol": "◉",
+    "style": 1,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "learn-setbacks-1",
+        "title": "Use a factual replay",
+        "text": "Describe what you expected, what happened and what information was missing. Keep the event separate from a sweeping judgment about your ability or worth.",
+        "action": "Write three facts about the setback before explaining it."
+      },
+      {
+        "id": "learn-setbacks-2",
+        "title": "Find the part you can adjust",
+        "text": "You may not control every outcome. Look for a change in preparation, timing, communication or support that is within reach. Do not pretend external constraints disappear through positive thinking.",
+        "action": "Choose one controllable factor and one constraint to acknowledge."
+      },
+      {
+        "id": "learn-setbacks-3",
+        "title": "Plan the next attempt",
+        "text": "A lesson becomes useful when it changes a future action. Choose a small adjustment, a chance to try it and a way to judge the result. Keep the review proportionate to the event.",
+        "action": "Complete: “Next time, I will try… and check…”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which review is most useful?",
+        "options": [
+          "I am a failure at everything",
+          "Nothing can ever change",
+          "I expected X; Y happened; Z was missing"
+        ],
+        "answer": 2,
+        "explanation": "A factual replay identifies information you can use."
+      },
+      {
+        "question": "Should every outcome be treated as fully under your control?",
+        "options": [
+          "No, distinguish your actions from external constraints",
+          "Yes, always",
+          "Only when it went well"
+        ],
+        "answer": 0,
+        "explanation": "A fair review includes both responsibility and constraints."
+      },
+      {
+        "question": "What turns reflection into a next step?",
+        "options": [
+          "Repeating the same self-criticism",
+          "A specific adjustment and a chance to test it",
+          "Avoiding the task forever"
+        ],
+        "answer": 1,
+        "explanation": "A lesson should inform a future action."
+      }
+    ]
+  },
+  {
+    "id": "confidence-action",
+    "topic": "Confidence",
+    "title": "Build confidence through a small attempt",
+    "subtitle": "Make the next action manageable before demanding certainty.",
+    "symbol": "◇",
+    "style": 2,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "confidence-action-1",
+        "title": "Choose a visible behaviour",
+        "text": "“Be more confident” does not tell you what to do. Choose an action such as asking one question, introducing yourself or giving a two-minute update. Keep it appropriate to the setting.",
+        "action": "Name one small action you can practise this week."
+      },
+      {
+        "id": "confidence-action-2",
+        "title": "Prepare enough to begin",
+        "text": "Know your opening sentence and the main point. Preparation can support action without becoming an endless search for a perfectly safe moment. Choose a sensible stopping point for rehearsal.",
+        "action": "Write an opening sentence and practise it twice."
+      },
+      {
+        "id": "confidence-action-3",
+        "title": "Measure the attempt fairly",
+        "text": "Judge the action you planned, not whether you felt completely relaxed or impressed everyone. Note what happened and what you want to change. Increase the challenge only when the next step is workable.",
+        "action": "After an attempt, record one thing you did and one adjustment."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which confidence goal is actionable?",
+        "options": [
+          "Never feel uncertain again",
+          "Ask one relevant question in the meeting",
+          "Make everybody admire me"
+        ],
+        "answer": 1,
+        "explanation": "A specific behaviour gives you a practical starting point."
+      },
+      {
+        "question": "What is a useful preparation target?",
+        "options": [
+          "An opening and a main point",
+          "A guarantee that nothing goes wrong",
+          "Unlimited rehearsal"
+        ],
+        "answer": 0,
+        "explanation": "Preparation can be bounded and still useful."
+      },
+      {
+        "question": "How can you judge an attempt fairly?",
+        "options": [
+          "By assuming what everyone thought",
+          "By whether you felt perfectly calm",
+          "By the behaviour you practised and what happened"
+        ],
+        "answer": 2,
+        "explanation": "Use observable information rather than demanding complete certainty."
+      }
+    ]
+  },
+  {
+    "id": "speak-up",
+    "topic": "Confidence",
+    "title": "Speak up when you have something useful to add",
+    "subtitle": "Be clear without apologising for existing.",
+    "symbol": "◎",
+    "style": 3,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "speak-up-1",
+        "title": "Start with the point",
+        "text": "A short contribution is easier to follow when the purpose comes first. You can ask a question, name a concern or offer an observation without building a long defence of your right to speak.",
+        "action": "Try: “I have one question about the deadline.”"
+      },
+      {
+        "id": "speak-up-2",
+        "title": "Use uncertainty precisely",
+        "text": "You do not have to choose between sounding absolute and undermining every sentence. Say what you know and what you need to check. “The figures I have show…” is clearer than pretending certainty or saying your view is probably worthless.",
+        "action": "Replace a vague apology with the exact limitation of your information."
+      },
+      {
+        "id": "speak-up-3",
+        "title": "Recover from an interruption",
+        "text": "If appropriate, calmly return to the unfinished point. You can also ask the chair to give you a moment to finish. Adapt to the setting rather than trying to win a volume contest.",
+        "action": "Practise: “I’ll finish this point, then I’d like to hear your view.”"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which opening gets to the point?",
+        "options": [
+          "Sorry, this is probably silly, and I know nothing",
+          "I have a question about the deadline",
+          "Nobody should interrupt me ever"
+        ],
+        "answer": 1,
+        "explanation": "It states a relevant purpose without unnecessary self-dismissal."
+      },
+      {
+        "question": "What is precise uncertainty?",
+        "options": [
+          "My information covers March; I still need April",
+          "Everything I say is useless",
+          "I am certain despite missing information"
+        ],
+        "answer": 0,
+        "explanation": "It identifies the actual limit of the claim."
+      },
+      {
+        "question": "What can help after an interruption?",
+        "options": [
+          "Start a personal attack",
+          "Shout over everyone",
+          "Calmly ask to finish the point"
+        ],
+        "answer": 2,
+        "explanation": "A clear request can restore the turn without escalating."
+      }
+    ]
+  },
+  {
+    "id": "self-trust",
+    "topic": "Confidence",
+    "title": "Build self-trust with evidence",
+    "subtitle": "Keep a fair record of what you can do.",
+    "symbol": "▱",
+    "style": 4,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "self-trust-1",
+        "title": "Collect specific examples",
+        "text": "A record of completed tasks and useful decisions can be more informative than a global judgment such as “I am good” or “I am bad.” Include context and support you received so the record stays honest.",
+        "action": "Write one recent example of a challenge you handled."
+      },
+      {
+        "id": "self-trust-2",
+        "title": "Notice the standard you are using",
+        "text": "Would you judge a colleague by the same rule? A single mistake does not erase earlier work, and one success does not prove you can do everything. Aim for a standard that recognises both strengths and limitations.",
+        "action": "Rewrite one sweeping self-judgment as a specific observation."
+      },
+      {
+        "id": "self-trust-3",
+        "title": "Make a small decision deliberately",
+        "text": "Choose an ordinary decision you can reasonably make with the information available. Explain your reason, act and review the result. Self-trust does not require refusing advice or never changing your mind.",
+        "action": "Make one bounded decision and note why it was reasonable."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which record best supports a fair view of ability?",
+        "options": [
+          "A specific example with context",
+          "Only compliments",
+          "Only mistakes"
+        ],
+        "answer": 0,
+        "explanation": "Context helps you interpret both achievements and limitations."
+      },
+      {
+        "question": "Does one mistake erase all earlier competence?",
+        "options": [
+          "Yes",
+          "No, assess the event in context",
+          "Only if someone notices"
+        ],
+        "answer": 1,
+        "explanation": "An event should not automatically become a total judgment."
+      },
+      {
+        "question": "What can deliberate decision-making include?",
+        "options": [
+          "Refusing all advice",
+          "Never revising a choice",
+          "Using information and reviewing the result"
+        ],
+        "answer": 2,
+        "explanation": "Self-trust can coexist with learning and correction."
+      }
+    ]
+  },
+  {
+    "id": "social-confidence",
+    "topic": "Confidence",
+    "title": "Feel less pressure to perform socially",
+    "subtitle": "Aim for a respectful exchange, not a perfect impression.",
+    "symbol": "☉",
+    "style": 5,
+    "source": "NM Original · Personal growth",
+    "sourceURL": "",
+    "minutes": 3,
+    "ideas": [
+      {
+        "id": "social-confidence-1",
+        "title": "Choose a modest intention",
+        "text": "You do not have to become the most interesting person in the room. Set a practical intention: greet someone, ask about their work or stay for one conversation. A smaller aim can guide the next action.",
+        "action": "Choose one social action before your next event."
+      },
+      {
+        "id": "social-confidence-2",
+        "title": "Leave room for ordinary pauses",
+        "text": "A brief silence does not always mean a conversation has failed. You can think, notice the setting or ask a relevant follow-up. You do not need to fill every gap with a performance.",
+        "action": "Let one short pause pass before adding your next thought."
+      },
+      {
+        "id": "social-confidence-3",
+        "title": "Review facts, not imagined verdicts",
+        "text": "Afterwards, identify what you actually observed. Avoid treating a guessed opinion as confirmed feedback. If you want to improve, choose one useful adjustment instead of replaying every sentence.",
+        "action": "Write what happened, what you inferred and one next step separately."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which intention is manageable?",
+        "options": [
+          "Make every person like me",
+          "Be flawless for the whole evening",
+          "Have one respectful conversation"
+        ],
+        "answer": 2,
+        "explanation": "A bounded action is more workable than controlling every impression."
+      },
+      {
+        "question": "Does a short pause always mean failure?",
+        "options": [
+          "No, ordinary conversation can include pauses",
+          "Yes",
+          "Only when you notice it"
+        ],
+        "answer": 0,
+        "explanation": "A pause has several possible meanings."
+      },
+      {
+        "question": "What belongs in a fair review?",
+        "options": [
+          "Imagined criticism treated as fact",
+          "Observed events separated from assumptions",
+          "A judgment about your entire personality"
+        ],
+        "answer": 1,
+        "explanation": "Separate evidence from inference before deciding what to change."
+      }
+    ]
+  },
+  {
+    "id": "book-atomic-identity",
+    "topic": "Book Ideas",
+    "title": "Atomic Habits: identity and small evidence",
+    "subtitle": "Selected ideas from James Clear’s author-published excerpt.",
+    "symbol": "✧",
+    "style": 0,
+    "source": "Book ideas · Atomic Habits — James Clear",
+    "sourceURL": "https://jamesclear.com/identity-based-habits",
+    "minutes": 2,
+    "ideas": [
+      {
+        "id": "book-atomic-identity-1",
+        "title": "Choose the kind of person you want to practise being",
+        "text": "Clear connects lasting habits with the identity a person is building, rather than with an outcome alone.",
+        "action": "Name a quality you want your actions to express."
+      },
+      {
+        "id": "book-atomic-identity-2",
+        "title": "Make the evidence small",
+        "text": "An ordinary repeatable action can support a new self-image. The first step need not be an impressive performance.",
+        "action": "Choose a two-minute action as an example."
+      },
+      {
+        "id": "book-atomic-identity-3",
+        "title": "Connect results, routines and beliefs",
+        "text": "A result, the process behind it and the beliefs you hold are different layers of change. Consider how they fit together.",
+        "action": "Write one outcome, one routine and one supporting belief."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which example expresses identity?",
+        "options": [
+          "Become a person who prepares",
+          "Finish one report",
+          "Reach one deadline"
+        ],
+        "answer": 0,
+        "explanation": "It describes the kind of person being practised."
+      },
+      {
+        "question": "What could supply small evidence?",
+        "options": [
+          "A slogan only",
+          "Preparing one question before a meeting",
+          "Waiting for perfection"
+        ],
+        "answer": 1,
+        "explanation": "A repeatable action provides a practical example."
+      },
+      {
+        "question": "Are outcomes, routines and identity identical?",
+        "options": [
+          "Yes",
+          "They are unrelated",
+          "No, they describe different layers"
+        ],
+        "answer": 2,
+        "explanation": "The lesson distinguishes results, actions and beliefs."
+      }
+    ],
+    "summaryScope": "Selected ideas from the author’s published Chapter 2 excerpt. Edge wording, practice prompts and quiz; not a full-book summary."
+  },
+  {
+    "id": "book-mindset",
+    "topic": "Book Ideas",
+    "title": "Mindset: turn difficulty into a learning question",
+    "subtitle": "A short introduction to Carol S. Dweck’s central idea.",
+    "symbol": "◉",
+    "style": 1,
+    "source": "Book ideas · Mindset — Carol S. Dweck",
+    "sourceURL": "https://teachingcommons.stanford.edu/teaching-guides/foundations-course-design/learning-activities/growth-mindset-and-enhanced-learning",
+    "minutes": 2,
+    "ideas": [
+      {
+        "id": "book-mindset-1",
+        "title": "Treat ability as developable",
+        "text": "Dweck contrasts viewing ability as fixed with seeing scope to develop it. A difficult attempt need not become a permanent label.",
+        "action": "Identify one skill you want to practise."
+      },
+      {
+        "id": "book-mindset-2",
+        "title": "Change the approach as well as the effort",
+        "text": "Growth is not simply trying harder indefinitely. Useful strategies, feedback and support matter when an approach is not working.",
+        "action": "Ask what different method or help might be useful."
+      },
+      {
+        "id": "book-mindset-3",
+        "title": "Keep the context in view",
+        "text": "A learning attitude does not remove constraints or guarantee success. Examine the available support and conditions alongside your own next action.",
+        "action": "Name one action and one support you need."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which response treats a skill as developable?",
+        "options": [
+          "I can never learn",
+          "I can practise this part",
+          "I already know everything"
+        ],
+        "answer": 1,
+        "explanation": "It leaves room for learning."
+      },
+      {
+        "question": "An approach keeps failing. What else can change?",
+        "options": [
+          "Nothing but effort",
+          "Your worth",
+          "The strategy or support"
+        ],
+        "answer": 2,
+        "explanation": "Learning can require a different approach."
+      },
+      {
+        "question": "Does mindset guarantee success?",
+        "options": [
+          "No",
+          "Always",
+          "Only if you say it aloud"
+        ],
+        "answer": 0,
+        "explanation": "Conditions and support still matter."
+      }
+    ],
+    "summaryScope": "Selected concept overview checked against Stanford’s explanation of Dweck’s work. Original Edge examples; not a full-book summary."
+  },
+  {
+    "id": "book-24-hours",
+    "topic": "Book Ideas",
+    "title": "How to Live on 24 Hours a Day: use the time you have",
+    "subtitle": "A selected idea from Arnold Bennett, with a modern practice.",
+    "symbol": "◇",
+    "style": 2,
+    "source": "Book notes · How to Live on 24 Hours a Day — Arnold Bennett",
+    "sourceURL": "https://books.google.com/books/about/How_to_Live_on_24_Hours_a_Day.html?id=ofIRAAAAYAAJ",
+    "minutes": 2,
+    "ideas": [
+      {
+        "id": "book-24-hours-1",
+        "title": "Notice the time already available",
+        "text": "Bennett challenges the habit of postponing a more deliberate life until additional time appears. Begin by examining the day you actually have.",
+        "action": "Observe where one evening goes."
+      },
+      {
+        "id": "book-24-hours-2",
+        "title": "Give some time a chosen purpose",
+        "text": "The practical question is how a limited day can include something that matters to you. This need not mean making every moment productive.",
+        "action": "Reserve a short period for a chosen interest."
+      },
+      {
+        "id": "book-24-hours-3",
+        "title": "Make the experiment realistic",
+        "text": "Edge application: choose a modest commitment that fits your responsibilities. Review the attempt before expanding it. Rest and care are part of the day too.",
+        "action": "Try one small slot, then review how it fitted."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What postponement does this note challenge?",
+        "options": [
+          "Waiting for extra time before starting",
+          "Taking rest",
+          "Having responsibilities"
+        ],
+        "answer": 0,
+        "explanation": "The starting point is the time already available."
+      },
+      {
+        "question": "What is a reasonable modern application?",
+        "options": [
+          "Schedule every minute",
+          "Choose a small purposeful slot",
+          "Ignore all responsibilities"
+        ],
+        "answer": 1,
+        "explanation": "A modest slot can fit a real day."
+      },
+      {
+        "question": "Which card is explicitly an Edge application?",
+        "options": [
+          "A historical quotation",
+          "A full-book synopsis",
+          "The realistic experiment"
+        ],
+        "answer": 2,
+        "explanation": "It is labelled as a modern practice, not a quotation."
+      }
+    ],
+    "summaryScope": "Selected note on the book’s time-use premise and a labelled modern application. Linked to the 1910 edition preview; not a complete synopsis."
+  },
+  {
+    "id": "book-enchiridion",
+    "topic": "Book Ideas",
+    "title": "The Enchiridion: choose your response",
+    "subtitle": "Selected Stoic ideas from Epictetus, translated into practice.",
+    "symbol": "◎",
+    "style": 3,
+    "source": "Book notes · The Enchiridion — Epictetus",
+    "sourceURL": "https://classics.mit.edu/Epictetus/epicench.html",
+    "minutes": 2,
+    "ideas": [
+      {
+        "id": "book-enchiridion-1",
+        "title": "Separate your action from the outcome",
+        "text": "Epictetus distinguishes what belongs to our own choices from things outside those choices, including reputation. Use the distinction to focus your effort.",
+        "action": "Name an action and an outcome you cannot guarantee."
+      },
+      {
+        "id": "book-enchiridion-2",
+        "title": "Examine the first impression",
+        "text": "The text invites a pause before treating an appearance as the whole truth. Ask what you know and what you are assuming.",
+        "action": "Separate an observation from your interpretation."
+      },
+      {
+        "id": "book-enchiridion-3",
+        "title": "Practise rather than display the label",
+        "text": "The handbook places weight on how a person acts. Edge application: choose one ordinary behaviour through which to practise the idea.",
+        "action": "Prepare calmly rather than demanding applause."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which is most directly your action?",
+        "options": [
+          "Everyone’s opinion",
+          "Preparing your contribution",
+          "The final vote"
+        ],
+        "answer": 1,
+        "explanation": "Preparation is a choice; reactions are not guaranteed."
+      },
+      {
+        "question": "What can a pause help you check?",
+        "options": [
+          "Whether you can avoid all feelings",
+          "How to control everyone",
+          "The difference between observation and interpretation"
+        ],
+        "answer": 2,
+        "explanation": "An impression can be examined."
+      },
+      {
+        "question": "Which is a practical application?",
+        "options": [
+          "Doing the chosen preparation",
+          "Announcing that you are always wise",
+          "Demanding praise"
+        ],
+        "answer": 0,
+        "explanation": "The practice is expressed in action."
+      }
+    ],
+    "summaryScope": "Selected ideas from sections 1 and 49, Elizabeth Carter translation; modern practice prompts are Edge applications, not quotations."
   }
 ]

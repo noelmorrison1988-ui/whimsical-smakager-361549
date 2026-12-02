@@ -1,4 +1,4 @@
-const CACHE='nm-edge-learning-v2.3.0';
+const CACHE='nm-edge-learning-v2.4.0';
 const SHELL=['/learn.html','/assets/learn.js','/assets/learn.css','/assets/core.mjs','/assets/audio.mjs','/assets/share-card.mjs','/assets/content.json','/assets/icon.svg','/manifest.webmanifest'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('nm-edge-learning-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
