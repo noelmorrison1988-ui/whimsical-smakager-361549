@@ -4,7 +4,7 @@ The original video player now links to `/learn.html`. The learning area adds top
 
 ## Content and quizzes
 
-The initial catalogue contains 87 lessons, 261 original idea cards and 261 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
+The initial catalogue contains 117 lessons, 351 original idea cards and 351 multiple-choice questions. Every question includes an explanation. Attempts preserve the question snapshot, answers, score and timestamp; users can review or retry them. Two lessons are original reading notes on public-domain works with links to the source. This repository contains no extracted Deepstash catalogue, artwork, private API or code.
 
 Adding curated lessons requires editing `assets/content.json` with unique lesson/idea IDs and a quiz. `npm test` validates all bundled questions. A large ongoing catalogue, editorial workflow, licensed modern-book coverage and automatic AI summarisation remain future content work; they are not represented by fake content counts or generated community activity.
 
@@ -90,3 +90,12 @@ The Book Shelf contains the three reference titles (Building a StoryBrand, Atomi
 `assets/books.json` records title, author, category, source URL, lesson link, selection reason and scope for all 33 entries. `docs/BOOK-COLLECTION.md` lists the collection. The selection is curated by topic relevance, not a claimed objective top-30 sales ranking. Book notes paraphrase a small selection of concepts checked against public author/publisher overviews or excerpts. Edge exercises and quizzes are original applications. No full modern books, paid summaries or third-party cover artwork are republished. Covers on the shelf are original typographic UI artwork.
 
 Book Shelf has category and author/title search, direct read and quiz controls, source links, and reference/related labels. The catalogue is cached for offline access with the existing learning shell. Existing saves, reading history, quiz history, reviews, listening and image sharing work with the new lesson IDs. New library navigation is available on desktop, the home banners and learning settings; mobile retains its existing compact bottom navigation.
+
+
+## Expanded searchable Book Shelf
+
+Adds 30 selected-book lessons with 90 cards and 90 explained questions: the three latest image titles (Think and Grow Rich, Good to Great, Secrets of the Millionaire Mind), The Diary of a CEO, six Robin Sharma books and 20 additional related bestselling/popular titles. Total shelf: 63 books. Total learning catalogue: 117 lessons, 351 cards and 351 questions.
+
+Shelf counts now derive from the catalogue. Contextual search labels identify title, author and topic search. A shared search helper supports multiple words, accents, punctuation and titles such as The 5AM Club entered as 5 AM. Metadata records requested, reference, Sharma and additional-pick groups plus source/evidence links. Existing stable lesson IDs and learning history remain intact.
+
+All new notes distinguish selected public overview concepts from original Edge applications. Memoirs, philosophy and money-mindset books are framed as perspectives for reflection, not universal guarantees, clinical claims or investment instructions. The additional selections use historical bestseller or publisher/author sales evidence, not a claim of current chart position.

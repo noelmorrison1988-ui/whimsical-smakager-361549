@@ -5545,5 +5545,1955 @@
         "explanation": "Follow-through should help the decision."
       }
     ]
+  },
+  {
+    "id": "book-think-grow-rich",
+    "topic": "Book Ideas",
+    "title": "Think and Grow Rich: selected ideas",
+    "subtitle": "Ideas from Napoleon Hill · Money & Decisions",
+    "symbol": "◈",
+    "style": 4,
+    "source": "Book ideas · Think and Grow Rich — Napoleon Hill",
+    "sourceURL": "https://www.naphill.org/shop/books/paperback/think-and-grow-rich/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "think-grow-rich",
+    "ideas": [
+      {
+        "id": "book-think-grow-rich-1",
+        "title": "Give ambition a direction",
+        "text": "Hill connects purpose, persistence and organised effort in his success philosophy. A wish is a starting point for action, not evidence that an outcome will occur.",
+        "action": "Edge practice: Write a specific skill goal and the next action."
+      },
+      {
+        "id": "book-think-grow-rich-2",
+        "title": "Plan beyond enthusiasm",
+        "text": "Edge application: turn a desired result into steps, resources and checkpoints. Motivation cannot establish whether the plan is feasible.",
+        "action": "Edge practice: List one dependency your plan needs."
+      },
+      {
+        "id": "book-think-grow-rich-3",
+        "title": "Persist with learning",
+        "text": "Edge application: review what happened before repeating an approach. Keeping the purpose can coexist with changing a method that is not working.",
+        "action": "Edge practice: Choose one result that would trigger a change in approach."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "You want to improve your career. Which goal is actionable?",
+        "options": [
+          "Become successful somehow",
+          "Complete a reporting project and request feedback",
+          "Visualise a promotion instead of preparing"
+        ],
+        "answer": 1,
+        "explanation": "An action and feedback make the goal testable."
+      },
+      {
+        "question": "A course deadline is approaching. What makes the plan stronger?",
+        "options": [
+          "Repeat the goal without allocating time",
+          "Assume determination removes the workload",
+          "Check time available and schedule practice"
+        ],
+        "answer": 2,
+        "explanation": "Planning connects intention to practical constraints."
+      },
+      {
+        "question": "Three attempts fail for the same reason. What is useful persistence?",
+        "options": [
+          "Investigate the cause and adapt the next attempt",
+          "Repeat the same steps indefinitely",
+          "Treat any adjustment as giving up"
+        ],
+        "answer": 0,
+        "explanation": "Persistence benefits from evidence rather than repetition alone."
+      }
+    ]
+  },
+  {
+    "id": "book-good-great",
+    "topic": "Book Ideas",
+    "title": "Good to Great: selected ideas",
+    "subtitle": "Ideas from Jim Collins · Leadership & Teams",
+    "symbol": "◈",
+    "style": 5,
+    "source": "Book ideas · Good to Great — Jim Collins",
+    "sourceURL": "https://www.jimcollins.com/concepts/the-hedgehog-concept.html",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "good-great",
+    "ideas": [
+      {
+        "id": "book-good-great-1",
+        "title": "Find the overlap",
+        "text": "Collins's Hedgehog Concept connects deep interest, the potential for exceptional capability and an economic or resource engine. One attractive dimension alone is incomplete.",
+        "action": "Edge practice: Write a question for each of the three dimensions."
+      },
+      {
+        "id": "book-good-great-2",
+        "title": "Understand capability honestly",
+        "text": "The concept distinguishes declaring that you will be the best from understanding where exceptional performance is realistically possible.",
+        "action": "Edge practice: Compare a claimed strength with actual outcomes."
+      },
+      {
+        "id": "book-good-great-3",
+        "title": "Make coherent decisions",
+        "text": "Collins links progress to consistent execution over time. Edge application: check whether a new initiative reinforces your chosen focus before adding it.",
+        "action": "Edge practice: Review one project that competes with your focus."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A team loves an idea but cannot deliver it well. What is missing?",
+        "options": [
+          "A more ambitious slogan",
+          "Proof that passion is sufficient",
+          "Evidence about capability and the resource engine"
+        ],
+        "answer": 2,
+        "explanation": "The framework asks for the intersection of all three dimensions."
+      },
+      {
+        "question": "Which evidence best tests a claimed strength?",
+        "options": [
+          "Repeated relevant results compared with alternatives",
+          "A confident statement from the founder",
+          "How long the team has used the slogan"
+        ],
+        "answer": 0,
+        "explanation": "An ambition is different from an evidenced capability."
+      },
+      {
+        "question": "A fashionable project falls outside your strengths. What helps?",
+        "options": [
+          "Adopt it because competitors mention it",
+          "Assess its fit and opportunity cost before committing",
+          "Reject all new information automatically"
+        ],
+        "answer": 1,
+        "explanation": "Focus needs deliberate evaluation, not automatic imitation."
+      }
+    ]
+  },
+  {
+    "id": "book-millionaire-mind",
+    "topic": "Book Ideas",
+    "title": "Secrets of the Millionaire Mind: selected ideas",
+    "subtitle": "Ideas from T. Harv Eker · Money & Decisions",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · Secrets of the Millionaire Mind — T. Harv Eker",
+    "sourceURL": "https://www.littlebrown.co.uk/titles/t-harv-eker/secrets-of-the-millionaire-mind/9780749927899/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "millionaire-mind",
+    "ideas": [
+      {
+        "id": "book-millionaire-mind-1",
+        "title": "Notice inherited money beliefs",
+        "text": "Eker argues that early experiences can shape attitudes toward money. Treat this as the author's perspective to examine, rather than a prediction of anyone's financial future.",
+        "action": "Edge practice: Write a money rule you learned growing up."
+      },
+      {
+        "id": "book-millionaire-mind-2",
+        "title": "Turn a belief into a question",
+        "text": "Edge application: replace a sweeping claim about money with a question you can investigate. Attitudes do not replace income, costs or external constraints.",
+        "action": "Edge practice: Convert one absolute statement into a testable question."
+      },
+      {
+        "id": "book-millionaire-mind-3",
+        "title": "Pair reflection with a small action",
+        "text": "Edge application: connect a revised belief to an ordinary behaviour you can review. No mindset exercise guarantees wealth.",
+        "action": "Edge practice: Choose one financial learning action for this week."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "You hear yourself repeat a family money rule. What is a useful first step?",
+        "options": [
+          "Examine the belief and the behaviour it encourages",
+          "Assume the belief determines your future",
+          "Assume every inherited belief is wrong"
+        ],
+        "answer": 0,
+        "explanation": "Awareness creates an opportunity to examine a rule."
+      },
+      {
+        "question": "How could you examine the belief that budgeting never helps?",
+        "options": [
+          "Repeat a positive declaration only",
+          "Review what a simple spending record reveals",
+          "Assume someone else's outcome proves your case"
+        ],
+        "answer": 1,
+        "explanation": "A specific observation is more useful than an absolute claim."
+      },
+      {
+        "question": "Which next step is observable?",
+        "options": [
+          "Expect a new belief to produce income automatically",
+          "Judge progress only by how confident you feel",
+          "Record spending for seven days and review it"
+        ],
+        "answer": 2,
+        "explanation": "Observable actions provide information for the next decision."
+      }
+    ]
+  },
+  {
+    "id": "book-diary-ceo",
+    "topic": "Book Ideas",
+    "title": "The Diary of a CEO: selected ideas",
+    "subtitle": "Ideas from Steven Bartlett · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 1,
+    "source": "Book ideas · The Diary of a CEO — Steven Bartlett",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/737661/the-diary-of-a-ceo-by-steven-bartlett/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "diary-ceo",
+    "ideas": [
+      {
+        "id": "book-diary-ceo-1",
+        "title": "Look beyond a passing tactic",
+        "text": "Bartlett presents principles for business and life drawn from his experiences and interviews. The useful question is how a principle applies in your own circumstances.",
+        "action": "Edge practice: Separate a long-term principle from a short-term tactic."
+      },
+      {
+        "id": "book-diary-ceo-2",
+        "title": "Make a principle operational",
+        "text": "Edge application: translate a general principle into a decision rule. For example, learning from customers needs an actual way to hear and evaluate their feedback.",
+        "action": "Edge practice: Write one principle as a specific weekly behaviour."
+      },
+      {
+        "id": "book-diary-ceo-3",
+        "title": "Review the lesson from an experiment",
+        "text": "Edge application: compare an intended result with what occurred, then identify the next question. Do not confuse a famous person's story with proof about your venture.",
+        "action": "Edge practice: Record a prediction before your next small experiment."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "A successful founder used a particular platform. What should you examine?",
+        "options": [
+          "Whether copying the platform guarantees success",
+          "The underlying principle and whether your context matches",
+          "Whether all tactics remain useful forever"
+        ],
+        "answer": 1,
+        "explanation": "A story can prompt learning without proving universal results."
+      },
+      {
+        "question": "You say you value learning. Which action makes that visible?",
+        "options": [
+          "Add the word learning to every presentation",
+          "Wait until a major failure before asking questions",
+          "Review customer feedback and record one change"
+        ],
+        "answer": 2,
+        "explanation": "A principle becomes useful through observable conduct."
+      },
+      {
+        "question": "A trial offer gets fewer responses than expected. What helps?",
+        "options": [
+          "Compare results with the prediction and investigate",
+          "Call the experiment worthless because it disappointed",
+          "Rewrite the prediction after seeing the result"
+        ],
+        "answer": 0,
+        "explanation": "A recorded prediction makes the learning clearer."
+      }
+    ]
+  },
+  {
+    "id": "book-five-am-club",
+    "topic": "Book Ideas",
+    "title": "The 5AM Club: selected ideas",
+    "subtitle": "Ideas from Robin Sharma · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 2,
+    "source": "Book ideas · The 5AM Club — Robin Sharma",
+    "sourceURL": "https://robinsharma.com/books/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "five-am-club",
+    "ideas": [
+      {
+        "id": "book-five-am-club-1",
+        "title": "Give the morning a purpose",
+        "text": "Sharma's morning framework combines movement, reflection and learning. The book names an early start; this card explores the routine's purpose.",
+        "action": "Edge practice: Choose a realistic time for a short intentional routine."
+      },
+      {
+        "id": "book-five-am-club-2",
+        "title": "Design your own starting sequence",
+        "text": "Edge application: a routine should fit your responsibilities and adequate rest. Begin with a manageable sequence rather than chasing an impressive start time.",
+        "action": "Edge practice: Write a three-step routine that fits tomorrow."
+      },
+      {
+        "id": "book-five-am-club-3",
+        "title": "Prepare the environment",
+        "text": "Edge application: deciding what to do in advance reduces choices at the start. Put the materials for the first small action within reach.",
+        "action": "Edge practice: Set out one item for tomorrow's learning session."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which plan reflects the routine's three themes?",
+        "options": [
+          "Checking every notification before planning",
+          "Starting earlier without changing any activity",
+          "Movement, reflection and learning"
+        ],
+        "answer": 2,
+        "explanation": "The themes concern how the time is used."
+      },
+      {
+        "question": "Your shift ends late. Which adaptation is practical?",
+        "options": [
+          "Protect rest and choose a suitable routine time",
+          "Sacrifice sleep to match a clock time",
+          "Abandon all routines because one time does not fit"
+        ],
+        "answer": 0,
+        "explanation": "An adaptable sequence is more workable than a rigid clock rule."
+      },
+      {
+        "question": "You keep spending the routine choosing what to read. What helps?",
+        "options": [
+          "Add more reading apps without choosing",
+          "Select the short reading in advance",
+          "Wait until the routine feels effortless"
+        ],
+        "answer": 1,
+        "explanation": "Preparation makes the first action clearer."
+      }
+    ]
+  },
+  {
+    "id": "book-monk-ferrari",
+    "topic": "Book Ideas",
+    "title": "The Monk Who Sold His Ferrari: selected ideas",
+    "subtitle": "Ideas from Robin Sharma · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 3,
+    "source": "Book ideas · The Monk Who Sold His Ferrari — Robin Sharma",
+    "sourceURL": "https://robinsharma.com/books/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "monk-ferrari",
+    "ideas": [
+      {
+        "id": "book-monk-ferrari-1",
+        "title": "Question the definition of success",
+        "text": "Sharma's fable explores purpose and balance through a lawyer who leaves a materialistic life.",
+        "action": "Edge practice: Describe what a satisfying ordinary week would include."
+      },
+      {
+        "id": "book-monk-ferrari-2",
+        "title": "Compare your calendar with your values",
+        "text": "Edge application: a stated priority needs some place in daily life. Compare what matters to you with where discretionary time currently goes.",
+        "action": "Edge practice: Find one small gap between a value and your calendar."
+      },
+      {
+        "id": "book-monk-ferrari-3",
+        "title": "Change one pattern deliberately",
+        "text": "Edge application: meaningful change can begin with one choice that you can sustain. A dramatic fictional turning point is not a requirement for reflection.",
+        "action": "Edge practice: Choose one low-risk change to try this week."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question fits the fable's central theme?",
+        "options": [
+          "What makes a life meaningful beyond possessions?",
+          "How can status prove personal fulfilment?",
+          "Which purchase guarantees lasting purpose?"
+        ],
+        "answer": 0,
+        "explanation": "The story invites reflection on the meaning of success."
+      },
+      {
+        "question": "You value family connection but never schedule it. What is a concrete step?",
+        "options": [
+          "Wait for all responsibilities to disappear",
+          "Agree on a realistic time together",
+          "Buy something instead of discussing time"
+        ],
+        "answer": 1,
+        "explanation": "A small commitment can make a value visible."
+      },
+      {
+        "question": "A story inspires you to rethink work. What is a measured response?",
+        "options": [
+          "Resign immediately to imitate the plot",
+          "Assume reflection requires abandoning every ambition",
+          "Explore one practical adjustment before a major decision"
+        ],
+        "answer": 2,
+        "explanation": "A fable can inspire questions without dictating a life decision."
+      }
+    ]
+  },
+  {
+    "id": "book-leader-no-title",
+    "topic": "Book Ideas",
+    "title": "The Leader Who Had No Title: selected ideas",
+    "subtitle": "Ideas from Robin Sharma · Leadership & Teams",
+    "symbol": "◈",
+    "style": 4,
+    "source": "Book ideas · The Leader Who Had No Title — Robin Sharma",
+    "sourceURL": "https://robinsharma.com/books/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "leader-no-title",
+    "ideas": [
+      {
+        "id": "book-leader-no-title-1",
+        "title": "Lead through contribution",
+        "text": "Sharma's fable presents leadership as influence and personal excellence that need not depend on a formal title.",
+        "action": "Edge practice: Name one useful improvement within your role."
+      },
+      {
+        "id": "book-leader-no-title-2",
+        "title": "Take responsibility within your scope",
+        "text": "Edge application: initiative includes knowing where you can act and where agreement is needed. Helpful influence respects others' responsibilities.",
+        "action": "Edge practice: Separate an action you own from one needing approval."
+      },
+      {
+        "id": "book-leader-no-title-3",
+        "title": "Make excellence repeatable",
+        "text": "Edge application: improve one ordinary standard so others can rely on your work. Reliability often offers a stronger example than a motivational speech.",
+        "action": "Edge practice: Choose a small quality check for recurring work."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which action demonstrates leadership without a title?",
+        "options": [
+          "Issue orders outside your authority",
+          "Help improve a handover within your responsibilities",
+          "Wait for promotion before contributing"
+        ],
+        "answer": 1,
+        "explanation": "Contribution can show leadership without claiming extra authority."
+      },
+      {
+        "question": "You notice a process flaw across departments. What helps?",
+        "options": [
+          "Change everyone's workflow without consultation",
+          "Ignore it because you are not the manager",
+          "Document it and involve the relevant owners"
+        ],
+        "answer": 2,
+        "explanation": "Responsible initiative combines action with clear boundaries."
+      },
+      {
+        "question": "Which behaviour builds dependable influence?",
+        "options": [
+          "Meet an agreed standard consistently",
+          "Promise exceptional results without follow-through",
+          "Criticise colleagues to appear more capable"
+        ],
+        "answer": 0,
+        "explanation": "Consistency makes contribution credible."
+      }
+    ]
+  },
+  {
+    "id": "book-wealth-money-cant-buy",
+    "topic": "Book Ideas",
+    "title": "The Wealth Money Can't Buy: selected ideas",
+    "subtitle": "Ideas from Robin Sharma · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 5,
+    "source": "Book ideas · The Wealth Money Can't Buy — Robin Sharma",
+    "sourceURL": "https://robinsharma.com/books/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "wealth-money-cant-buy",
+    "ideas": [
+      {
+        "id": "book-wealth-money-cant-buy-1",
+        "title": "Broaden what you count",
+        "text": "Sharma explores a rich life beyond financial measures, emphasising meaningful living and personal mastery.",
+        "action": "Edge practice: List three things that matter to you besides income."
+      },
+      {
+        "id": "book-wealth-money-cant-buy-2",
+        "title": "Notice a neglected priority",
+        "text": "Edge application: additional income may serve an important purpose, while another priority still needs attention. Name the trade-off instead of assuming everything rises together.",
+        "action": "Edge practice: Choose one neglected priority and a realistic action."
+      },
+      {
+        "id": "book-wealth-money-cant-buy-3",
+        "title": "Define enough for a decision",
+        "text": "Edge application: explain what a good outcome needs to preserve. A personal definition of success can guide choices without denying practical costs.",
+        "action": "Edge practice: Write two conditions a new commitment must respect."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question broadens the idea of wealth?",
+        "options": [
+          "Does a higher price always mean a better life?",
+          "Can one financial number capture every priority?",
+          "How are my relationships, purpose and time doing?"
+        ],
+        "answer": 2,
+        "explanation": "A broader view includes important non-financial dimensions."
+      },
+      {
+        "question": "Work is going well but friendships are fading. What helps?",
+        "options": [
+          "Plan an achievable way to reconnect",
+          "Assume career progress solves every life area",
+          "Treat relationships as irrelevant because they lack a price"
+        ],
+        "answer": 0,
+        "explanation": "Different life priorities can need separate attention."
+      },
+      {
+        "question": "A new project offers income but consumes all weekends. What should you compare?",
+        "options": [
+          "Only the headline payment",
+          "The income and its effect on your other priorities",
+          "Only whether others admire the project"
+        ],
+        "answer": 1,
+        "explanation": "A decision improves when the trade-offs are visible."
+      }
+    ]
+  },
+  {
+    "id": "book-greatness-guide",
+    "topic": "Book Ideas",
+    "title": "The Greatness Guide: selected ideas",
+    "subtitle": "Ideas from Robin Sharma · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · The Greatness Guide — Robin Sharma",
+    "sourceURL": "https://robinsharma.com/books/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "greatness-guide",
+    "ideas": [
+      {
+        "id": "book-greatness-guide-1",
+        "title": "Use a short lesson actively",
+        "text": "Sharma's guide collects brief practical lessons on personal excellence, leadership and communication.",
+        "action": "Edge practice: Choose one useful idea and one situation to try it."
+      },
+      {
+        "id": "book-greatness-guide-2",
+        "title": "Choose an ordinary standard to improve",
+        "text": "Edge application: excellence can mean making recurring work clearer or more reliable. Pick a standard that can be observed rather than a vague identity label.",
+        "action": "Edge practice: Improve one recurring email, check or handover."
+      },
+      {
+        "id": "book-greatness-guide-3",
+        "title": "Build a learning loop",
+        "text": "Edge application: after trying a new behaviour, ask what helped and what needs adjustment. Improvement is a sequence of small reviews.",
+        "action": "Edge practice: Schedule a five-minute review after your next attempt."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What turns a short insight into practice?",
+        "options": [
+          "Apply it in a specific situation and review",
+          "Collect more insights without trying any",
+          "Treat agreement as proof of changed behaviour"
+        ],
+        "answer": 0,
+        "explanation": "Application gives an idea a real test."
+      },
+      {
+        "question": "Which improvement can be evaluated?",
+        "options": [
+          "Decide to be world-class without changing a task",
+          "Include the owner and deadline in each handover",
+          "Measure quality only by hours spent"
+        ],
+        "answer": 1,
+        "explanation": "An observable standard allows useful feedback."
+      },
+      {
+        "question": "A new meeting habit partly works. What is useful next?",
+        "options": [
+          "Discard it because it was not perfect immediately",
+          "Declare it successful without checking the result",
+          "Keep what helped and adjust the difficult part"
+        ],
+        "answer": 2,
+        "explanation": "Review makes the next attempt more informed."
+      }
+    ]
+  },
+  {
+    "id": "book-who-cry",
+    "topic": "Book Ideas",
+    "title": "Who Will Cry When You Die?: selected ideas",
+    "subtitle": "Ideas from Robin Sharma · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 1,
+    "source": "Book ideas · Who Will Cry When You Die? — Robin Sharma",
+    "sourceURL": "https://robinsharma.com/books/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "who-cry",
+    "ideas": [
+      {
+        "id": "book-who-cry-1",
+        "title": "Connect daily life with meaning",
+        "text": "Sharma's collection invites reflection on purposeful living through short life lessons.",
+        "action": "Edge practice: Write what you would like to be remembered for doing."
+      },
+      {
+        "id": "book-who-cry-2",
+        "title": "Make appreciation timely",
+        "text": "Edge application: do not leave every important expression of gratitude for a distant milestone. Name a real contribution while the person can hear it.",
+        "action": "Edge practice: Thank someone specifically for something they did."
+      },
+      {
+        "id": "book-who-cry-3",
+        "title": "Choose a small legacy in the present",
+        "text": "Edge application: the effect you have on others can begin in a routine interaction. A helpful act does not require a public achievement.",
+        "action": "Edge practice: Choose one small act of support you can complete."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which reflection connects purpose to conduct?",
+        "options": [
+          "How can I make everyone admire me?",
+          "How did I treat people in an ordinary week?",
+          "Which status symbol proves a meaningful life?"
+        ],
+        "answer": 1,
+        "explanation": "Purpose becomes clearer through lived conduct."
+      },
+      {
+        "question": "Which message communicates grounded appreciation?",
+        "options": [
+          "You are perfect in every possible way",
+          "You owe me help because I thanked you",
+          "Your patient explanation helped me understand the task"
+        ],
+        "answer": 2,
+        "explanation": "Specific appreciation recognises an actual contribution."
+      },
+      {
+        "question": "What is an achievable contribution today?",
+        "options": [
+          "Share a useful resource with someone who needs it",
+          "Wait until you become influential enough to help",
+          "Promise help without checking your capacity"
+        ],
+        "answer": 0,
+        "explanation": "A modest completed act has a practical effect."
+      }
+    ]
+  },
+  {
+    "id": "book-power-habit",
+    "topic": "Book Ideas",
+    "title": "The Power of Habit: selected ideas",
+    "subtitle": "Ideas from Charles Duhigg · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 2,
+    "source": "Book ideas · The Power of Habit — Charles Duhigg",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/202855/the-power-of-habit-by-charles-duhigg/teachers-guide",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "power-habit",
+    "ideas": [
+      {
+        "id": "book-power-habit-1",
+        "title": "Identify the loop",
+        "text": "Duhigg describes habits through a cue, a routine and a reward. Observing the sequence helps distinguish the trigger from the action.",
+        "action": "Edge practice: Map one recurring distraction into three parts."
+      },
+      {
+        "id": "book-power-habit-2",
+        "title": "Investigate the reward",
+        "text": "A routine may provide something different from what you initially assume. Edge application: record whether you wanted information, contact or a break.",
+        "action": "Edge practice: Note what you hoped a distracting action would give you."
+      },
+      {
+        "id": "book-power-habit-3",
+        "title": "Experiment with a replacement",
+        "text": "Edge application: try a different action that addresses the same need, then check whether it helps. One attempt provides information rather than a guarantee.",
+        "action": "Edge practice: Test a brief planned break in place of an automatic distraction."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "You open social media when a task feels difficult. What is the cue?",
+        "options": [
+          "The scrolling itself",
+          "The relief that follows scrolling",
+          "The difficult-task feeling that comes first"
+        ],
+        "answer": 2,
+        "explanation": "The cue precedes the routine; relief may be the reward."
+      },
+      {
+        "question": "You repeatedly leave your desk to chat. What could you investigate?",
+        "options": [
+          "Whether connection or a break is the reward",
+          "Whether all breaks are evidence of laziness",
+          "Whether the desk itself is the reward"
+        ],
+        "answer": 0,
+        "explanation": "Observation helps reveal what maintains the routine."
+      },
+      {
+        "question": "If the need is a short reset, which experiment is relevant?",
+        "options": [
+          "Replace the habit with a larger distraction",
+          "Try a brief walk and compare the result",
+          "Remove every break from the day"
+        ],
+        "answer": 1,
+        "explanation": "A replacement should address the need you identified."
+      }
+    ]
+  },
+  {
+    "id": "book-tiny-habits",
+    "topic": "Book Ideas",
+    "title": "Tiny Habits: selected ideas",
+    "subtitle": "Ideas from BJ Fogg · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 3,
+    "source": "Book ideas · Tiny Habits — BJ Fogg",
+    "sourceURL": "https://tinyhabits.com/book/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "tiny-habits",
+    "ideas": [
+      {
+        "id": "book-tiny-habits-1",
+        "title": "Shrink the starting action",
+        "text": "Fogg's method makes a desired behaviour small and manageable. Starting with a tiny version lowers the demand of getting underway.",
+        "action": "Edge practice: Reduce a desired habit to an action you can do in under a minute."
+      },
+      {
+        "id": "book-tiny-habits-2",
+        "title": "Attach the action to a reliable moment",
+        "text": "The method uses an existing routine as a prompt for the small behaviour.",
+        "action": "Edge practice: Place a tiny action after something you already do."
+      },
+      {
+        "id": "book-tiny-habits-3",
+        "title": "Acknowledge the successful start",
+        "text": "Fogg emphasises positive feelings around doing the behaviour. Edge application: notice completion without demanding an immediate major result.",
+        "action": "Edge practice: Choose a simple way to acknowledge a completed tiny action."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "You avoid a long writing session. Which is a tiny starting action?",
+        "options": [
+          "Open the draft and write one sentence",
+          "Plan an entire book before opening the document",
+          "Require a perfect hour before beginning"
+        ],
+        "answer": 0,
+        "explanation": "A small action makes beginning less demanding."
+      },
+      {
+        "question": "Which prompt is most specific?",
+        "options": [
+          "Whenever life feels less busy",
+          "After I put down my coffee cup, I open the draft",
+          "At some point when I remember"
+        ],
+        "answer": 1,
+        "explanation": "A concrete existing event makes the prompt easier to recognise."
+      },
+      {
+        "question": "You complete the small version. What supports the method?",
+        "options": [
+          "Dismiss it as worthless because it was small",
+          "Increase the requirement every single day",
+          "Notice the success and keep practising"
+        ],
+        "answer": 2,
+        "explanation": "The small completed action is a legitimate starting success."
+      }
+    ]
+  },
+  {
+    "id": "book-compound-effect",
+    "topic": "Book Ideas",
+    "title": "The Compound Effect: selected ideas",
+    "subtitle": "Ideas from Darren Hardy · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 4,
+    "source": "Book ideas · The Compound Effect — Darren Hardy",
+    "sourceURL": "https://www.hachettebookgroup.com/titles/darren-hardy/the-compound-effect-10th-anniversary-edition/9780306924644/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "compound-effect",
+    "ideas": [
+      {
+        "id": "book-compound-effect-1",
+        "title": "Notice repeated choices",
+        "text": "Hardy focuses on the accumulating effect of small everyday decisions. A single choice can look minor while its repetition deserves attention.",
+        "action": "Edge practice: Identify one repeated choice that affects a goal."
+      },
+      {
+        "id": "book-compound-effect-2",
+        "title": "Track before judging",
+        "text": "Edge application: record a behaviour for a short period so your review rests on observations. Memory can overlook a repeated pattern.",
+        "action": "Edge practice: Track one chosen behaviour for a week."
+      },
+      {
+        "id": "book-compound-effect-3",
+        "title": "Make consistency realistic",
+        "text": "Edge application: choose a repeatable action and a review point. Consistency does not mean refusing to adjust an ineffective plan.",
+        "action": "Edge practice: Choose a small action and a date to review it."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which pattern deserves attention over time?",
+        "options": [
+          "Only dramatic one-off events",
+          "A small decision repeated most days",
+          "Only actions with immediate visible results"
+        ],
+        "answer": 1,
+        "explanation": "Repetition can make a modest choice consequential."
+      },
+      {
+        "question": "You think interruptions are rare. How can you examine that?",
+        "options": [
+          "Rely entirely on your impression",
+          "Track unrelated outcomes instead",
+          "Record when interruptions occur for several days"
+        ],
+        "answer": 2,
+        "explanation": "A simple record tests the original assumption."
+      },
+      {
+        "question": "A routine is too demanding to repeat. What is a useful adjustment?",
+        "options": [
+          "Reduce the action while keeping its purpose",
+          "Double the requirement to prove commitment",
+          "Abandon review because consistency is all that matters"
+        ],
+        "answer": 0,
+        "explanation": "A feasible action is easier to sustain and evaluate."
+      }
+    ]
+  },
+  {
+    "id": "book-eat-frog",
+    "topic": "Book Ideas",
+    "title": "Eat That Frog!: selected ideas",
+    "subtitle": "Ideas from Brian Tracy · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 5,
+    "source": "Book ideas · Eat That Frog! — Brian Tracy",
+    "sourceURL": "https://bkconnection.com/products/9798890570932_eat-that-frog-fourth-edition",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "eat-frog",
+    "ideas": [
+      {
+        "id": "book-eat-frog-1",
+        "title": "Identify the consequential task",
+        "text": "Tracy's frog metaphor points to a challenging task with a meaningful positive impact, rather than merely the longest item on a list.",
+        "action": "Edge practice: Choose the task that most advances an important outcome."
+      },
+      {
+        "id": "book-eat-frog-2",
+        "title": "Make the first step clear",
+        "text": "Edge application: define what starting the important task actually involves. A concrete first action is easier to begin than a broad project label.",
+        "action": "Edge practice: Replace a project name with a first action."
+      },
+      {
+        "id": "book-eat-frog-3",
+        "title": "Protect a workable focus period",
+        "text": "Edge application: reserve time for the important task and agree how genuine urgent work will be handled. Prioritisation still needs judgement.",
+        "action": "Edge practice: Set a focused block with a clear finish point."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which task is the strongest frog candidate?",
+        "options": [
+          "A long low-impact task chosen only for its size",
+          "An easy task selected only to feel busy",
+          "A difficult deliverable that unlocks the team's next step"
+        ],
+        "answer": 2,
+        "explanation": "Importance and impact matter alongside difficulty."
+      },
+      {
+        "question": "Which task wording is easiest to start?",
+        "options": [
+          "Draft the three questions for the client interview",
+          "Work on strategy",
+          "Become more productive"
+        ],
+        "answer": 0,
+        "explanation": "A specific action removes ambiguity about the start."
+      },
+      {
+        "question": "A genuine urgent issue arrives during the block. What helps?",
+        "options": [
+          "Ignore all urgent responsibilities automatically",
+          "Reassess priorities and reschedule deliberately if needed",
+          "Abandon prioritisation for the rest of the week"
+        ],
+        "answer": 1,
+        "explanation": "Protecting focus can coexist with responding to real urgency."
+      }
+    ]
+  },
+  {
+    "id": "book-four-hour",
+    "topic": "Book Ideas",
+    "title": "The 4-Hour Workweek: selected ideas",
+    "subtitle": "Ideas from Timothy Ferriss · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · The 4-Hour Workweek — Timothy Ferriss",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/49081/the-4-hour-workweek-expanded-and-updated-by-timothy-ferriss/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "four-hour",
+    "ideas": [
+      {
+        "id": "book-four-hour-1",
+        "title": "Question work by default",
+        "text": "Ferriss challenges postponing every desired experience until retirement and explores changing how work is organised. The title is not a promised working schedule.",
+        "action": "Edge practice: Identify one assumption about how a task must be done."
+      },
+      {
+        "id": "book-four-hour-2",
+        "title": "Eliminate before delegating",
+        "text": "The book explores reducing work and outsourcing. Edge application: check whether a task is needed before transferring it to someone else.",
+        "action": "Edge practice: Identify one report section nobody uses."
+      },
+      {
+        "id": "book-four-hour-3",
+        "title": "Test a smaller work-design change",
+        "text": "Edge application: compare a limited process change against quality and service needs. Delegation requires clear expectations and appropriate access.",
+        "action": "Edge practice: Test one low-risk change with a quality check."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is a useful way to approach the book's title?",
+        "options": [
+          "Explore work design without treating four hours as guaranteed",
+          "Assume every role can immediately become four hours weekly",
+          "Treat the title as a universal employment rule"
+        ],
+        "answer": 0,
+        "explanation": "The theme invites examination of work rather than a guaranteed timetable."
+      },
+      {
+        "question": "A recurring report has no reader. What should you check first?",
+        "options": [
+          "Who can receive the unnecessary task instead",
+          "Whether the work is needed at all",
+          "How to automate its production immediately"
+        ],
+        "answer": 1,
+        "explanation": "Efficiency begins by checking the purpose of the work."
+      },
+      {
+        "question": "Which delegation plan is clearest?",
+        "options": [
+          "Share every credential to save time",
+          "Transfer the task without explaining the result",
+          "Agree the output, access limits and review point"
+        ],
+        "answer": 2,
+        "explanation": "A bounded trial makes quality and responsibility easier to assess."
+      }
+    ]
+  },
+  {
+    "id": "book-millionaire-fastlane",
+    "topic": "Book Ideas",
+    "title": "The Millionaire Fastlane: selected ideas",
+    "subtitle": "Ideas from MJ DeMarco · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 1,
+    "source": "Book ideas · The Millionaire Fastlane — MJ DeMarco",
+    "sourceURL": "https://www.themillionairefastlane.com/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "millionaire-fastlane",
+    "ideas": [
+      {
+        "id": "book-millionaire-fastlane-1",
+        "title": "Examine business ownership",
+        "text": "DeMarco's entrepreneurship-focused book challenges a slow route to financial freedom and discusses building a business. Its framing does not establish a reliable time to wealth.",
+        "action": "Edge practice: Describe the customer problem behind a business idea."
+      },
+      {
+        "id": "book-millionaire-fastlane-2",
+        "title": "Separate an opportunity from a claim",
+        "text": "Edge application: evaluate demand, delivery requirements and downside before committing resources. Sales success of a book does not validate a particular venture.",
+        "action": "Edge practice: List the strongest assumption in your idea."
+      },
+      {
+        "id": "book-millionaire-fastlane-3",
+        "title": "Test the smallest useful offer",
+        "text": "Edge application: offer a limited version to a specific customer group before scaling. Record what customers actually do.",
+        "action": "Edge practice: Define a modest pilot with a spending limit."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question moves beyond the promise of quick wealth?",
+        "options": [
+          "How quickly can a slogan make me rich?",
+          "What useful problem would the business solve?",
+          "Which shortcut removes every business risk?"
+        ],
+        "answer": 1,
+        "explanation": "A venture needs a concrete source of customer value."
+      },
+      {
+        "question": "A pitch promises easy passive income. What should you check?",
+        "options": [
+          "Only the presenter's confidence",
+          "Only the projected upside",
+          "Demand, costs, effort and risks"
+        ],
+        "answer": 2,
+        "explanation": "An opportunity needs evaluation beyond its promise."
+      },
+      {
+        "question": "Which pilot provides useful evidence?",
+        "options": [
+          "A limited paid test with clear success criteria",
+          "A large launch based only on encouragement",
+          "A survey asking whether people like success"
+        ],
+        "answer": 0,
+        "explanation": "Behaviour around a specific offer is more informative than general enthusiasm."
+      }
+    ]
+  },
+  {
+    "id": "book-rich-dad",
+    "topic": "Book Ideas",
+    "title": "Rich Dad Poor Dad: selected ideas",
+    "subtitle": "Ideas from Robert T. Kiyosaki · Money & Decisions",
+    "symbol": "◈",
+    "style": 2,
+    "source": "Book ideas · Rich Dad Poor Dad — Robert T. Kiyosaki",
+    "sourceURL": "https://richdad.com/products/books/rich-dad-poor-dad/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "rich-dad",
+    "ideas": [
+      {
+        "id": "book-rich-dad-1",
+        "title": "Learn the language of cash flow",
+        "text": "Kiyosaki encourages financial education and attention to how money moves. His popular cash-flow framing is different from a complete set of accounting definitions.",
+        "action": "Edge practice: Label the inflows and outflows in a simple example."
+      },
+      {
+        "id": "book-rich-dad-2",
+        "title": "Trace an asset's actual costs",
+        "text": "Edge application: examine income, financing, maintenance and uncertainty together. A possession's label alone does not show its net effect.",
+        "action": "Edge practice: List the ongoing costs in a hypothetical rental example."
+      },
+      {
+        "id": "book-rich-dad-3",
+        "title": "Keep learning separate from a purchase decision",
+        "text": "Edge application: a concept can motivate questions without establishing that an investment suits your circumstances.",
+        "action": "Edge practice: Write three questions you would need answered before committing money."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What should you distinguish when reading the book?",
+        "options": [
+          "Popular examples from no definitions at all",
+          "Income from spending only when income is high",
+          "Its cash-flow shorthand from formal accounting definitions"
+        ],
+        "answer": 2,
+        "explanation": "An educational framing should not replace precise definitions."
+      },
+      {
+        "question": "A property earns rent. What else belongs in the comparison?",
+        "options": [
+          "Financing, maintenance, vacancies and other relevant costs",
+          "Only the gross rent",
+          "Only the purchase price"
+        ],
+        "answer": 0,
+        "explanation": "Gross receipts do not show the complete cash-flow picture."
+      },
+      {
+        "question": "What does understanding a money concept establish?",
+        "options": [
+          "That the next investment is suitable",
+          "A basis for further questions and evaluation",
+          "That borrowing always improves an outcome"
+        ],
+        "answer": 1,
+        "explanation": "Knowledge is a starting point for evaluation, not automatic suitability."
+      }
+    ]
+  },
+  {
+    "id": "book-richest-babylon",
+    "topic": "Book Ideas",
+    "title": "The Richest Man in Babylon: selected ideas",
+    "subtitle": "Ideas from George S. Clason · Money & Decisions",
+    "symbol": "◈",
+    "style": 3,
+    "source": "Book ideas · The Richest Man in Babylon — George S. Clason",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/294317/the-richest-man-in-babylon-by-george-s-clason/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "richest-babylon",
+    "ideas": [
+      {
+        "id": "book-richest-babylon-1",
+        "title": "Read the parable as a prompt",
+        "text": "Clason uses stories set in ancient Babylon to explore thrift and money management. A parable communicates a principle rather than modern financial rules.",
+        "action": "Edge practice: Identify the general principle in a money story."
+      },
+      {
+        "id": "book-richest-babylon-2",
+        "title": "Distinguish earning from retaining",
+        "text": "The book's saving theme separates receiving money from keeping some of it. Edge application: compare income with essential commitments before choosing an action.",
+        "action": "Edge practice: Map a sample income against necessary expenses."
+      },
+      {
+        "id": "book-richest-babylon-3",
+        "title": "Ask who understands the risk",
+        "text": "Edge application: enthusiasm is different from relevant knowledge. Before accepting a claim, ask how the person knows and what could go wrong.",
+        "action": "Edge practice: Identify one question about a financial claim's evidence."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How should a historical money parable be read?",
+        "options": [
+          "As a principle to examine in a present-day context",
+          "As a complete modern legal and tax guide",
+          "As proof that any investment will succeed"
+        ],
+        "answer": 0,
+        "explanation": "The story's format does not supply modern rules or guarantees."
+      },
+      {
+        "question": "What reveals whether a saving plan is feasible?",
+        "options": [
+          "Only the desired saving target",
+          "The income and essential commitments together",
+          "Only another person's saving percentage"
+        ],
+        "answer": 1,
+        "explanation": "Feasibility depends on the whole situation."
+      },
+      {
+        "question": "A confident friend recommends an unfamiliar scheme. What helps?",
+        "options": [
+          "Assume confidence means expertise",
+          "Assume friendship removes risk",
+          "Check relevant knowledge, evidence and downside"
+        ],
+        "answer": 2,
+        "explanation": "Trust in a person does not replace examining a claim."
+      }
+    ]
+  },
+  {
+    "id": "book-one-thing",
+    "topic": "Book Ideas",
+    "title": "The ONE Thing: selected ideas",
+    "subtitle": "Ideas from Gary Keller & Jay Papasan · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 4,
+    "source": "Book ideas · The ONE Thing — Gary Keller & Jay Papasan",
+    "sourceURL": "https://the1thing.com/book/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "one-thing",
+    "ideas": [
+      {
+        "id": "book-one-thing-1",
+        "title": "Narrow the immediate focus",
+        "text": "Keller and Papasan emphasise concentrating on the important work instead of scattering attention across competing demands.",
+        "action": "Edge practice: Identify the action most likely to unlock progress today."
+      },
+      {
+        "id": "book-one-thing-2",
+        "title": "Create a boundary for the priority",
+        "text": "Edge application: define when you will work on the chosen action and what completion looks like. Focus needs more than a label.",
+        "action": "Edge practice: Reserve a block for a concrete output."
+      },
+      {
+        "id": "book-one-thing-3",
+        "title": "Review before narrowing again",
+        "text": "Edge application: a primary focus can change when evidence or responsibilities change. Reassess deliberately rather than defending yesterday's choice at any cost.",
+        "action": "Edge practice: Check whether today's chosen action still unlocks progress."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Three tasks compete for attention. What helps select the first?",
+        "options": [
+          "Which notification arrived most recently",
+          "Their effect on the important outcome",
+          "Which task is easiest to display as activity"
+        ],
+        "answer": 1,
+        "explanation": "A focused choice connects effort to the desired result."
+      },
+      {
+        "question": "Which plan protects a priority?",
+        "options": [
+          "Keep it in mind while answering every message",
+          "Wait until all minor tasks are finished",
+          "Draft the proposal outline from 9 to 9:30"
+        ],
+        "answer": 2,
+        "explanation": "A bounded block gives the priority a place in the day."
+      },
+      {
+        "question": "A dependency changes and blocks the task. What helps?",
+        "options": [
+          "Reassess the next useful action",
+          "Continue a blocked task to prove focus",
+          "Start all other tasks simultaneously"
+        ],
+        "answer": 0,
+        "explanation": "Focus is a deliberate choice that can respond to evidence."
+      }
+    ]
+  },
+  {
+    "id": "book-make-bed",
+    "topic": "Book Ideas",
+    "title": "Make Your Bed: selected ideas",
+    "subtitle": "Ideas from Admiral William H. McRaven · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 5,
+    "source": "Book ideas · Make Your Bed — Admiral William H. McRaven",
+    "sourceURL": "https://www.hachettebookgroup.com/titles/admiral-william-h-mcraven/make-your-bed/9781478968177/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "make-bed",
+    "ideas": [
+      {
+        "id": "book-make-bed-1",
+        "title": "Complete a small first task",
+        "text": "McRaven uses lessons from naval training to show how small disciplined actions can matter. Making a bed is an example of a completed start.",
+        "action": "Edge practice: Choose one simple first task you can finish."
+      },
+      {
+        "id": "book-make-bed-2",
+        "title": "Accept support while contributing",
+        "text": "The book connects resilience with lessons from shared challenges. Edge application: make your contribution clear and ask for help when it is needed.",
+        "action": "Edge practice: Name one thing you can offer and one thing you need."
+      },
+      {
+        "id": "book-make-bed-3",
+        "title": "Choose the next response after a setback",
+        "text": "Edge application: acknowledge disappointment, then identify a manageable next action. A difficult moment need not decide the rest of the day.",
+        "action": "Edge practice: Write a small next step after a recent setback."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the useful idea behind the bed example?",
+        "options": [
+          "A tidy bed guarantees a productive day",
+          "Domestic routines replace all other goals",
+          "Complete a modest action rather than only intending it"
+        ],
+        "answer": 2,
+        "explanation": "The example illustrates action, not a guaranteed result."
+      },
+      {
+        "question": "A difficult task exceeds your current capacity. What helps?",
+        "options": [
+          "Ask for specific support while owning your part",
+          "Hide the difficulty until the deadline",
+          "Hand over all responsibility without discussion"
+        ],
+        "answer": 0,
+        "explanation": "Support and personal responsibility can work together."
+      },
+      {
+        "question": "An early task goes badly. What can you still choose?",
+        "options": [
+          "Whether the mistake never happened",
+          "A useful next action and a request for feedback",
+          "Whether others must feel encouraged"
+        ],
+        "answer": 1,
+        "explanation": "The next response is more actionable than trying to erase the event."
+      }
+    ]
+  },
+  {
+    "id": "book-subtle-art",
+    "topic": "Book Ideas",
+    "title": "The Subtle Art of Not Giving a F*ck: selected ideas",
+    "subtitle": "Ideas from Mark Manson · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · The Subtle Art of Not Giving a F*ck — Mark Manson",
+    "sourceURL": "https://markmanson.net/books/subtle-art",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "subtle-art",
+    "ideas": [
+      {
+        "id": "book-subtle-art-1",
+        "title": "Choose what deserves your concern",
+        "text": "Manson challenges the pursuit of constant positivity and points toward choosing meaningful concerns. The theme is selective care, not treating people carelessly.",
+        "action": "Edge practice: Name a concern that reflects something you value."
+      },
+      {
+        "id": "book-subtle-art-2",
+        "title": "Choose a worthwhile difficulty",
+        "text": "Manson frames life around engaging with better problems rather than eliminating all discomfort.",
+        "action": "Edge practice: Identify a difficulty that serves a valued goal."
+      },
+      {
+        "id": "book-subtle-art-3",
+        "title": "Own your next action",
+        "text": "Edge application: you can choose a response without pretending you caused every circumstance. Responsibility for a next step differs from blame for an event.",
+        "action": "Edge practice: Separate what happened from what you can do next."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which reading best fits selective concern?",
+        "options": [
+          "Care deliberately about what matters",
+          "Stop caring about every responsibility",
+          "Treat other people's needs as irrelevant"
+        ],
+        "answer": 0,
+        "explanation": "Choosing priorities is different from indifference."
+      },
+      {
+        "question": "Learning a skill feels uncomfortable. What is useful to ask?",
+        "options": [
+          "How can all discomfort be removed permanently?",
+          "Is this difficulty serving something I value?",
+          "Does discomfort prove the goal is wrong?"
+        ],
+        "answer": 1,
+        "explanation": "Some meaningful efforts include manageable difficulty."
+      },
+      {
+        "question": "A change outside your control disrupts a plan. What can you choose?",
+        "options": [
+          "Whether the disruption ever occurred",
+          "Whether every cause was your fault",
+          "How to adapt your next action"
+        ],
+        "answer": 2,
+        "explanation": "A response can be owned without claiming control of every cause."
+      }
+    ]
+  },
+  {
+    "id": "book-four-agreements",
+    "topic": "Book Ideas",
+    "title": "The Four Agreements: selected ideas",
+    "subtitle": "Ideas from Don Miguel Ruiz · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 1,
+    "source": "Book ideas · The Four Agreements — Don Miguel Ruiz",
+    "sourceURL": "https://amber-allen-publishing.mykajabi.com/pages/the-four-agreements-for-a-better-life",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "four-agreements",
+    "ideas": [
+      {
+        "id": "book-four-agreements-1",
+        "title": "Use words responsibly",
+        "text": "Ruiz's proposed personal code includes care in how we speak. Edge application: state a concern accurately without turning it into a personal attack.",
+        "action": "Edge practice: Rewrite a complaint using an observable example."
+      },
+      {
+        "id": "book-four-agreements-2",
+        "title": "Check an assumption",
+        "text": "The code includes avoiding assumptions. Edge application: ask a clarifying question before treating an interpretation as a fact.",
+        "action": "Edge practice: Turn one interpretation into a question."
+      },
+      {
+        "id": "book-four-agreements-3",
+        "title": "Make effort realistic",
+        "text": "Ruiz includes doing your best. Edge application: define a reasonable effort in current circumstances rather than an impossible standard of perfection.",
+        "action": "Edge practice: Describe a good-enough result for one task."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which statement is most grounded?",
+        "options": [
+          "You never care about anything",
+          "The handover omitted the agreed figures",
+          "Everyone knows you are incompetent"
+        ],
+        "answer": 1,
+        "explanation": "Specific language addresses conduct without inventing a character judgement."
+      },
+      {
+        "question": "A colleague's short reply seems rude. What helps?",
+        "options": [
+          "Assume they are angry with you",
+          "Forward the reply as proof of disrespect",
+          "Check what they meant before concluding"
+        ],
+        "answer": 2,
+        "explanation": "A brief message can have several explanations."
+      },
+      {
+        "question": "You have less capacity today. Which approach is realistic?",
+        "options": [
+          "Set a responsible standard that fits the constraints",
+          "Demand identical output regardless of circumstances",
+          "Use any constraint to abandon every commitment"
+        ],
+        "answer": 0,
+        "explanation": "A realistic standard balances effort and context."
+      }
+    ]
+  },
+  {
+    "id": "book-power-now",
+    "topic": "Book Ideas",
+    "title": "The Power of Now: selected ideas",
+    "subtitle": "Ideas from Eckhart Tolle · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 2,
+    "source": "Book ideas · The Power of Now — Eckhart Tolle",
+    "sourceURL": "https://newworldlibrary.com/product/the-power-of-now",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "power-now",
+    "ideas": [
+      {
+        "id": "book-power-now-1",
+        "title": "Notice the present moment",
+        "text": "Tolle's spiritual teaching places attention on present experience. This is a reflective perspective, not a claim that practical planning is unnecessary.",
+        "action": "Edge practice: Notice one immediate sensation before returning to a task."
+      },
+      {
+        "id": "book-power-now-2",
+        "title": "Separate a thought from an observation",
+        "text": "Edge application: describe what you actually observed before adding an interpretation. This can make a routine reflection more precise.",
+        "action": "Edge practice: Write an observation and your interpretation separately."
+      },
+      {
+        "id": "book-power-now-3",
+        "title": "Return to a useful action",
+        "text": "Edge application: after a short pause, choose a practical next step. Reflection can sit alongside planning and communication.",
+        "action": "Edge practice: Take a brief pause, then name the next action."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which action explores present attention?",
+        "options": [
+          "Ignore every future responsibility",
+          "Assume a thought is always a fact",
+          "Notice what is happening now without adding a judgement"
+        ],
+        "answer": 2,
+        "explanation": "Present attention concerns awareness, not abandoning responsibilities."
+      },
+      {
+        "question": "Which statement is an observation?",
+        "options": [
+          "The reply arrived two days after the message",
+          "They delayed because they dislike me",
+          "The delay proves the project will fail"
+        ],
+        "answer": 0,
+        "explanation": "An observation reports the event without inventing a motive."
+      },
+      {
+        "question": "You are replaying a meeting repeatedly. What is a practical next step?",
+        "options": [
+          "Assume replaying it will change the past",
+          "Pause and write the one follow-up you can make",
+          "Cancel all planning to stay in the present"
+        ],
+        "answer": 1,
+        "explanation": "A small action connects reflection with the current situation."
+      }
+    ]
+  },
+  {
+    "id": "book-courage-disliked",
+    "topic": "Book Ideas",
+    "title": "The Courage to Be Disliked: selected ideas",
+    "subtitle": "Ideas from Ichiro Kishimi & Fumitake Koga · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 3,
+    "source": "Book ideas · The Courage to Be Disliked — Ichiro Kishimi & Fumitake Koga",
+    "sourceURL": "https://www.simonandschuster.com/books/The-Courage-to-Be-Disliked/Ichiro-Kishimi/9781501197277",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "courage-disliked",
+    "ideas": [
+      {
+        "id": "book-courage-disliked-1",
+        "title": "Examine the demand for approval",
+        "text": "Kishimi and Koga use a philosophical dialogue to explore personal direction and others' expectations. It offers a viewpoint to consider rather than a universal explanation of experience.",
+        "action": "Edge practice: Identify a choice shaped mainly by anticipated approval."
+      },
+      {
+        "id": "book-courage-disliked-2",
+        "title": "Set a respectful boundary",
+        "text": "Edge application: explain what you can offer while allowing others to have their own reaction. A boundary does not require controlling how someone feels.",
+        "action": "Edge practice: State one limit clearly and respectfully."
+      },
+      {
+        "id": "book-courage-disliked-3",
+        "title": "Keep accountability alongside independence",
+        "text": "Edge application: choosing your direction does not remove the effects of your conduct on others. Distinguish disapproval from useful feedback.",
+        "action": "Edge practice: Name a piece of feedback worth examining despite discomfort."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question examines approval-seeking?",
+        "options": [
+          "Would I still choose this if it received no praise?",
+          "How can I guarantee everybody likes my choice?",
+          "Does disagreement prove I chose badly?"
+        ],
+        "answer": 0,
+        "explanation": "Personal direction can be examined without guaranteeing approval."
+      },
+      {
+        "question": "A request exceeds your capacity. Which reply is clear?",
+        "options": [
+          "I will agree and hope the request disappears",
+          "I cannot do Friday; I can offer Monday if useful",
+          "You are unreasonable for asking at all"
+        ],
+        "answer": 1,
+        "explanation": "A clear limit can preserve respect and choice."
+      },
+      {
+        "question": "Someone identifies an error in your work. What helps?",
+        "options": [
+          "Dismiss it because approval does not matter",
+          "Accept every criticism as an accurate identity label",
+          "Examine the evidence and correct the error"
+        ],
+        "answer": 2,
+        "explanation": "Independence and accountability are compatible."
+      }
+    ]
+  },
+  {
+    "id": "book-ikigai",
+    "topic": "Book Ideas",
+    "title": "Ikigai: selected ideas",
+    "subtitle": "Ideas from Héctor García & Francesc Miralles · Habits & Life Skills",
+    "symbol": "◈",
+    "style": 4,
+    "source": "Book ideas · Ikigai — Héctor García & Francesc Miralles",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/549469/ikigai-by-hector-garcia-and-francesc-miralles/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "ikigai",
+    "ideas": [
+      {
+        "id": "book-ikigai-1",
+        "title": "Explore a reason to begin the day",
+        "text": "García and Miralles explore purpose and everyday meaning through the idea of ikigai. A reason to engage with life need not be a grand professional mission.",
+        "action": "Edge practice: Name an activity that gives an ordinary day meaning."
+      },
+      {
+        "id": "book-ikigai-2",
+        "title": "Observe what absorbs your attention",
+        "text": "Edge application: notice activities that feel worthwhile, then consider what makes them meaningful. A single enjoyable moment need not determine your career.",
+        "action": "Edge practice: Record one activity you found absorbing and why."
+      },
+      {
+        "id": "book-ikigai-3",
+        "title": "Make room for connection",
+        "text": "Edge application: meaningful activity can include shared routines and contribution. Choose a manageable way to connect rather than treating purpose as a solitary puzzle.",
+        "action": "Edge practice: Arrange one simple shared activity."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which example can express everyday purpose?",
+        "options": [
+          "Only winning public recognition",
+          "Helping someone learn a skill you enjoy teaching",
+          "Only discovering one perfect job title"
+        ],
+        "answer": 1,
+        "explanation": "Meaning can arise in ordinary contribution and engagement."
+      },
+      {
+        "question": "You enjoy helping a colleague solve a problem. What can you investigate?",
+        "options": [
+          "Whether you must immediately change careers",
+          "Whether enjoyment guarantees future income",
+          "Whether teaching or problem-solving made it meaningful"
+        ],
+        "answer": 2,
+        "explanation": "Observation can reveal a direction to explore without deciding everything."
+      },
+      {
+        "question": "Which step supports meaningful connection?",
+        "options": [
+          "Agree on a realistic time for a shared activity",
+          "Wait until you have solved your life's purpose",
+          "Assume career achievement replaces every relationship"
+        ],
+        "answer": 0,
+        "explanation": "Connection can be practised while broader questions remain open."
+      }
+    ]
+  },
+  {
+    "id": "book-think-again",
+    "topic": "Book Ideas",
+    "title": "Think Again: selected ideas",
+    "subtitle": "Ideas from Adam Grant · Leadership & Teams",
+    "symbol": "◈",
+    "style": 5,
+    "source": "Book ideas · Think Again — Adam Grant",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/607660/think-again-by-adam-grant/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "think-again",
+    "ideas": [
+      {
+        "id": "book-think-again-1",
+        "title": "Treat a belief as revisable",
+        "text": "Grant emphasises rethinking and unlearning, especially when evidence changes. Confidence in your ability to learn can coexist with uncertainty about a conclusion.",
+        "action": "Edge practice: Name evidence that could change one current view."
+      },
+      {
+        "id": "book-think-again-2",
+        "title": "Seek a useful challenge",
+        "text": "The book encourages engaging with people who challenge a thought process rather than only confirming a conclusion.",
+        "action": "Edge practice: Ask someone to identify a weak assumption in your plan."
+      },
+      {
+        "id": "book-think-again-3",
+        "title": "Update without an identity crisis",
+        "text": "Edge application: explain what changed your mind and which part of your view changed. Revising a conclusion does not require discarding everything you know.",
+        "action": "Edge practice: Write a short update linking new evidence to a revised action."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question supports rethinking?",
+        "options": [
+          "How can I defend this view regardless of evidence?",
+          "Who already agrees with me?",
+          "What evidence would lead me to revise this view?"
+        ],
+        "answer": 2,
+        "explanation": "A revisable view has a meaningful connection to evidence."
+      },
+      {
+        "question": "A colleague questions your proposal. What helps?",
+        "options": [
+          "Ask which assumption they think needs testing",
+          "Treat every question as disloyalty",
+          "Repeat the proposal more forcefully"
+        ],
+        "answer": 0,
+        "explanation": "A challenge can improve the reasoning behind a plan."
+      },
+      {
+        "question": "A pilot contradicts your forecast. What is a useful update?",
+        "options": [
+          "Hide the forecast to protect your reputation",
+          "State the evidence and revise the relevant assumption",
+          "Assume all previous work is worthless"
+        ],
+        "answer": 1,
+        "explanation": "A specific update makes learning transparent."
+      }
+    ]
+  },
+  {
+    "id": "book-originals",
+    "topic": "Book Ideas",
+    "title": "Originals: selected ideas",
+    "subtitle": "Ideas from Adam Grant · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 0,
+    "source": "Book ideas · Originals — Adam Grant",
+    "sourceURL": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143128854",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "originals",
+    "ideas": [
+      {
+        "id": "book-originals-1",
+        "title": "Question a default",
+        "text": "Grant explores how people champion new ideas and how leaders can counter groupthink. An established way of doing things can be questioned without assuming every new idea is better.",
+        "action": "Edge practice: Identify a default practice and ask what purpose it serves."
+      },
+      {
+        "id": "book-originals-2",
+        "title": "Make a proposal testable",
+        "text": "Edge application: turn a novel idea into a limited comparison. Describe what would improve and how you would notice it.",
+        "action": "Edge practice: Write a small test for a process idea."
+      },
+      {
+        "id": "book-originals-3",
+        "title": "Invite disagreement before commitment",
+        "text": "Edge application: ask for concerns while there is still room to adjust. An invitation is useful only if a dissenting contribution can affect the decision.",
+        "action": "Edge practice: Ask what would make the idea fail."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question opens useful exploration?",
+        "options": [
+          "What problem was this practice meant to solve?",
+          "How can we change everything simply to seem original?",
+          "Why should established practices never be questioned?"
+        ],
+        "answer": 0,
+        "explanation": "Understanding the purpose makes a challenge more informed."
+      },
+      {
+        "question": "Which proposal is easiest to evaluate?",
+        "options": [
+          "Replace the whole process before collecting evidence",
+          "Test a shorter handover with two teams and compare missing information",
+          "Judge the idea by how unusual it sounds"
+        ],
+        "answer": 1,
+        "explanation": "A bounded comparison gives originality a practical test."
+      },
+      {
+        "question": "Which behaviour helps surface a genuine concern?",
+        "options": [
+          "Ask for concerns after the decision cannot change",
+          "Reward agreement while claiming to welcome debate",
+          "Allow criticism to change the proposal"
+        ],
+        "answer": 2,
+        "explanation": "Dissent needs a real opportunity to influence the work."
+      }
+    ]
+  },
+  {
+    "id": "book-give-take",
+    "topic": "Book Ideas",
+    "title": "Give and Take: selected ideas",
+    "subtitle": "Ideas from Adam Grant · Leadership & Teams",
+    "symbol": "◈",
+    "style": 1,
+    "source": "Book ideas · Give and Take — Adam Grant",
+    "sourceURL": "https://www.penguinrandomhouse.com/books/312425/give-and-take-by-adam-grant/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "give-take",
+    "ideas": [
+      {
+        "id": "book-give-take-1",
+        "title": "See success in its social setting",
+        "text": "Grant examines how interactions, collaboration and reciprocity relate to success. Achievement depends on more than isolated personal effort.",
+        "action": "Edge practice: Identify someone whose contribution supports your work."
+      },
+      {
+        "id": "book-give-take-2",
+        "title": "Offer useful help with a boundary",
+        "text": "Edge application: support works better when it matches a real need and your capacity. Generosity need not mean unlimited availability.",
+        "action": "Edge practice: Offer one specific form of help you can complete."
+      },
+      {
+        "id": "book-give-take-3",
+        "title": "Make contribution visible fairly",
+        "text": "Edge application: recognise who enabled a result, including work that receives little attention. Credit is more accurate when it names contributions.",
+        "action": "Edge practice: Include one overlooked contributor in a project recap."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which view fits the book's social lens?",
+        "options": [
+          "Attribute every result to one person's talent",
+          "Consider the relationships and exchanges around an outcome",
+          "Assume helping guarantees a promotion"
+        ],
+        "answer": 1,
+        "explanation": "A social lens examines contribution without promising a specific reward."
+      },
+      {
+        "question": "A colleague asks for more time than you have. What helps?",
+        "options": [
+          "Agree to everything and miss your own commitments",
+          "Refuse every request to avoid being inconvenienced",
+          "Offer a smaller useful contribution you can deliver"
+        ],
+        "answer": 2,
+        "explanation": "Bounded help can be useful and sustainable."
+      },
+      {
+        "question": "Which recap distributes credit accurately?",
+        "options": [
+          "Name the analysis, checking and coordination that enabled the result",
+          "Credit only the person presenting it",
+          "Thank everyone vaguely while assigning all achievement to yourself"
+        ],
+        "answer": 0,
+        "explanation": "Specific attribution shows how the work was actually done."
+      }
+    ]
+  },
+  {
+    "id": "book-shoe-dog",
+    "topic": "Book Ideas",
+    "title": "Shoe Dog: selected ideas",
+    "subtitle": "Ideas from Phil Knight · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 2,
+    "source": "Book ideas · Shoe Dog — Phil Knight",
+    "sourceURL": "https://parents.simonandschuster.com/9781501135927",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "shoe-dog",
+    "ideas": [
+      {
+        "id": "book-shoe-dog-1",
+        "title": "Read a founder's story as experience",
+        "text": "Knight recounts Nike's early development and challenges. A memoir offers a particular journey, not a formula that every founder can reproduce.",
+        "action": "Edge practice: Separate an event in a founder story from the lesson you infer."
+      },
+      {
+        "id": "book-shoe-dog-2",
+        "title": "Ask what sustained the operation",
+        "text": "Edge application: behind a compelling brand story are practical questions about suppliers, customers, cash and delivery. Identify a constraint before celebrating growth.",
+        "action": "Edge practice: Name the biggest operational dependency in a sample venture."
+      },
+      {
+        "id": "book-shoe-dog-3",
+        "title": "Examine survivorship",
+        "text": "Edge application: a well-known survivor may encourage useful questions while leaving failed ventures out of view. Compare circumstances before adopting a tactic.",
+        "action": "Edge practice: List one condition that differs from a famous founder's situation."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does a successful founder's memoir establish?",
+        "options": [
+          "That copying the journey produces the same result",
+          "That all ventures face identical conditions",
+          "One person's account to examine for lessons"
+        ],
+        "answer": 2,
+        "explanation": "A narrative offers experience without a universal guarantee."
+      },
+      {
+        "question": "Sales rise but deliveries fail. What should be examined?",
+        "options": [
+          "Supply and delivery capacity alongside demand",
+          "Only the marketing slogan",
+          "Only whether the founder is passionate"
+        ],
+        "answer": 0,
+        "explanation": "Growth depends on the ability to deliver what is sold."
+      },
+      {
+        "question": "A risky tactic worked in a memoir. What is a useful next question?",
+        "options": [
+          "How can we assume the risk has disappeared?",
+          "What conditions and unsuccessful examples should we compare?",
+          "Why must every cautious choice be wrong?"
+        ],
+        "answer": 1,
+        "explanation": "A surviving success does not establish the tactic's reliability."
+      }
+    ]
+  },
+  {
+    "id": "book-personal-mba",
+    "topic": "Book Ideas",
+    "title": "The Personal MBA: selected ideas",
+    "subtitle": "Ideas from Josh Kaufman · Entrepreneurship & Sales",
+    "symbol": "◈",
+    "style": 3,
+    "source": "Book ideas · The Personal MBA — Josh Kaufman",
+    "sourceURL": "https://personalmba.com/",
+    "minutes": 2,
+    "summaryScope": "Brief selected concepts checked against the linked public author/publisher overview. Cards marked Edge application are original exercises inspired by the theme, not claims about additional book chapters.",
+    "bookId": "personal-mba",
+    "ideas": [
+      {
+        "id": "book-personal-mba-1",
+        "title": "Learn how the business fits together",
+        "text": "Kaufman presents business fundamentals and mental models for evaluating and improving a venture. Learning a model means using it to ask better questions.",
+        "action": "Edge practice: Describe how a simple offer creates and delivers value."
+      },
+      {
+        "id": "book-personal-mba-2",
+        "title": "Investigate a market before scaling",
+        "text": "The book highlights evaluating markets and business ideas. Edge application: distinguish interest in a topic from demand for a particular offer.",
+        "action": "Edge practice: Find one assumption about who would pay and why."
+      },
+      {
+        "id": "book-personal-mba-3",
+        "title": "Use a small intelligent experiment",
+        "text": "Kaufman's overview emphasises experiments and managing uncertainty. Edge application: choose a limited test with an explicit question and a review date.",
+        "action": "Edge practice: Define the question a pilot should answer."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which question examines a business beyond its product?",
+        "options": [
+          "Who values the offer and how can it be delivered sustainably?",
+          "How impressive is its terminology?",
+          "How long is its business plan?"
+        ],
+        "answer": 0,
+        "explanation": "A business needs a customer and a workable way to provide value."
+      },
+      {
+        "question": "Many people like your idea. What still needs testing?",
+        "options": [
+          "Whether a popular idea removes delivery costs",
+          "Whether a specific customer will pay for the actual offer",
+          "Whether compliments count as completed sales"
+        ],
+        "answer": 1,
+        "explanation": "Interest and purchase behaviour are different evidence."
+      },
+      {
+        "question": "Which pilot is most informative?",
+        "options": [
+          "A large launch with no stated learning question",
+          "A test whose success criteria change after the result",
+          "A limited offer designed to test one important assumption"
+        ],
+        "answer": 2,
+        "explanation": "A clear question makes the result easier to interpret."
+      }
+    ]
   }
 ]
