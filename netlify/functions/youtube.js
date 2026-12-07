@@ -9,7 +9,9 @@ exports.handler = async function(event) {
   const u=new URL('https://www.googleapis.com/youtube/v3/'+endpoint);
   if(endpoint==='search') {
     if(!p.q || p.q.length>160) return {statusCode:400,body:'Invalid search'};
-    Object.entries({part:'snippet',q:p.q,type:'video',videoEmbeddable:'true',videoDuration:'short',maxResults:'35',safeSearch:'moderate',order:news?'date':'relevance'}).forEach(([k,v])=>u.searchParams.set(k,v));
+    const companion=p.scope==='companion'&&!news;
+    const format=companion?{videoSyndicated:'true',maxResults:'18'}:{videoDuration:'short',maxResults:'35'};
+    Object.entries({part:'snippet',q:p.q,type:'video',videoEmbeddable:'true',safeSearch:'moderate',order:news?'date':'relevance',...format}).forEach(([k,v])=>u.searchParams.set(k,v));
     if(news)u.searchParams.set('publishedAfter',new Date(Date.now()-48*3600000).toISOString());
   } else {
     if(!p.id || !/^[a-zA-Z0-9_,-]+$/.test(p.id) || p.id.length>600) return {statusCode:400,body:'Invalid video IDs'};

@@ -52,7 +52,7 @@ button:focus-visible,.chip:focus-visible{outline:3px solid #e7dac5;outline-offse
 </style><link rel="stylesheet" href="/assets/reactor.css"><link rel="stylesheet" href="/assets/precision.css"><link rel="stylesheet" href="/assets/command-deck.css"><link rel="stylesheet" href="/assets/terminal-load.css"><link rel="stylesheet" href="/assets/catalog-glyphs.css"></head><body class="reactor-video"><main class="app">
 <section id="welcome" class="page welcome active"><div class="eyebrow reactor-status"><i class="reactor-orb" aria-hidden="true"></i><span>EDGE SYSTEMS<small>VIDEO ONLINE</small></span></div><div class="logo">EDGE <span>by NM</span></div><h2>Think sharper.<br>Move smarter.</h2><p class="muted">Business, psychology, money and ideas worth listening to. Real speakers. Real video. Your feed, your rules.</p><div class="command-deck" id="command-deck"></div><a class="secondary" href="/learn.html" style="text-align:center;text-decoration:none">READ · LISTEN · LEARN · QUIZ</a><button class="primary" onclick="go('All Topics')">▶ WATCH VIDEOS — ALL TOPICS</button><button class="secondary" onclick="show('categories')">▦ PICK A CATEGORY</button><button class="smallbtn" onclick="go('Current News')" style="background:#603746;color:white;border-color:#a68384">◉ CURRENT NEWS · LAST 48 HOURS</button><button class="secondary" type="button" data-open-video-library>▶ FOUNDERS, CREATORS &amp; BOOK VIDEOS</button><button class="smallbtn" onclick="showCollections()">📚 Learning collections</button><button class="smallbtn" onclick="show('settings')">⚙ Discovery settings</button><p class="note">Personalised recommendations improve as you watch and save. Watch without an account. Sign in to the learning area to sync your library. Videos are played through YouTube's official embedded player.</p><div class="links">Black • Olive • Beige • Brown • Maroon • Slate<br>Personal learning library</div></section>
 <section id="categories" class="page categories"><div class="hdr"><button class="smallbtn" onclick="show('welcome')">← Back</button><h2>Explore</h2><button class="smallbtn" onclick="show('settings')">⚙</button></div><input class="search" placeholder="Find a topic or speaker" oninput="filterCategories(this.value)"><button class="smallbtn" type="button" data-open-video-library>Founders, creators &amp; book videos</button><div id="chipgrid" class="chipgrid"></div></section>
-<section id="video-library" class="page categories"><div class="hdr"><a class="smallbtn" href="/index.html">← Videos home</a><h2 tabindex="-1">Video companions</h2></div><p class="muted">See featured talks and interviews, or explore videos for any book on the Edge shelf.</p><div class="companion-tabs"><button class="smallbtn" type="button" data-companion-kind="people" aria-pressed="true">People</button><button class="smallbtn" type="button" data-companion-kind="books" aria-pressed="false">Books</button></div><input id="video-library-search" class="search" type="search" aria-label="Search video companions" placeholder="Search by title or name"><div id="video-library-results"><p>Loading video companions…</p></div></section>
+<section id="video-library" class="page categories"><div class="hdr"><a class="smallbtn" href="/index.html">← Videos home</a><h2 tabindex="-1">Video companions</h2></div><p class="muted">Play featured talks, or find more book and interview videos without leaving Edge.</p><div class="companion-tabs"><button class="smallbtn" type="button" data-companion-kind="people" aria-pressed="true">People</button><button class="smallbtn" type="button" data-companion-kind="books" aria-pressed="false">Books</button></div><input id="video-library-search" class="search" type="search" aria-label="Search video companions" placeholder="Search by title or name"><div id="video-library-results"><p>Loading video companions…</p></div></section>
 <section id="settings" class="page settings"><div class="hdr"><button class="smallbtn" onclick="show('welcome')">← Back</button><h2>Discovery</h2></div><h3>Automatic YouTube discovery</h3><p class="muted">EDGE now uses a server-side API connection managed by Netlify. You do not have to paste an API key on this device. Videos will play using YouTube's official embedded player.</p><p class="note">One-time setup in Netlify: Site configuration → Environment variables → Add YOUTUBE_API_KEY, with your newly rotated key. Then redeploy this ZIP. Keep the key private and restrict it to YouTube Data API v3 in Google Cloud. API requests consume your daily quota. Discovery results are cached where supported.</p><div id="setupError" class="err"></div><button class="secondary" onclick="go('All Topics')">Launch feed</button></section>
 <section id="feed" class="page feed"><div id="playerHolder" class="player"><div id="player"></div></div><div id="gesture" class="gesture" aria-label="Swipe or tap to control video"></div><div class="scrim"></div><div id="loading" class="loading"></div><div class="headbar"><button class="smallbtn" id="feedBack" onclick="backFromFeed()">← Topics</button><a class="smallbtn" href="/learn.html" style="text-decoration:none">Read &amp; quiz</a><button class="smallbtn" onclick="showSaved()">My List</button></div><div class="meta"><div id="category" class="accent" style="font-size:12px"></div><h2 id="title"></h2><p id="channel"></p></div><div class="actions"><button id="bookmark" onclick="saveCurrent()">☆</button><button onclick="change(-1)">↑</button><button onclick="change(1)">↓</button></div><div class="btm"><button onclick="showCollections()">Collections</button><button onclick="change(1)">Next ↓</button><button onclick="showSaved()">Saved</button><button onclick="toggleMode()" id="mode">For You</button><button onclick="switchDisplay()" id="displayMode" title="Switch mobile / TV layout">📺 TV</button><button onclick="toggleFullscreen()" id="fullScreen" title="Toggle fullscreen">⛶ Full</button><button onclick="remoteGuide()" title="Mi Box remote controls">⌨ Remote</button></div></section>
 <section id="saved" class="page saved"><div class="hdr"><button class="smallbtn" onclick="backFromSaved()">← Back</button><h2>My List</h2></div><div id="saveditems"></div></section><div id="toast" class="toast">Saved ★</div><div id="remoteHelp"><strong>Mi Box Remote Controls</strong><div>↑ Previous clip<br>↓ Next clip<br>OK / Enter Play or pause<br>← Save / unsave<br>→ Open topics<br>Back / Escape Leave fullscreen or return to topics<br>Menu or M Switch Mobile / TV view<br>F Toggle fullscreen</div><button onclick="remoteGuide()">Close</button></div><div class="edge-permanent-logo" aria-label="EDGE by NM"><span class="edge-logo-ink">EDGE <em>by NM</em></span></div></main>
@@ -267,7 +267,7 @@ function render(){
  if(!list.length){$('loading').textContent='No qualifying news clips in the last 48 hours. Return to topics to refresh.';return;}
  const v=list[i];noteWatched(v);wakeChrome();const serial=++playerSerial;destroyVideo();
  $('loading').textContent=ytReady?'Starting video…':'Loading YouTube player…';
- $('title').textContent=v.title;$('category').textContent=v.category;$('channel').textContent='🎙 '+v.channel+' • YouTube';
+ $('title').textContent=v.title;$('category').textContent=v.category;$('channel').textContent='🎙 '+v.channel+(currentCategory.startsWith('Companion · ')&&list.length>1?' • '+(i+1)+' / '+list.length:'');
  $('bookmark').textContent=saved.some(x=>x.id===v.id)?'★':'☆';
  if(!ytReady){autoplayRequested=true;return}
  autoplayRequested=false;
@@ -276,8 +276,12 @@ function render(){
    playerVars:{autoplay:1,mute:0,playsinline:1,controls:0,rel:0,enablejsapi:1,origin:location.origin},
    events:{
      onReady:e=>{if(serial!==playerSerial)return;try{e.target.unMute();e.target.setVolume(90);e.target.playVideo()}catch(err){} $('loading').textContent='';needsSound=false;},
-     onStateChange:e=>{if(serial!==playerSerial)return; if(e.data===YT.PlayerState.ENDED){if(!currentCategory.startsWith('Companion · '))change(1)}else if(e.data===YT.PlayerState.PLAYING){playing=true;$('loading').textContent=''}else if(e.data===YT.PlayerState.PAUSED){playing=false}},
-     onError:e=>{if(serial!==playerSerial)return;if(currentCategory.startsWith('Companion · ')){$('loading').textContent='This clip cannot be embedded here. Use its YouTube link in Companions.';return}$('loading').textContent='Video unavailable in embedded playback. Skipping…';setTimeout(()=>{if(serial===playerSerial)change(1)},1200)}
+     onStateChange:e=>{if(serial!==playerSerial)return; if(e.data===YT.PlayerState.ENDED){if(!currentCategory.startsWith('Companion · ')||i<list.length-1)change(1)}else if(e.data===YT.PlayerState.PLAYING){playing=true;$('loading').textContent=''}else if(e.data===YT.PlayerState.PAUSED){playing=false}},
+     onError:e=>{if(serial!==playerSerial)return;if(currentCategory.startsWith('Companion · ')){
+       if(list.length>1){list=list.filter((_,n)=>n!==i);i=Math.min(i,list.length-1);render()}
+       else {$('loading').textContent='This clip cannot play inside Edge. Go back to Companions and try another clip.'}
+       return
+     }$('loading').textContent='Video unavailable in embedded playback. Skipping…';setTimeout(()=>{if(serial===playerSerial)change(1)},1200)}
    }
  });
 }
@@ -374,10 +378,30 @@ function cycleEdgeBrand(){
 setInterval(cycleEdgeBrand,15000);
 
 // Curated companions use the same player, saving and full-screen controls.
-window.edgeShowCompanions=()=>{++discoveryToken;stop();show('video-library')};
+let companionAbort=null;
+function stopCompanionSearch(){companionAbort?.abort();companionAbort=null}
+window.edgeShowCompanions=()=>{++discoveryToken;stopCompanionSearch();stop();show('video-library')};
+window.edgeFindCompanion=async (group,findClips)=>{
+ const token=++discoveryToken;
+ stopCompanionSearch();
+ const pending=new AbortController();companionAbort=pending;
+ activePath=null;currentCategory='Companion · '+group.title;source='feed';list=[];i=0;
+ stop();show('feed');
+ $('feedBack').textContent='← Companions';$('title').textContent=group.title;
+ $('category').textContent='VIDEO COMPANIONS';$('channel').textContent='';$('bookmark').textContent='☆';
+ $('loading').textContent='Finding videos…';
+ try{
+   const found=await findClips(group,{signal:pending.signal});
+   if(token!==discoveryToken||!$('feed').classList.contains('active'))return;
+   if(!found.length){$('loading').textContent='No more playable videos found. Go back to Companions and try another title.';return}
+   list=found;render();
+ }catch(error){
+   if(token===discoveryToken&&$('feed').classList.contains('active'))$('loading').textContent=error.message;
+ }finally{if(companionAbort===pending)companionAbort=null}
+};
 window.edgePlayCompanion=(clip,category)=>{
  if(!/^[A-Za-z0-9_-]{11}$/.test(clip.id))return;
- ++discoveryToken;activePath=null;currentCategory='Companion · '+category;source='feed';
+ ++discoveryToken;stopCompanionSearch();activePath=null;currentCategory='Companion · '+category;source='feed';
  list=[{id:clip.id,title:clip.title,channel:clip.channel,category:currentCategory}];i=0;
  show('feed');render();
 };

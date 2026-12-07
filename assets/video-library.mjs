@@ -1,3 +1,4 @@
+import {findCompanionVideos} from './companion-search.mjs';
 import {makeCatalogGlyph,identities} from './catalog-glyphs.mjs';
 import {beginTerminalLoading} from './terminal-load.mjs';
 import {buildEditions,buildVideoGroups} from './editions.mjs';
@@ -29,13 +30,13 @@ function render(){
      const row=make('div');row.className='companion-links';
      const watch=make('button',clip.title+' · Watch in Edge');watch.className='smallbtn';watch.type='button';
      watch.addEventListener('click',()=>window.edgePlayCompanion(clip,g.title));
-     const source=link('On YouTube ↗','https://www.youtube.com/watch?v='+clip.id);source.target='_blank';source.rel='noopener noreferrer';
-     row.append(watch,source);card.append(row);
+     row.append(watch);card.append(row);
    }
    const row=make('div');row.className='companion-links';
-   const search=link(g.kind==='books'?'Find book videos on YouTube ↗':'Find more interviews on YouTube ↗',
-      'https://www.youtube.com/results?search_query='+encodeURIComponent(g.query));
-   search.target='_blank';search.rel='noopener noreferrer';row.append(search);
+   const search=make('button',g.kind==='books'?'Find more':'Find more interviews');
+   search.className='smallbtn';search.type='button';
+   search.addEventListener('click',()=>window.edgeFindCompanion(g,findCompanionVideos));
+   row.append(search);
    if(g.lessonId)row.append(link('Read the Edge cards','/learn.html#lesson/'+encodeURIComponent(g.lessonId)));
    if(g.kind==='people')row.append(link('Practice profile','/learn.html#lesson/person-'+encodeURIComponent(g.id)));
    card.append(row);results.append(card);
