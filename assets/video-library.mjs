@@ -1,3 +1,4 @@
+import {makeCatalogGlyph,identities} from './catalog-glyphs.mjs';
 import {beginTerminalLoading} from './terminal-load.mjs';
 import {buildEditions,buildVideoGroups} from './editions.mjs';
 const $=id=>document.getElementById(id);
@@ -17,7 +18,12 @@ function render(){
  if(!match.length){results.append(make('p','No matches. Try another title or name.'));return}
  for(const g of match){
    const card=make('article');card.className='video-companion';card.id='companion-'+g.id;
-   card.append(make('h3',g.title),make('p',g.subtitle));
+   const heading=make('h3');heading.className='catalog-title-line';heading.append(makeCatalogGlyph(g.title,g.kind==='books'?'book':'person'),make('span',g.title));
+   const description=make('p');
+   if(g.kind==='books')for(const name of identities(g.subtitle)){
+    const person=make('span');person.className='catalog-identity';person.append(makeCatalogGlyph(name,'person'),make('span',name));description.append(person)
+   }else description.textContent=g.subtitle;
+   card.append(heading,description);
    for(const clip of g.clips){
      if(!/^[\w-]{11}$/.test(clip.id))continue;
      const row=make('div');row.className='companion-links';
@@ -31,6 +37,7 @@ function render(){
       'https://www.youtube.com/results?search_query='+encodeURIComponent(g.query));
    search.target='_blank';search.rel='noopener noreferrer';row.append(search);
    if(g.lessonId)row.append(link('Read the Edge cards','/learn.html#lesson/'+encodeURIComponent(g.lessonId)));
+   if(g.kind==='people')row.append(link('Practice profile','/learn.html#lesson/person-'+encodeURIComponent(g.id)));
    card.append(row);results.append(card);
  }
 }
