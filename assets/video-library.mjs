@@ -1,3 +1,4 @@
+import {beginTerminalLoading} from './terminal-load.mjs';
 import {buildEditions,buildVideoGroups} from './editions.mjs';
 const $=id=>document.getElementById(id);
 const library=$('video-library'),filter=$('video-library-search'),results=$('video-library-results');
@@ -44,6 +45,7 @@ async function open(bookId=''){
  kind=bookId?'books':'people';
  document.querySelectorAll('[data-companion-kind]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.companionKind===kind)));
  filter.value='';
+ const finish=groups.length?()=>{}:beginTerminalLoading('Opening video companions');
  try{
    loading ||= load();await loading;
    if(bookId){
@@ -51,7 +53,7 @@ async function open(bookId=''){
     if(book)filter.value=book.title;
  }
    render();if(!bookId)library.querySelector('h2').focus();
- }catch{loading=null;results.replaceChildren(make('p','Couldn’t load the companion library. Go back and try again.'))}
+ }catch{loading=null;results.replaceChildren(make('p','Couldn’t load the companion library. Go back and try again.'))}finally{finish()}
 }
 filter.addEventListener('input',render);
 document.querySelectorAll('[data-companion-kind]').forEach(button=>button.addEventListener('click',()=>{
