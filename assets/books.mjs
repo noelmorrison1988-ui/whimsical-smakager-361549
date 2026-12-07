@@ -4,5 +4,5 @@ export function bookSearchText(value=''){
 }
 export function filterBooks(books,{category='All',query=''}={}){
  const terms=bookSearchText(query).split(' ').filter(Boolean);
- return books.filter(book=>(category==='All'||book.category===category)&&terms.every(term=>bookSearchText([book.title,book.author,book.category].join(' ')).includes(term)));
+ return books.filter(book=>(category==='All'||book.category===category||book.collection===category)&&terms.every(term=>bookSearchText([book.title,book.author,book.category,...(book.people||[])].join(' ')).includes(term)));
 }
