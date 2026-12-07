@@ -1,5 +1,5 @@
 export const VERSION=1;
-export const sections=['saves','reads','attempts','notes','collections','drafts','preferences','follows','videos','reviews'];
+export const sections=['saves','reads','attempts','notes','collections','drafts','preferences','follows','videos','reviews','reading','challenges'];
 export function emptyState(){return Object.fromEntries(sections.map(k=>[k,{}]));}
 export function mergeState(a={},b={}){
  const out=emptyState();
@@ -10,7 +10,7 @@ export function mergeState(a={},b={}){
  }
  return out;
 }
-export function localDay(date=new Date()){return new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).format(date);}
+export function localDay(date=new Date()){return [String(date.getFullYear()).padStart(4,'0'),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');}
 export function dayOffset(day,offset){const date=new Date(day+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+offset);return date.toISOString().slice(0,10);}
 export function streak(reads,today=localDay()){
  const days=new Set(Object.values(reads).filter(r=>!r.deleted).map(r=>r.day));let cursor=days.has(today)?today:dayOffset(today,-1),count=0;
