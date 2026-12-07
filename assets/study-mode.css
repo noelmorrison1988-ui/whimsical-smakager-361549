@@ -1,0 +1,22 @@
+.edge-study{box-sizing:border-box;width:min(640px,calc(100% - 32px));max-height:90dvh;padding:0;overflow:auto;color:#e8f6ff;background:#081927;border:1px solid #4488b4;line-height:1.55}
+.edge-study::backdrop{background:#010a15d9}
+.edge-study-head{position:relative;display:block;padding:1rem 5.5rem .65rem 1rem;background:linear-gradient(90deg,#123a58,#0b263b);border-bottom:1px solid #376785}
+.edge-study h2,.edge-study h3{margin:.22rem 0;line-height:1.25;color:#f1faff}
+.edge-study .edge-study-kicker{margin:0;color:#87e7ff;font:750 .7rem/1.25 ui-monospace,monospace;letter-spacing:.12em}
+.edge-study-progress{margin:.75rem 1rem .3rem;color:#c4e8fa;font-size:.8rem}
+.edge-study-meter{display:block;height:5px;width:calc(100% - 2rem);margin:0 1rem;background:#15334b;accent-color:#55d7ff}
+.edge-study-content{padding:1rem;margin:1rem;min-height:8rem;border:1px solid #376987;background:linear-gradient(transparent 96%,#26516b52 96%),linear-gradient(90deg,transparent 96%,#26516b52 96%),#0a2135;background-size:24px 24px;animation:edge-study-appear .16s ease-out}
+.edge-study-content small{color:#acd4eb}
+.edge-study-content .edge-study-application{border-left:2px solid #6fdaff;padding-left:.6rem;color:#b7e4fa}
+.edge-study-controls{display:flex;flex-wrap:wrap;gap:.6rem;padding:0 1rem 1rem}
+.edge-study button{min-height:44px;padding:.45rem .75rem;border:1px solid #4f92bb;background:#113653;color:#e2f7ff;cursor:pointer;font:inherit;font-size:.85rem}
+.edge-study button:hover{background:#1a4b69}
+.edge-study button:focus-visible{outline:2px solid #98ebff;outline-offset:2px}
+.edge-study .edge-study-primary{border-color:#8ee9ff;background:#79ddf7;color:#06202c;font-weight:800}
+.edge-study .edge-study-primary:hover{background:#b5efff}
+.edge-study .edge-study-close{position:absolute;right:.75rem;top:.75rem}
+body.reactor-learning.light .edge-study{color:#101c23;background:#f7fbff}
+body.reactor-learning.light .edge-study .edge-study-progress{color:#24495d}
+@keyframes edge-study-appear{from{opacity:.8;transform:translateY(2px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.edge-study-content{animation:none}}
+@media(max-width:430px){.edge-study-content{min-height:6rem;margin:.75rem .65rem;padding:.75rem}.edge-study-controls{padding:0 .65rem .8rem}.edge-study-head{padding-left:.7rem}}

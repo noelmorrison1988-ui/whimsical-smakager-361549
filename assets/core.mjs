@@ -1,5 +1,5 @@
 export const VERSION=1;
-export const sections=['saves','reads','attempts','notes','collections','drafts','preferences','follows','videos','reviews','reading','challenges'];
+export const sections=['saves','reads','attempts','notes','collections','drafts','preferences','follows','videos','reviews','reading','challenges','mastery'];
 export function emptyState(){return Object.fromEntries(sections.map(k=>[k,{}]));}
 export function mergeState(a={},b={}){
  const out=emptyState();
