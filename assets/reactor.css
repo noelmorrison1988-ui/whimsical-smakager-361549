@@ -319,6 +319,10 @@ body.reactor-video {
   .reactor-video .welcome .reactor-orb {opacity:.81;right:1.25rem}
 }
 @media(min-width:761px){
+  .reactor-learning .topbar .search {flex:1 1 175px;min-width:0;max-width:305px;margin-right:0}
+  .reactor-learning .topbar .search input {width:100%;min-width:0}
+  .reactor-learning .topbar .search>span {flex:none}
+
   .reactor-video .app:not(.tv-layout):not(:fullscreen):has(.welcome.active,.categories.active,.settings.active,.saved.active,#collections.active) {max-width:min(56rem,100vw)}
   .reactor-video .welcome {padding-inline:clamp(2rem,7vw,5.5rem)}
   .reactor-video .welcome .reactor-orb {--orb-size:clamp(10rem,23vw,15rem);right:12%;top:calc(102px + env(safe-area-inset-top))}
