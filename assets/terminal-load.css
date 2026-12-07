@@ -20,10 +20,10 @@
 @media(max-width:420px){.edge-terminal-load{inset-inline-end:12px;width:calc(100vw - 24px)}.edge-terminal-heading span:last-child{font-size:.55rem}}
 @media(prefers-reduced-motion:reduce){.edge-terminal-shell,.edge-terminal-bar::before{animation:none}}
 /* Full console behind the floating status card during video requests only. */
-body.reactor-video.edge-request-pending #feed #loading{
+body.reactor-video.edge-request-pending #feed .player{
  background:repeating-linear-gradient(0deg,#37b5f314 0 1px,transparent 1px 4px),radial-gradient(ellipse at 53% 41%,#0d4278,#04182f 63%,#020b18);
- color:transparent;
 }
+body.reactor-video.edge-request-pending #feed #loading{color:transparent}
 @media(min-width:761px){
  body.reactor-video.edge-request-pending:has(#feed.active) .edge-terminal-load{right:max(18px,calc((100vw - 508px)/2))}
 }
