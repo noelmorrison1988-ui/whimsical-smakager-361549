@@ -1,0 +1,29 @@
+.edge-terminal-a11y{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.edge-terminal-load[hidden]{display:none!important}
+.edge-terminal-load{position:fixed;inset:auto max(18px,env(safe-area-inset-right)) max(104px,calc(env(safe-area-inset-bottom) + 24px)) auto;z-index:10000;pointer-events:none;width:min(456px,calc(100vw - 36px));color:#d9f8ff;font:600 .75rem/1.4 ui-monospace,"Cascadia Code",Consolas,monospace;letter-spacing:.07em;text-align:left;box-sizing:border-box}
+.edge-terminal-load *{box-sizing:border-box}
+.edge-terminal-shell{background:#03122b;border:1px solid #39a7e8;padding:10px 12px;box-shadow:0 12px 36px #000a,inset 0 0 0 3px #071e3d;animation:edge-terminal-in 140ms ease-out both;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.edge-terminal-heading,.edge-terminal-meta,.edge-terminal-footer{display:flex;gap:8px;justify-content:space-between;align-items:center}
+.edge-terminal-heading{border-bottom:1px solid #317caf;padding:2px 0 7px;color:#95e7ff;font-size:.67rem}
+.edge-terminal-heading span:last-child,.edge-terminal-footer{color:#a1cbe3;font-weight:500;font-size:.61rem}
+.edge-terminal-screen{position:relative;isolation:isolate;margin:8px 0 6px;padding:12px 11px 13px;border:1px solid #27689f;background:repeating-linear-gradient(0deg,#3da9fe0c 0 1px,transparent 1px 3px),#081936;overflow:hidden}
+.edge-terminal-plot{position:absolute;top:7px;right:10px;width:66px;aspect-ratio:1;z-index:-1;opacity:.38;border:1px solid #53caff;background:radial-gradient(circle,transparent 27%,#55cfff 29% 30%,transparent 32% 47%,#55cfff 49% 50%,transparent 51%),linear-gradient(90deg,transparent 49%,#279af2 49% 51%,transparent 51%),linear-gradient(transparent 49%,#279af2 49% 51%,transparent 51%)}
+.edge-terminal-kicker{font-size:.61rem;color:#8ed6fd;letter-spacing:.13em;text-transform:uppercase}
+.edge-terminal-label{font-size:1rem;color:#edfbff;margin:3px 0 8px;font-weight:750;letter-spacing:.02em;overflow-wrap:anywhere}
+.edge-terminal-meta{font-size:.64rem;letter-spacing:.015em;color:#a7d9fa;margin-bottom:8px}
+.edge-terminal-signal{color:#9ee7ff;white-space:nowrap}
+.edge-terminal-bar{height:10px;border:1px solid #66b9f4;padding:2px;background:#051229;overflow:hidden}
+.edge-terminal-bar::before{content:"";display:block;height:100%;background:repeating-linear-gradient(115deg,#8fdcff 0 5px,#2b73dc 5px 9px);animation:edge-terminal-stripes 580ms linear infinite}
+.edge-terminal-footer{padding:0 2px 2px}
+@keyframes edge-terminal-stripes{to{background-position:18px 0}}
+@keyframes edge-terminal-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.edge-terminal-load{inset-inline-end:12px;width:calc(100vw - 24px)}.edge-terminal-heading span:last-child{font-size:.55rem}}
+@media(prefers-reduced-motion:reduce){.edge-terminal-shell,.edge-terminal-bar::before{animation:none}}
+/* Full console behind the floating status card during video requests only. */
+body.reactor-video.edge-request-pending #feed .player{
+ background:repeating-linear-gradient(0deg,#37b5f314 0 1px,transparent 1px 4px),radial-gradient(ellipse at 53% 41%,#0d4278,#04182f 63%,#020b18);
+}
+body.reactor-video.edge-request-pending #feed #loading{color:transparent}
+@media(min-width:761px){
+ body.reactor-video.edge-request-pending:has(#feed.active) .edge-terminal-load{right:max(18px,calc((100vw - 508px)/2))}
+}
