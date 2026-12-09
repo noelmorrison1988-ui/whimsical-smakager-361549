@@ -6,7 +6,7 @@ export const scenarios = [
   "era": "1985 · Real business case",
   "brief": "Your team at Coca-Cola has a new recipe. The market is changing, but taking the old drink off shelves makes it hard to reverse a mistake. What do you do?",
   "evidence": [
-   "The company says nearly 200,000 consumers participated in taste tests and preferred the new formula.",
+   "Coca-Cola says the new formula was preferred in taste tests involving nearly 200,000 consumers.",
    "A blind sip test measures taste preference. It cannot tell you how customers will react to losing a familiar product."
   ],
   "question": "How would you launch the new formula?",
