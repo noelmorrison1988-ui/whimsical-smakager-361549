@@ -1,10 +1,12 @@
+import {loadDailyLessons} from './daily-feed.mjs';
+import {buildDailyBooks} from './daily-library.mjs';
 import {findCompanionVideos} from './companion-search.mjs';
 import {makeCatalogGlyph,identities} from './catalog-glyphs.mjs';
 import {beginTerminalLoading} from './terminal-load.mjs';
 import {buildEditions,buildVideoGroups} from './editions.mjs';
 const $=id=>document.getElementById(id);
 const library=$('video-library'),filter=$('video-library-search'),results=$('video-library-results');
-let groups=[],kind='people',loading;
+let groups=[],kind='people',loading,visible=30;
 const key=v=>String(v).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function make(tag,text){
  const node=document.createElement(tag);if(text)node.textContent=text;return node;
@@ -17,7 +19,7 @@ function render(){
  const match=groups.filter(x=>x.kind===kind&&terms.every(t=>key(x.title+' '+x.subtitle+' '+x.query).includes(t)));
  results.replaceChildren();
  if(!match.length){results.append(make('p','No matches. Try another title or name.'));return}
- for(const g of match){
+ for(const g of match.slice(0,visible)){
    const card=make('article');card.className='video-companion';card.id='companion-'+g.id;
    const heading=make('h3');heading.className='catalog-title-line';heading.append(makeCatalogGlyph(g.title,g.kind==='books'?'book':'person'),make('span',g.title));
    const description=make('p');
@@ -41,16 +43,17 @@ function render(){
    if(g.kind==='people')row.append(link('Practice profile','/learn.html#lesson/person-'+encodeURIComponent(g.id)));
    card.append(row);results.append(card);
  }
+ if(match.length>visible){const more=make('button','Show more companions');more.className='smallbtn';more.type='button';more.addEventListener('click',()=>{visible+=30;render();const next=results.querySelectorAll('.video-companion')[visible-30];next?.querySelector('button')?.focus({preventScroll:true});});results.append(more);}
 }
 async function load(){
  const get=async p=>{const r=await fetch('/assets/'+p);if(!r.ok)throw new Error('Library could not load');return r.json()};
- const [books,people,editions]=await Promise.all([get('books.json'),get('people-videos.json'),get('founder-books.json')]);
+ const [books,people,editions,daily]=await Promise.all([get('books.json'),get('people-videos.json'),get('founder-books.json'),loadDailyLessons().catch(()=>[])]);
  const enhanced=buildEditions(books,[],editions).books.map(book=>({...book,clips:editions.find(e=>e.id===book.id)?.clips||[]}));
- groups=buildVideoGroups(enhanced,people);
+ groups=buildVideoGroups(buildDailyBooks(enhanced,daily),people);
 }
 async function open(bookId=''){
  window.edgeShowCompanions();
- kind=bookId?'books':'people';
+ kind=bookId?'books':'people';visible=30;
  document.querySelectorAll('[data-companion-kind]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.companionKind===kind)));
  filter.value='';
  const finish=groups.length?()=>{}:beginTerminalLoading('Opening video companions');
@@ -63,9 +66,9 @@ async function open(bookId=''){
    render();if(!bookId)library.querySelector('h2').focus();
  }catch{loading=null;results.replaceChildren(make('p','Couldn’t load the companion library. Go back and try again.'))}finally{finish()}
 }
-filter.addEventListener('input',render);
+filter.addEventListener('input',()=>{visible=30;render()});
 document.querySelectorAll('[data-companion-kind]').forEach(button=>button.addEventListener('click',()=>{
- kind=button.dataset.companionKind;filter.value='';
+ kind=button.dataset.companionKind;visible=30;filter.value='';
  document.querySelectorAll('[data-companion-kind]').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
  if(groups.length)render();
 }));

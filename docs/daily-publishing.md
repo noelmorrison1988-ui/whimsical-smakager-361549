@@ -1,0 +1,24 @@
+# Edge daily publishing
+
+## Browser contract
+
+Import loadDailyLessons and dailyBooks from assets/daily-feed.mjs. Start the former in parallel with existing requests and append the returned lessons before handling the initial route. It cannot prevent boot if the live origin is missing; it has a bounded network timeout and falls back to independently validated cache and bundled seed. Append dailyBooks(dailyLessons, existingBooks) to Shelf and Video Companions where used. The browser has no credentials and requests only the fixed public raw-data origin. Existing study cards, quizzes, saves and videos are unaffected. Ensure both daily-feed.mjs and daily-feed-seed.json are in the offline shell in sw.js.
+
+The browser reads every monthly archive since December 2026. It prefers cached sealed months; the latest two months are refreshed each opening. There is no rolling two-month cutoff. A cold browser with a long history may fill slower uncached older months on later opens; browser storage quota determines how much history works offline. The online origin is the authoritative archive.
+
+## Publisher contract
+
+Use the data-only **edge-daily-content** branch of the Edge repo. Netlify production must follow main and branch deploys for edge-daily-content must be disabled. An independent recurring SAST daily scheduled run (not a Netlify build hook) creates new content and updates only that data branch. No publication to main, code edits, purchases, paid API use, credentials, or private user details. A successful run is quiet.
+
+1. Compute today's date in Africa/Johannesburg. Read the branch's feed/YYYY-MM.json and, to avoid duplicates, the previous month's titles plus the main starter content.
+2. If the requested date already has a valid complete edition, do nothing. Otherwise create one **original, source-backed** lesson each for daily, business, history, decisions and health using the public sources you actually inspected. Label business hypotheticals and health education clearly; avoid supplement claims, prescriptions, or personalised health advice. Do not reproduce third-party app material, large quotations, or visual branding. Every explanation must follow from the material or be clearly framed as an original exercise.
+3. An edition is exactly five different tracks on one date. Each lesson has track, slug (lowercase hyphen-separated, 50 chars max), title, subtitle, source (label), sourceURL (public HTTPS), ideas (2–4 objects title/text/action) and quiz (2–4 objects question/options/answer/explanation; 2–4 options; answer is zero-based). Preserve all prior editions byte-for-byte as data. Only a whole source-backed edition may publish; never publish a partial edition or placeholders. The committed bundled seed file is the concrete example.
+4. Optional on one suitable edition lesson: book = {id,title,author,category,sourceURL}, with edition source and book source set to verified public publisher/author/catalog metadata. Use original interpretation, never copied or unverified summaries. The adapter adds local lessonId and safe clips[] for the Shelf and in-player companion. Optional clip = {id,title,channel} must use a verified exact 11-character YouTube ID and be known embeddable using Edge’s existing public availability check. If no verified clip exists, omit it; discovery is better than adding a dead link.
+5. Read the working branch revision freshly and update the month's JSON using the connector's expected blob hash (or create the new monthly file). If another writer wins, re-read before retrying; never overwrite multiple existing editions. Verify branch/path/date/track coverage after writing. If content or publishing fails, preserve older editions and use the task's escalation policy.
+
+Example paths: assets/daily-feed-seed.json is the December 9 backup bundled in the app; the publisher copies that batch to edge-daily-content:feed/2026-12.json. Use version 1 at the top level and editions[] underneath. No generation executes in the browser; the scheduled run supplies the actual editorial work.
+
+The first branch should contain only feed data, not runnable automation or website code. The schedule lives with the user's Dot and makes GitHub connector writes to the isolated branch; the app consumes updates on new opens without a site redeploy.
+
+## Rich content
+Every new edition should include the scenario structure shown in the bundled seed on its business and decisions entries. Use three distinct opening choices and two different follow-up outcomes each. An optional primary-source-backed business result is separate from counterfactual simulated consequences; omit it for hypothetical cases. Give history a day-accurate historicalDate (YYYY-MM-DD) if the cited primary source supports it. Dated chapters are selectable on the timeline, and the full archive can still be searched.

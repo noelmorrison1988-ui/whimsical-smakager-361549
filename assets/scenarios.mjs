@@ -14,7 +14,7 @@ export function scenarioRecap(scenario, path) {
   if (!outcome) return null;
   return {first:branch[0], lens:branch[1], interim:branch[2], second:outcome[0], consequence:outcome[1]};
 }
-export function decisionLenses(history) {
- return scenarios.filter(s=>s.track==='decisions').map(s=>scenarioRecap(s,history?.[s.id])).filter(Boolean).map(r=>r.lens);
+export function decisionLenses(history,library=scenarios) {
+ return library.filter(s=>s.track==='decisions').map(s=>scenarioRecap(s,history?.[s.id])).filter(Boolean).map(r=>r.lens);
 }
 
