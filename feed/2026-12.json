@@ -98,7 +98,66 @@
               "answer": 2,
               "explanation": "At seven seats, that setup cannot break even on ticket sales at the stated price."
             }
-          ]
+          ],
+          "scenario": {
+            "brief": "A workshop seats 20 at R300 a ticket. Venue hire is R2,400, materials are R60 a person, and sales close in two days. Nine tickets are sold. What would you do?",
+            "evidence": [
+              "Each paid seat contributes R240 towards the room after materials.",
+              "Before allowing for other costs, you need ten paid seats to cover the room."
+            ],
+            "question": "How would you decide whether to go ahead?",
+            "plays": [
+              [
+                "Keep the full-size room",
+                "CONTINUITY",
+                "You need one more paid seat to cover the listed costs, but the room deposit is due now.",
+                "What would you track tonight?",
+                [
+                  [
+                    "Count paid bookings only",
+                    "You base the decision on cash actually received. That avoids planning on promises."
+                  ],
+                  [
+                    "Count everyone who expressed interest",
+                    "Interest is useful for follow-up, but without payment it does not close the shortfall."
+                  ]
+                ]
+              ],
+              [
+                "Try a cheaper room",
+                "REVERSIBILITY",
+                "A smaller room could cut the fixed cost, but it may limit later sales.",
+                "What do you compare first?",
+                [
+                  [
+                    "Compare the new break-even and capacity",
+                    "You compare what it costs to go ahead with how many tickets you could still sell."
+                  ],
+                  [
+                    "Compare room size alone",
+                    "Capacity matters, but ignoring fixed cost defeats the point of checking alternatives."
+                  ]
+                ]
+              ],
+              [
+                "Agree a decision deadline",
+                "EVIDENCE",
+                "You set a go/no-go point before the venue deposit. That leaves time to act if the tenth seat doesn't sell.",
+                "What is your decision rule?",
+                [
+                  [
+                    "Use paid seats and total costs",
+                    "You can act on a rule that reflects both the true commitment and the margin."
+                  ],
+                  [
+                    "Keep the date regardless of numbers",
+                    "A launch can be worth a planned loss, but decide that deliberately rather than defaulting to it."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Calculate contribution per booking and set the minimum paid demand before committing to fixed costs."
+          }
         },
         {
           "track": "history",
@@ -140,7 +199,8 @@
               "answer": 1,
               "explanation": "The Charter is evidence of its adopters’ demands, not later outcomes."
             }
-          ]
+          ],
+          "historicalDate": "1955-06-26"
         },
         {
           "track": "decisions",
@@ -182,7 +242,66 @@
               "answer": 2,
               "explanation": "The value comes from adjusting the plan, not just listing imagined problems."
             }
-          ]
+          ],
+          "scenario": {
+            "brief": "Your team plans a public presentation next Friday. Slides are ready, but you depend on a shared laptop and a venue internet connection you have not tested.",
+            "evidence": [
+              "The audience expects a live demo, but the key message can also be shown with a short local recording.",
+              "Your team still has one practice slot before the event."
+            ],
+            "question": "What would you do before that practice slot?",
+            "plays": [
+              [
+                "Run a premortem with the group",
+                "EVIDENCE",
+                "You ask everyone to imagine the event failed. The team identifies venue Wi-Fi and access to the demo account as the main risks.",
+                "How would you use those risks?",
+                [
+                  [
+                    "Assign a backup and an owner to each",
+                    "The session produces actions someone can complete before the deadline."
+                  ],
+                  [
+                    "Write the list without assigning owners",
+                    "You make the concerns visible, but follow-through is less likely without time and responsibility."
+                  ]
+                ]
+              ],
+              [
+                "Test the venue setup first",
+                "CAPACITY",
+                "You learn the Wi-Fi works in the hall today, but the demo account intermittently prompts for a login.",
+                "How would you protect against that?",
+                [
+                  [
+                    "Bring a local fallback and rehearse switching",
+                    "The technical check becomes a resilient plan rather than a one-time test."
+                  ],
+                  [
+                    "Repeat the same login on event day",
+                    "That may work, but it leaves the same single point of failure in place."
+                  ]
+                ]
+              ],
+              [
+                "Record a fallback before rehearsing",
+                "REVERSIBILITY",
+                "You can deliver the message even if the live demo fails. The backup recording now needs a quick review.",
+                "Which part of rehearsal matters most?",
+                [
+                  [
+                    "Test the handoff from live to recorded",
+                    "That checks the most disruptive moment before you put it in front of the audience."
+                  ],
+                  [
+                    "Rehearse only the fallback",
+                    "You make the backup smoother, but miss the chance to test the live flow and switch."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "A premortem is useful when anticipated problems become owned actions, not just a longer risk list."
+          }
         },
         {
           "track": "health",
