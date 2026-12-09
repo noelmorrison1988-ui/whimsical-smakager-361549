@@ -1,3 +1,5 @@
+import {scenarios} from './scenario-data.mjs';
+import {scenarioById,choicesFor,chooseScenario,scenarioRecap,decisionLenses} from './scenarios.mjs';
 import {tracks,trackLessons,trackProgress} from './learning-tracks.mjs';
 import {glyphHTML,identitiesHTML} from './catalog-glyphs.mjs';
 import {buildStudio} from './studio-practice.mjs';
@@ -11,7 +13,7 @@ import {createShareCard} from './share-card.mjs';
 import {emptyState,mergeState,localDay,dayOffset,streak,scoreQuiz,rankLessons,safeURL,validateState,dueIdeas,scheduleReview} from './core.mjs';
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const modal=$('modal'),view=$('view');let lessons=[],bookCatalog=[],bookCategory='All',bookStatus='all',page='home',topic='All',query='',sort='recommended',currentLesson=null,quizAnswers=[],quizResult=null,activeCollection=null,user=null,syncTimer,noticeTimer,community=[],feedMode='all',audioQueue=[],audioIndex=0,audioPaused=false,utterance=null,ocrWorker=null,installPrompt=null,storageOK=true;
-let activeTrack='daily';
+let activeTrack='daily',activeSimulation=null,simulationPath=[];
 let revealedReview=null,audioRun=0,audioTimer=null,audioParts=[],audioPartIndex=0,shareBlob=null,shareImageURL=null,shareDraft=null,shareRender=0;
 let accountId=localStorage.getItem('edge_account')||'guest';
 function readLocal(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback}catch{return fallback}}
@@ -52,6 +54,49 @@ function growthView(){
 }
 function workplaceView(){const topics=['Workplace Politics','Corporate Jargon','Career Skills'];return intro('READ THE ROOM. SPEAK WITH CLARITY.','Your <em>workplace edge.</em>','Navigate politics, decode corporate language and make your contribution count.')+`<div class="chips">${['All',...topics].map(t=>`<button class="chip ${topic===t?'active':''}" data-topic="${t}">${t==='All'?'All workplace topics':t}</button>`).join('')}</div><div class="grid">${matchingLessons().filter(l=>topics.includes(l.topic)).map(lessonCard).join('')||empty('No matching lessons','Choose All workplace topics or try another search.')}</div><p class="source-note">Original lessons, practical phrases and workplace scenarios. Every lesson includes a short quiz; save, listen to or share individual cards.</p>`}
 function peopleView(){return intro('BETTER CONVERSATIONS. STRONGER CONNECTIONS.','People & <em>relationships.</em>','Practise listening, confidence, boundaries and the small moments that bring people closer.')+`<div class="chips">${['All','Interpersonal Skills','Relationships'].map(t=>`<button class="chip ${topic===t?'active':''}" data-topic="${t}">${t==='All'?'All people skills':t}</button>`).join('')}</div><div class="grid">${matchingLessons().filter(l=>['Interpersonal Skills','Relationships'].includes(l.topic)).map(lessonCard).join('')||empty('No matching lessons','Choose All people skills to see every lesson.')}</div><p class="source-note">Original Edge lessons with practical scenarios, quizzes and links to further reading where provided.</p>`}
+function scenarioHistory(){
+ const raw=readLocal('edge_scenarios_'+accountId,{});
+ return Object.fromEntries(scenarios.filter(item=>scenarioRecap(item,raw?.[item.id])).map(item=>[item.id,raw[item.id]]));
+}
+function scenarioHub(track){
+ const records=scenarioHistory();
+ const items=scenarios.filter(s=>s.track===track);
+ if(!items.length)return '';
+ const completed=items.filter(s=>records[s.id]).length;
+ const lenses=track==='decisions'&&completed?decisionLenses(records):[];
+ return `<section class="simulation-zone" aria-label="Interactive scenarios"><div class="section-head"><h2>${track==='business'?'Make the business call':'Try a branching dilemma'}</h2><span class="source-note">${completed}/${items.length} played</span></div><div class="grid">${items.map(s=>`<article class="collection-card"><span class="eyebrow">${esc(s.era)}</span><h3>${esc(s.title)}</h3><p>${esc(s.brief)}</p>${actionButton('simulation',records[s.id]?'Replay scenario':'Play scenario',s.id,'primary')}</article>`).join('')}</div>${lenses.length?`<p class="source-note">Priorities in your most recent choices: ${esc(lenses.map(x=>x.toLowerCase()).join(' · '))}. This describes those choices, not your personality.</p>`:''}</section>`;
+}
+function openSimulation(id,push=true){
+ const selected=scenarioById(id);if(!selected)return route('tracks',{push:false});
+ activeSimulation=selected;simulationPath=[];activeTrack=selected.track;page='simulation';
+ if(push)history.pushState(null,'','#simulation/'+id);
+ render();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true});
+}
+function simulationView(){
+ const s=activeSimulation;if(!s)return '';
+ const depth=simulationPath.length,branch=s.plays[simulationPath[0]],result=scenarioRecap(s,simulationPath);
+ const house=s.track==='business'?'Business Case Room':'Decision Lab';
+ const header=`<header><span class="eyebrow">${esc(house)} / ${esc(s.era)}</span><h1 tabindex="-1">${esc(s.title)}</h1></header>`;
+ const foot=`<div class="button-row">${actionButton('simulation-exit','Back to '+house)}${depth?actionButton('simulation-restart','Start over'):''}</div>`;
+ const body=result?`<section class="sim-stage"><span class="eyebrow">Your outcome · Simulation</span><h2>${esc(result.lens[0]+result.lens.slice(1).toLowerCase())} was your first priority</h2><dl class="sim-record"><dt>First choice</dt><dd>${esc(result.first)}</dd><dt>Follow-up</dt><dd>${esc(result.second)}</dd></dl><p>${esc(result.consequence)}</p></section>
+ ${s.result?`<section class="sim-stage"><span class="eyebrow">Historical record</span><h2>What actually happened</h2><p>${esc(s.result)}</p><a href="${esc(safeURL(s.source))}" target="_blank" rel="noopener noreferrer">Read the historical source</a></section>`:''}
+ <div class="exercise"><b>WHAT TO TAKE AWAY</b><p>${esc(s.lesson)}</p></div><p class="source-note">Replay to compare another path. No score or personality rating.</p>`:
+ `<section class="sim-stage"><span class="eyebrow">Decision ${depth+1} / 2</span><p>${esc(depth?branch[2]:s.brief)}</p>
+ ${depth?'':`<details><summary>Review the evidence</summary><ul>${s.evidence.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></details>`}
+ <h2 tabindex="-1" id="simulation-question">${esc(depth?branch[3]:s.question)}</h2><div class="sim-options">${choicesFor(s,simulationPath).map((option,i)=>actionButton('simulation-choice',`<b aria-hidden="true">${String(i+1).padStart(2,'0')}</b><span>${esc(option)}</span>`,String(i),'secondary')).join('')}</div>
+ <p class="source-note">${depth?'Choose your follow-up to reveal the outcome.':'Choose before you see the outcome. These are trade-offs, not right-or-wrong answers.'}</p></section>`;
+ return `<article class="reader sim-frame">${header}${body}${foot}</article>`;
+}
+function advanceSimulation(id){
+ if(!activeSimulation||page!=='simulation'||!/^\d+$/.test(id))return;
+ const next=chooseScenario(activeSimulation,simulationPath,Number(id));
+ if(next===simulationPath)return;
+ simulationPath=next;
+ if(scenarioRecap(activeSimulation,next)){
+  try{localStorage.setItem('edge_scenarios_'+accountId,JSON.stringify({...scenarioHistory(),[activeSimulation.id]:next}));}catch{}
+ }
+ render();window.scrollTo(0,0);(view.querySelector('#simulation-question')||view.querySelector('h1'))?.focus({preventScroll:true});
+}
 function tracksView(){
  const track=tracks.find(t=>t.id===activeTrack)||tracks[0];
  const progress=trackProgress(track.id,state,lessons);
@@ -61,6 +106,7 @@ function tracksView(){
  + '<section class="edge-tracks" aria-label="Choose a track"><div class="edge-track-grid">'
  + tracks.map(t=>`<button type="button" class="edge-track" data-track="${t.id}" data-color="${t.color}" aria-pressed="${t.id===track.id}"><small class="track-code" aria-hidden="true">${t.icon} / ${t.code}</small><b>${esc(t.title)}</b><small>${esc(t.description)}</small></button>`).join('')
  + '</div></section>'
+ + (!term?scenarioHub(track.id):'')
  + `<div class="section-head"><h2>${esc(track.title)}</h2><span class="source-note">${progress.read}/${progress.items.length} lessons read</span></div>`
  + `<div class="grid">${items.map(lessonCard).join('')||empty('No matching lessons','Try another search in this track.')}</div>`
  + (track.id==='daily'?'<div class="banner"><p><b>Keep learning</b><br>Open your daily challenge or explore the rest of your library.</p>'+actionButton('practice','Daily challenge')+actionButton('books','Book Shelf')+'</div>':'')
@@ -104,7 +150,7 @@ function reviewView(){
  html+=`<article class="review-card"><div class="meta">${esc(lesson.topic)}<span>${due.length} remaining</span></div><h2>${esc(idea.title)}</h2><p class="review-prompt">What is the key idea? How could you use it today?</p>${revealed?`<div class="review-answer"><p>${esc(idea.text)}</p>${idea.action?`<div class="exercise"><b>PUT IT INTO PRACTICE</b><p>${esc(idea.action)}</p></div>`:''}${state.notes[id]?.text?`<div class="exercise"><b>YOUR REFLECTION</b><p>${esc(state.notes[id].text)}</p></div>`:''}</div><p>How well did you recall it?</p><div class="review-ratings">${['again','good','easy'].map(r=>{const next=scheduleReview(state.reviews[id],r);return `<button class="secondary" data-action="rate-review" data-id="${esc(id)}" data-rating="${r}"><b>${r==='again'?'Needs practice':r==='good'?'Remembered':'Easy'}</b><small>In ${next.interval} day${next.interval===1?'':'s'}</small></button>`}).join('')}</div>`:actionButton('reveal-review','Reveal idea',id,'primary')}<div class="button-row">${actionButton('open-idea','Read in context',id,'text-button')}</div></article><p class="source-note">New saves are ready immediately. Your rating schedules the next review; unsaving an idea removes it from this stack.</p>`;
  return html;
 }
-function render(){navigation();updateCounters();view.innerHTML=page==='home'?home():page==='tracks'?tracksView():page==='lesson'?reading():page==='quiz'?quizView():page==='library'?library():page==='quizzes'?quizzes():page==='review'?reviewView():page==='books'?booksView():page==='skills'?skillsView():page==='growth'?growthView():page==='workplace'?workplaceView():page==='people'?peopleView():page==='paths'?learningPaths():page==='practice'?practiceView():page==='progress'?progressView():page==='create'?createView():page==='community'?communityView():home()}
+function render(){navigation();updateCounters();view.innerHTML=page==='home'?home():page==='tracks'?tracksView():page==='simulation'?simulationView():page==='lesson'?reading():page==='quiz'?quizView():page==='library'?library():page==='quizzes'?quizzes():page==='review'?reviewView():page==='books'?booksView():page==='skills'?skillsView():page==='growth'?growthView():page==='workplace'?workplaceView():page==='people'?peopleView():page==='paths'?learningPaths():page==='practice'?practiceView():page==='progress'?progressView():page==='create'?createView():page==='community'?communityView():home()}
 function markRead(id){const item=findIdea(id);if(!item)return;if(!state.reads[id])write('reads',id,{idea:id,day:localDay()});notice('Learning progress saved');render()}
 function save(id){write('saves',id,{value:!ideaSaved(id)});notice(ideaSaved(id)?'Saved to your library':'Removed from saved ideas');render()}
 function collectionModal(idea){const cols=Object.entries(state.collections).filter(([,c])=>!c.deleted);openModal(`<h2>Keep it together.</h2><p>Add this idea to one or more collections.</p><div class="checklist">${cols.map(([id,c])=>actionButton('toggle-collection',`${c.ideas.includes(idea)?'✓ ':''}${esc(c.name)}`,id,'secondary')).join('')||'<p>You have no collections yet.</p>'}</div><form id="collection-form" class="form-grid" data-idea="${esc(idea)}" style="margin-top:20px"><label>New collection<input name="name" required maxlength="60" placeholder="e.g. Ideas for my next business"></label><button class="primary">Create & add</button></form>`);$('modal-content').dataset.idea=idea}
@@ -161,6 +207,10 @@ async function handle(action,id,el){
   if(lesson)openStudyDeck({lesson,initial:state.mastery,markMastery:(idea,value)=>write('mastery',idea,{value})});
   return;
  }
+ if(action==='simulation'){openSimulation(id);return}
+ if(action==='simulation-choice'){advanceSimulation(id);return}
+ if(action==='simulation-restart'){if(activeSimulation)openSimulation(activeSimulation.id,false);return}
+ if(action==='simulation-exit'){route('tracks');history.replaceState(null,'','#tracks/'+activeTrack);view.querySelector('[data-track][aria-pressed=true]')?.focus();return}
  if(action==='close'){closeModal();return}if(['home','tracks','library','paths','people','workplace','growth','books','skills','quizzes','practice','review','progress','create','community'].includes(action)){closeModal();route(action);if(action==='community')await loadCommunity();return}
  if(action==='lesson'){closeModal();openLesson(id);return}if(action==='quiz'){closeModal();openQuiz(id);return}
  if(action==='challenge-toggle'&&page==='practice'){const day=localDay();write('challenges',day,{value:state.challenges[day]?.value!==true});render();return}
@@ -226,7 +276,7 @@ document.addEventListener('submit',async e=>{const f=e.target;if(!(f instanceof 
  if(f.id==='import-form'){try{const file=f.elements.file.files[0];if(file.size>2000000)throw new Error('Choose an Edge backup smaller than 2 MB.');const value=JSON.parse(await file.text());if(value.app!=='NM Edge'||value.version!==1)throw new Error('This is not a supported Edge backup.');state=mergeState(state,validateState(value.state));persist();closeModal();render();notice('Backup merged')}catch(error){$('import-status').textContent=error.message}return}
  if(f.id==='report-form'){try{await api('report',{id:f.dataset.id,reason:data.get('reason')});closeModal();notice('Report submitted for review')}catch(error){$('report-status').textContent=error.message}return}
 });
-async function fromHash(){const [kind,id]=location.hash.slice(1).split('/');if(kind==='tracks'){if(tracks.some(t=>t.id===id))activeTrack=id;route('tracks',{push:false})}else if(kind==='lesson')openLesson(id,false);else if(kind==='quiz')openQuiz(id,false);else if(kind==='idea'){const item=findIdea(id);if(item){openLesson(item.lesson.id,false);document.getElementById('idea-'+id)?.scrollIntoView()}}else if(kind==='post'){route('community',{push:false});try{const r=await api('post&id='+encodeURIComponent(id));community=[r.post];render()}catch(error){notice(error.message)}}else{route(nav.some(([p])=>p===kind)?kind:'home',{push:false});if(page==='community')loadCommunity()}}
+async function fromHash(){const [kind,id]=location.hash.slice(1).split('/');if(kind==='simulation')openSimulation(id,false);else if(kind==='tracks'){if(tracks.some(t=>t.id===id))activeTrack=id;route('tracks',{push:false})}else if(kind==='lesson')openLesson(id,false);else if(kind==='quiz')openQuiz(id,false);else if(kind==='idea'){const item=findIdea(id);if(item){openLesson(item.lesson.id,false);document.getElementById('idea-'+id)?.scrollIntoView()}}else if(kind==='post'){route('community',{push:false});try{const r=await api('post&id='+encodeURIComponent(id));community=[r.post];render()}catch(error){notice(error.message)}}else{route(nav.some(([p])=>p===kind)?kind:'home',{push:false});if(page==='community')loadCommunity()}}
 window.addEventListener('popstate',()=>fromHash());window.addEventListener('online',()=>{sync().catch(()=>{});notice('Back online')});window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 const endBoot=beginTerminalLoading('Loading learning library');
