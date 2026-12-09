@@ -1,5 +1,5 @@
 import {buildDailyBooks} from './daily-library.mjs';
-import {renderHistory,renderHabits,renderTrackNav,renderFocus,cleanHabits,changeHabit} from './track-experience.mjs';
+import {renderHistory,renderHabits,renderTrackNav,renderFocus,trackScene,cleanHabits,changeHabit} from './track-experience.mjs';
 import {loadDailyLessons} from './daily-feed.mjs';
 import {scenarios} from './scenario-data.mjs';
 import {choicesFor,chooseScenario,scenarioRecap,decisionLenses} from './scenarios.mjs';
@@ -83,7 +83,7 @@ function simulationView(){
  const s=activeSimulation;if(!s)return '';
  const depth=simulationPath.length,branch=s.plays[simulationPath[0]],result=scenarioRecap(s,simulationPath);
  const house=s.track==='business'?'Business Case Room':'Decision Lab';
- const header=`<header><span class="eyebrow">${esc(house)} / ${esc(s.era)}</span><h1 tabindex="-1">${esc(s.title)}</h1></header>`;
+ const header=`<header class="lx-scene">${trackScene(s.track)}<div><span class="eyebrow">${esc(house)} / ${esc(s.era)}</span><h1 tabindex="-1">${esc(s.title)}</h1></div></header>`;
  const foot=`<div class="button-row">${actionButton('simulation-exit','Back to '+house)}${depth?actionButton('simulation-restart','Start over'):''}</div>`;
  const body=result?`<section class="sim-stage"><span class="eyebrow">Your outcome · Simulation</span><h2>${esc(result.lens[0]+result.lens.slice(1).toLowerCase())} was your first priority</h2><dl class="sim-record"><dt>First choice</dt><dd>${esc(result.first)}</dd><dt>Follow-up</dt><dd>${esc(result.second)}</dd></dl><p>${esc(result.consequence)}</p></section>
  ${s.result?`<section class="sim-stage"><span class="eyebrow">Historical record</span><h2>What actually happened</h2><p>${esc(s.result)}</p><a href="${esc(safeURL(s.source))}" target="_blank" rel="noopener noreferrer">Read the historical source</a></section>`:''}
@@ -108,21 +108,22 @@ function advanceSimulation(id){
 }
 function trackSort(a,b){return String(b.publishedOn||'').localeCompare(String(a.publishedOn||''))}
 function trackBack(track){activeTrack=track;route('tracks');history.replaceState(null,'','#tracks/'+track);view.querySelector('[data-track][aria-pressed=true]')?.focus()}
-function openFocus(id,position=0,push=true){
+let focusMotion='';
+function openFocus(id,position=0,push=true,motion=''){
  const l=lessons.find(l=>l.id===id && ['daily','history'].includes(l.track));if(!l)return;
- focusLesson=l;focusPosition=Math.min(l.ideas.length-1,Math.max(0,position));activeTrack=l.track;page='focus';
+ focusMotion=motion;focusLesson=l;focusPosition=Math.min(l.ideas.length-1,Math.max(0,position));activeTrack=l.track;page='focus';
  if(push)history.pushState(null,'','#focus/'+l.id+'/'+focusPosition);
  render();window.scrollTo(0,0);view.querySelector('h1')?.focus({preventScroll:true});
 }
 function moveFocus(direction){
  if(page!=='focus'||!focusLesson)return;
  const next=focusPosition+direction;
- if(next>=0&&next<focusLesson.ideas.length){openFocus(focusLesson.id,next,false);history.replaceState(null,'','#focus/'+focusLesson.id+'/'+focusPosition)}
+ if(next>=0&&next<focusLesson.ideas.length){openFocus(focusLesson.id,next,false,direction>0?'forward':'back');history.replaceState(null,'','#focus/'+focusLesson.id+'/'+focusPosition)}
 }
 function focusView(){
  if(!focusLesson)return '';
  const i=focusLesson.ideas[focusPosition];
- return renderFocus({lesson:focusLesson,position:focusPosition,total:focusLesson.ideas.length,previous:focusPosition>0,next:focusPosition<focusLesson.ideas.length-1,saved:ideaSaved(i.id),read:Boolean(state.reads[i.id]),source:safeURL(focusLesson.sourceURL)});
+ return renderFocus({lesson:focusLesson,position:focusPosition,total:focusLesson.ideas.length,previous:focusPosition>0,next:focusPosition<focusLesson.ideas.length-1,saved:ideaSaved(i.id),motion:focusMotion,read:Boolean(state.reads[i.id]),source:safeURL(focusLesson.sourceURL)});
 }
 function handleHabit(action,id){
  const key='edge_habits_'+accountId, data=changeHabit(readLocal(key,{}),id,action,localDay());
