@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "date": "2026-12-09",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "pause-for-a-checklist",
+          "title": "Build a checklist worth using",
+          "subtitle": "Use a short list at the moment a missed handoff would hurt.",
+          "source": "Metropolitan Books · Atul Gawande, The Checklist Manifesto",
+          "sourceURL": "https://us.macmillan.com/books/9780805091748/thechecklistmanifesto/",
+          "book": {
+            "id": "the-checklist-manifesto",
+            "title": "The Checklist Manifesto",
+            "author": "Atul Gawande",
+            "category": "Business & Systems",
+            "sourceURL": "https://us.macmillan.com/books/9780805091748/thechecklistmanifesto/"
+          },
+          "clip": {
+            "id": "L3QkaS249Bc",
+            "title": "How do we heal medicine? | Atul Gawande",
+            "channel": "TED"
+          },
+          "ideas": [
+            {
+              "title": "Choose the pause point",
+              "text": "A checklist is most useful at a moment when someone can still act. For a podcast recording, checking audio input and available recording space before you start is easier than recovering a conversation afterward.",
+              "action": "Choose one repeatable moment when a ten-second check would still prevent a mistake."
+            },
+            {
+              "title": "Check what people really miss",
+              "text": "Keep the list focused on critical steps that are easy to forget. Ask the people doing the work to test it once; cut reminders that only slow them down.",
+              "action": "Write three checks and test them at the next handoff."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "When is a pre-recording checklist most useful?",
+              "options": [
+                "After publishing the episode",
+                "Before starting the recording",
+                "Once the audio backup fails"
+              ],
+              "answer": 1,
+              "explanation": "That pause still gives you time to correct a missed setup step."
+            },
+            {
+              "question": "What belongs in a short checklist?",
+              "options": [
+                "Critical steps that are easy to miss",
+                "Everything anyone might ever need to know",
+                "Only steps nobody has ever forgotten"
+              ],
+              "answer": 0,
+              "explanation": "A short checklist should prevent consequential misses without becoming a manual."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "cover-fixed-costs",
+          "title": "How many seats cover the room?",
+          "subtitle": "Use break-even maths before committing to a workshop venue.",
+          "source": "U.S. Small Business Administration · Break-even point",
+          "sourceURL": "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+          "ideas": [
+            {
+              "title": "Separate the costs",
+              "text": "In this fictional workshop, you pay R2,400 for the room and R100 per attendee for materials and refreshments. At R400 a ticket, each seat contributes R300 toward fixed costs.",
+              "action": "List one fixed cost and one cost that rises with every customer."
+            },
+            {
+              "title": "Build in breathing room",
+              "text": "Eight seats cover the room in this simple example. If you only have eight viable prospects, you have no room for dropouts, discounts or extra costs.",
+              "action": "Estimate a minimum paid headcount with a safety cushion."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "How many R400 seats cover the example costs?",
+              "options": [
+                "6",
+                "8",
+                "24"
+              ],
+              "answer": 1,
+              "explanation": "Divide R2,400 in fixed cost by the R300 contribution per seat."
+            },
+            {
+              "question": "What should you do if the venue’s useful capacity is seven?",
+              "options": [
+                "Assume more seats will appear",
+                "Ignore the cost per attendee",
+                "Change the venue, costs or price"
+              ],
+              "answer": 2,
+              "explanation": "At seven seats, that setup cannot break even on ticket sales at the stated price."
+            }
+          ]
+        },
+        {
+          "track": "history",
+          "slug": "kliptown-charter",
+          "title": "Kliptown and the Freedom Charter",
+          "subtitle": "Read a 1955 statement of demands without confusing it with enacted law.",
+          "source": "Constitutional Court of South Africa · Constitutional history",
+          "sourceURL": "https://www.concourt.org.za/index.php/about-us/the-constitutional-court/history",
+          "ideas": [
+            {
+              "title": "Locate the event",
+              "text": "The Congress of the People met at Kliptown, Soweto, and adopted the Freedom Charter on 26 June 1955. Its demands concerned how a democratic South Africa should be governed.",
+              "action": "Place 1955 and the 1994 democratic elections in order on a line."
+            },
+            {
+              "title": "Separate kinds of documents",
+              "text": "A political charter shows what its adopters supported. It is not the same as a constitution already in legal force, and it does not tell you everything about how later changes happened.",
+              "action": "Write one thing a charter can tell you and one it cannot."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What happened at Kliptown in 1955?",
+              "options": [
+                "The Freedom Charter was adopted",
+                "The first democratic election took place",
+                "The Constitutional Court was inaugurated"
+              ],
+              "answer": 0,
+              "explanation": "The Charter was adopted at the Congress of the People, decades before the first democratic elections."
+            },
+            {
+              "question": "What question can the Charter help answer directly?",
+              "options": [
+                "How many votes were cast in 1994?",
+                "What rights and reforms did its adopters call for?",
+                "Which later law caused every social change?"
+              ],
+              "answer": 1,
+              "explanation": "The Charter is evidence of its adopters’ demands, not later outcomes."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "future-postmortem",
+          "title": "Assume your plan already failed",
+          "subtitle": "Use prospective hindsight to find one preventable failure before kickoff.",
+          "source": "Mitchell, Russo & Pennington · Journal of Behavioral Decision Making",
+          "sourceURL": "https://doi.org/10.1002/bdm.3960020103",
+          "ideas": [
+            {
+              "title": "Change the prompt",
+              "text": "Instead of asking whether a project might fail, imagine it did fail and ask what could explain that result. This is a way to generate possibilities, not a prediction.",
+              "action": "Write three plausible causes of failure for a real upcoming task."
+            },
+            {
+              "title": "Turn a cause into a check",
+              "text": "Suppose a webinar failed because the guest couldn’t join. Testing the guest link in advance helps more than putting communication on a general risk list.",
+              "action": "Pair your most actionable cause with a check and an owner."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which prompt uses prospective hindsight?",
+              "options": [
+                "Why is the plan definitely correct?",
+                "Suppose the plan failed last week. What could explain it?",
+                "Who should we blame if things go wrong?"
+              ],
+              "answer": 1,
+              "explanation": "It asks you to explain an imagined outcome as though it already happened."
+            },
+            {
+              "question": "What should follow the brainstorm?",
+              "options": [
+                "Treat the list as a probability forecast",
+                "Cancel the plan immediately",
+                "Turn one plausible cause into an owned prevention step"
+              ],
+              "answer": 2,
+              "explanation": "The value comes from adjusting the plan, not just listing imagined problems."
+            }
+          ]
+        },
+        {
+          "track": "health",
+          "slug": "sodium-labels",
+          "title": "Compare sodium without guessing",
+          "subtitle": "Read a nutrition label on the same basis before comparing two foods.",
+          "source": "WHO · Sodium reduction",
+          "sourceURL": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+          "ideas": [
+            {
+              "title": "Compare like with like",
+              "text": "If two packs use different serving sizes, the smaller serving may appear to contain less sodium even when the food is saltier by weight. Compare the same amount, such as per 100 g, when both labels provide it.",
+              "action": "Find the per-100 g sodium line on two similar products."
+            },
+            {
+              "title": "Watch the portion",
+              "text": "A serving number only applies to that serving. If a typical portion is twice the stated serving, the amount of sodium for that portion is twice the label’s per-serving figure.",
+              "action": "For one food you already buy, compare the stated serving with what you usually eat."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What helps when two brands use different serving sizes?",
+              "options": [
+                "Compare sodium for the same weight",
+                "Compare package colours",
+                "Compare only the first number"
+              ],
+              "answer": 0,
+              "explanation": "The same weight gives a like-for-like comparison."
+            },
+            {
+              "question": "A serving contains 150 mg sodium. What’s in two servings?",
+              "options": [
+                "75 mg",
+                "150 mg",
+                "300 mg"
+              ],
+              "answer": 2,
+              "explanation": "Double the per-serving amount when the portion is twice the size."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
