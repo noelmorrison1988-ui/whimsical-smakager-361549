@@ -346,6 +346,347 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "give-the-room-a-job",
+          "title": "Give the room a job",
+          "subtitle": "Decide what people should leave with before you plan the agenda.",
+          "source": "Riverhead Books · Priya Parker, The Art of Gathering",
+          "sourceURL": "https://www.penguinrandomhouse.com/books/319055/the-art-of-gathering-by-priya-parker/9781594634932/",
+          "book": {
+            "id": "the-art-of-gathering",
+            "title": "The Art of Gathering",
+            "author": "Priya Parker",
+            "category": "People & Communication",
+            "sourceURL": "https://www.penguinrandomhouse.com/books/319055/the-art-of-gathering-by-priya-parker/9781594634932/"
+          },
+          "ideas": [
+            {
+              "title": "Name the change",
+              "text": "A networking breakfast could aim for everyone to leave with one useful introduction. That purpose is more useful for planning than simply saying the event is about networking.",
+              "action": "Finish this sentence: By the time we leave, each person should have ..."
+            },
+            {
+              "title": "Make one detail earn its place",
+              "text": "If introductions are the goal, try giving each person a short turn to say what help they need and what help they can offer. Skip the long opener if it crowds out the exchange.",
+              "action": "Replace one agenda item with an activity that directly serves the purpose."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which purpose gives the organiser the clearest design brief?",
+              "options": [
+                "Host a good morning",
+                "Let everyone leave with one relevant introduction",
+                "Fill 90 minutes"
+              ],
+              "answer": 1,
+              "explanation": "A specific outcome tells the organiser what the event needs to make possible."
+            },
+            {
+              "question": "What is the best test for keeping a planned activity?",
+              "options": [
+                "Someone used it last year",
+                "It takes up exactly 15 minutes",
+                "It helps participants achieve the purpose"
+              ],
+              "answer": 2,
+              "explanation": "A familiar format is only worth keeping if it helps the people in the room."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "restock-before-zero",
+          "title": "Set a reorder point before stock runs out",
+          "subtitle": "Separate when to buy more from how many units to buy.",
+          "source": "Australian Government · Manage your inventory",
+          "sourceURL": "https://business.gov.au/products-and-services/inventory-management/manage-your-inventory",
+          "ideas": [
+            {
+              "title": "Count sales during the wait",
+              "text": "A store selling 12 desk lamps per week expects to sell 36 during a three-week delivery wait. That is a starting reorder point before adding any cushion.",
+              "action": "Multiply one product's expected weekly sales by its typical delivery time."
+            },
+            {
+              "title": "Keep the trigger and order size separate",
+              "text": "A reorder point tells you when to place an order. The quantity you buy can still depend on storage, cash, supplier minimums and how fast the item sells.",
+              "action": "Write separate numbers for your next order trigger and quantity."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "At 12 lamps a week and three weeks for delivery, what is the starting trigger without a cushion?",
+              "options": [
+                "12 lamps",
+                "36 lamps",
+                "48 lamps"
+              ],
+              "answer": 1,
+              "explanation": "Expected sales while waiting are 12 × 3 = 36."
+            },
+            {
+              "question": "What should change first if the delivery time reliably grows from three weeks to four?",
+              "options": [
+                "Review the reorder trigger",
+                "Assume weekly sales doubled",
+                "Wait for zero stock"
+              ],
+              "answer": 0,
+              "explanation": "Another week of demand must be covered before replenishment arrives."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: An online shop has 42 lamps on hand, sells 12 per week, and normally restocks in three weeks. Its usual supplier now warns that this order could take four weeks.",
+            "evidence": [
+              "If demand holds, 42 lamps cover 3.5 weeks.",
+              "A local supplier can deliver a small top-up next week, but at a higher cost per lamp."
+            ],
+            "question": "How will you handle a possible shortage?",
+            "plays": [
+              [
+                "Order only from the usual supplier",
+                "UNIT COST",
+                "The usual order keeps the original unit cost, but a four-week wait could leave six sales unserved.",
+                "How will you handle orders if stock reaches zero?",
+                [
+                  [
+                    "Accept orders with a clear revised delivery date",
+                    "You can retain customers who are willing to wait without promising immediate delivery."
+                  ],
+                  [
+                    "Pause new orders for the item",
+                    "You avoid misleading delivery estimates, but customers who need it now may shop elsewhere."
+                  ]
+                ]
+              ],
+              [
+                "Order a small local top-up",
+                "AVAILABILITY",
+                "A local delivery bridges a possible gap, but every local lamp earns less at the same selling price.",
+                "What quantity would you reserve locally?",
+                [
+                  [
+                    "Start with six, then review demand",
+                    "Six covers the projected gap if demand and the four-week estimate hold."
+                  ],
+                  [
+                    "Reserve 24 to be safe",
+                    "That covers a larger spike but ties up more cash in higher-cost stock."
+                  ]
+                ]
+              ],
+              [
+                "Ask the usual supplier to split delivery",
+                "FLEXIBILITY",
+                "A small early batch could cover the gap without switching suppliers, but the first shipment is not confirmed.",
+                "What would make you switch to the local fallback?",
+                [
+                  [
+                    "No firm first shipment by the top-up deadline",
+                    "You protect the backup while the local supplier can still deliver on time."
+                  ],
+                  [
+                    "Wait until the last lamp has sold",
+                    "You preserve the option to wait longer, but may lose the lead time needed for the backup."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Use demand during lead time to spot the gap; then price the smallest reliable response."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "paris-human-rights-declaration",
+          "title": "Paris, 1948: A common standard for rights",
+          "subtitle": "Distinguish the Universal Declaration of Human Rights from the treaties it inspired.",
+          "source": "United Nations · Universal Declaration of Human Rights",
+          "sourceURL": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+          "historicalDate": "1948-12-10",
+          "ideas": [
+            {
+              "title": "Place the vote in time",
+              "text": "The United Nations General Assembly proclaimed the declaration in Paris on 10 December 1948. It presented a common standard for all peoples and nations.",
+              "action": "Plot 1948 on a timeline and label who adopted the document."
+            },
+            {
+              "title": "Read for the kind of document",
+              "text": "The declaration sets out rights and freedoms. The UN describes it as a foundation for later treaties, which are separate instruments.",
+              "action": "Pick an article and paraphrase what it says without claiming how any country enforced it."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Who proclaimed the declaration in Paris?",
+              "options": [
+                "The UN General Assembly",
+                "The French parliament",
+                "The International Court of Justice"
+              ],
+              "answer": 0,
+              "explanation": "The General Assembly adopted resolution 217 A in Paris on 10 December 1948."
+            },
+            {
+              "question": "Which claim does the declaration itself support directly?",
+              "options": [
+                "Every country enforced it identically in 1949",
+                "It established a common standard of rights",
+                "It replaced all national constitutions"
+              ],
+              "answer": 1,
+              "explanation": "The document states standards; it does not prove uniform enforcement."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "find-your-switching-value",
+          "title": "Find the number that would change your mind",
+          "subtitle": "Choose between two plans by testing the assumption that can flip the result.",
+          "source": "HM Treasury · The Green Book, sensitivity analysis",
+          "sourceURL": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+          "ideas": [
+            {
+              "title": "Find where the options tie",
+              "text": "A creator can hire an editor at R300 per video or pay R1,500 per month for an equivalent package. At five videos the listed costs match; below five, pay-per-video costs less.",
+              "action": "Choose two options and calculate the point where their costs match."
+            },
+            {
+              "title": "Check whether the threshold is realistic",
+              "text": "Five videos is useful as a threshold only if four, five or six videos are plausible. A dated production calendar can reveal more than a wish list.",
+              "action": "Compare your switching value with your actual output over the last month."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What is the switching value in the editing example?",
+              "options": [
+                "Three videos",
+                "Five videos",
+                "Eight videos"
+              ],
+              "answer": 1,
+              "explanation": "Five × R300 equals the R1,500 package cost."
+            },
+            {
+              "question": "If you expect four videos and the service is equivalent, which costs less?",
+              "options": [
+                "The package",
+                "They cost the same",
+                "Pay-per-video"
+              ],
+              "answer": 2,
+              "explanation": "Four × R300 is R1,200, which is R300 less."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You need to choose an editor for next month. Pay-per-video is R300, or a flat R1,500 covers up to eight videos. Four videos are confirmed; two more are possible.",
+            "evidence": [
+              "At four videos, the individual rate costs R1,200.",
+              "At six videos, the individual rate costs R1,800. Turnaround and quality are assumed equal."
+            ],
+            "question": "How do you decide what to commit to now?",
+            "plays": [
+              [
+                "Pay per video now",
+                "FLEXIBILITY",
+                "You protect the lower cost for four videos, but you may pay more if both extras are confirmed.",
+                "What evidence would justify reviewing the choice?",
+                [
+                  [
+                    "Get dated confirmations for both extras",
+                    "You review against likely actual volume rather than counting ideas as orders."
+                  ],
+                  [
+                    "Use all six ideas as completed work",
+                    "You may switch too soon because an idea does not guarantee a deliverable."
+                  ]
+                ]
+              ],
+              [
+                "Buy the flat package now",
+                "COST CERTAINTY",
+                "The maximum editing charge is known for up to eight videos, but you are spending R300 more if only four get made.",
+                "One extra has fallen away. What now?",
+                [
+                  [
+                    "Use the spare capacity only for content with a clear purpose",
+                    "You avoid inventing work just to justify a cost already committed."
+                  ],
+                  [
+                    "Make filler to reach six videos",
+                    "You may reduce the average fee per clip while wasting production time."
+                  ]
+                ]
+              ],
+              [
+                "Ask about a later upgrade",
+                "OPTION VALUE",
+                "The editor may let you convert this month's spend to the package, but you do not have those terms yet.",
+                "What should the upgrade terms clarify?",
+                [
+                  [
+                    "Confirm whether earlier fees count and when the offer expires",
+                    "You can compare like-for-like before deciding when to switch."
+                  ],
+                  [
+                    "Assume every payment counts",
+                    "A surprise exclusion can make the upgrade more expensive than either starting offer."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Calculate the threshold, then look for evidence that your real workload will cross it."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "activity-now-and-over-time",
+          "title": "What one active session can do",
+          "subtitle": "Separate short-term benefits from what comes with regular activity.",
+          "source": "CDC · Health Benefits of Physical Activity for Adults",
+          "sourceURL": "https://www.cdc.gov/physical-activity-basics/health-benefits/adults.html",
+          "ideas": [
+            {
+              "title": "Notice the near-term window",
+              "text": "The CDC notes that adults can see short-term benefits such as better sleep quality or less anxiety after a session of moderate-to-vigorous activity. It does not mean every person will notice a change after every session.",
+              "action": "If you already do an activity, jot down how you felt afterward without treating it as a test result."
+            },
+            {
+              "title": "Keep one session in perspective",
+              "text": "Regular physical activity is associated with a lower risk of chronic conditions such as heart disease. That's a different claim from whether tonight's session changes how you feel.",
+              "action": "Name one near-term effect and one benefit associated with regular activity."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which does the CDC list as a potential near-term benefit?",
+              "options": [
+                "A guaranteed cure for insomnia",
+                "Improved sleep quality",
+                "Permanent protection from heart disease"
+              ],
+              "answer": 1,
+              "explanation": "A single session can support sleep quality; this is not a guarantee or a treatment claim."
+            },
+            {
+              "question": "Which describes the longer-term evidence?",
+              "options": [
+                "Regular physical activity can lower heart disease risk",
+                "One session removes chronic disease risk",
+                "No session can have a near-term benefit"
+              ],
+              "answer": 0,
+              "explanation": "Risk reduction is associated with regular activity, and short-term effects are a separate question."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
