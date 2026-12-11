@@ -687,6 +687,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "make-it-easier-to-flag-a-miss",
+          "title": "Make it easier to flag a miss",
+          "subtitle": "What you do with the first awkward question tells the team whether to ask another.",
+          "source": "Penguin Random House · Daniel Coyle, The Culture Code",
+          "sourceURL": "https://www.penguinrandomhouse.com/books/235200/the-culture-code-by-daniel-coyle/9780804177009/",
+          "ideas": [
+            {
+              "title": "Go first",
+              "text": "A leader asking for honesty is easy to ignore. A leader naming a specific uncertainty gives others something concrete to respond to. In a launch meeting, name the assumption you’re least sure of before asking the team to challenge it.",
+              "action": "Open your next review with one thing you might have missed."
+            },
+            {
+              "title": "Reward the early flag",
+              "text": "If someone catches a mistake before handoff, thank them for catching it and say what will change. That makes reporting useful instead of making it feel like volunteering for blame.",
+              "action": "When the next issue is raised, name the part of the work it helped protect."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which opening makes it easiest for others to contribute?",
+              "options": [
+                "Tell me if anything is wrong",
+                "I may have missed a handoff between sales and support. What do you see?",
+                "No objections, then?"
+              ],
+              "answer": 1,
+              "explanation": "A specific uncertainty gives the team a starting point and shows that disagreement is welcome."
+            },
+            {
+              "question": "A teammate spots a flaw just in time. What response supports early reporting?",
+              "options": [
+                "Ask why it wasn’t spotted sooner before discussing it",
+                "Keep quiet and correct it yourself",
+                "Thank them and explain what you’ll change"
+              ],
+              "answer": 2,
+              "explanation": "The response connects their action with a useful outcome."
+            }
+          ],
+          "book": {
+            "id": "the-culture-code",
+            "title": "The Culture Code",
+            "author": "Daniel Coyle",
+            "category": "Leadership & People",
+            "sourceURL": "https://www.penguinrandomhouse.com/books/235200/the-culture-code-by-daniel-coyle/9780804177009/"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "toyota-stop-at-the-source",
+          "title": "Toyota: Fix defects where they start",
+          "subtitle": "A short stop can prevent a much longer clean-up downstream.",
+          "source": "Toyota Motor Corporation · History of the Toyota Production System",
+          "sourceURL": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html",
+          "ideas": [
+            {
+              "title": "Stop the defect, not the learning",
+              "text": "Toyota’s account of jidoka explains why a process should stop when an abnormality occurs. In a small business, the equivalent might be holding a print batch when its first label is wrong rather than sorting hundreds of labels later.",
+              "action": "Pick one defect that can be spotted as soon as it happens."
+            },
+            {
+              "title": "Record how the mistake got through",
+              "text": "Fixing the current label gets that order moving. Checking how the wrong file was selected gives you a chance to prevent the next error.",
+              "action": "Define a visible signal, who responds, and what must be true before restart."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which response is closest to jidoka?",
+              "options": [
+                "Let the rest of the batch run",
+                "Stop the affected process and check the abnormality",
+                "Wait for a monthly review"
+              ],
+              "answer": 1,
+              "explanation": "The quick stop makes the problem visible before it travels further."
+            },
+            {
+              "question": "What would tell you the process improved rather than just restarting?",
+              "options": [
+                "The same defect is less frequent in later batches",
+                "The stop was left off the log",
+                "The printer ran faster for a minute"
+              ],
+              "answer": 0,
+              "explanation": "A lower repeat-defect rate is better evidence than the speed of one restart."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You run a small label-printing shop. The first labels for an afternoon order show the wrong pack size. A courier leaves in 90 minutes.",
+            "evidence": [
+              "Forty labels from the affected print run are already mixed into a packing tray.",
+              "The job file and the physical order slip are both available for a side-by-side check."
+            ],
+            "question": "What do you do first?",
+            "plays": [
+              [
+                "Pause the affected job",
+                "Containment",
+                "No more suspect labels print, but the delivery clock keeps running.",
+                "How do you decide when to restart?",
+                [
+                  [
+                    "Check the file and approve a single proof",
+                    "The new batch starts after a check against the order."
+                  ],
+                  [
+                    "Restart after correcting the visible typo",
+                    "Other fields remain unchecked and a second error could slip through."
+                  ]
+                ]
+              ],
+              [
+                "Move the other jobs to another station",
+                "Continuity",
+                "Unaffected orders can keep moving while the suspect tray waits.",
+                "What do you do with the suspect tray?",
+                [
+                  [
+                    "Mark it and keep it physically separate",
+                    "The packing team can continue without accidentally drawing suspect stock."
+                  ],
+                  [
+                    "Leave it on the shared bench",
+                    "Someone working fast may pick labels from the wrong tray."
+                  ]
+                ]
+              ],
+              [
+                "Print the remaining labels and sort later",
+                "Speed",
+                "The machine stays busy, but the pile of suspect labels grows.",
+                "The courier arrives early. How do you handle the order?",
+                [
+                  [
+                    "Hold it and give the customer a revised ETA",
+                    "You miss the shipment but prevent unverified packs from leaving."
+                  ],
+                  [
+                    "Recheck only a sample and dispatch",
+                    "Incorrect labels can remain in the unchecked part of the batch."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Contain the defect first, then restore flow with a clear check. Keep unaffected work moving if separation is reliable.",
+            "result": "Toyota records that the system took shape through trials at Honsha, then began expanding across its plants in 1960."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "kyoto-adopted-1997",
+          "title": "Kyoto, 1997: From a convention to targets",
+          "subtitle": "Adoption and entry into force are different milestones.",
+          "source": "UNFCCC · The Kyoto Protocol",
+          "sourceURL": "https://unfccc.int/process-and-meetings/the-kyoto-protocol",
+          "ideas": [
+            {
+              "title": "What changed in Kyoto",
+              "text": "On 11 December 1997, the Kyoto Protocol was adopted in Japan. It added binding emissions targets for specified industrialised countries and economies in transition, rather than assigning the same target to every country.",
+              "action": "Put 1997 on a timeline and annotate it with ‘adopted’ rather than ‘started’. "
+            },
+            {
+              "title": "Two dates, two meanings",
+              "text": "The protocol entered into force on 16 February 2005 after the ratification process. Its first commitment period was 2008 to 2012, so the adoption, entry into force and reporting period were three separate milestones.",
+              "action": "For any treaty you read about, look for adoption, entry into force and the years covered."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which date marks the protocol’s adoption?",
+              "options": [
+                "11 December 1997",
+                "16 February 2005",
+                "1 January 2008"
+              ],
+              "answer": 0,
+              "explanation": "The 1997 date is adoption; 2005 is entry into force."
+            },
+            {
+              "question": "Did the protocol set the same binding target for all countries?",
+              "options": [
+                "Yes, one uniform target",
+                "No, it set individual targets for specified parties",
+                "It did not set any binding targets"
+              ],
+              "answer": 1,
+              "explanation": "The obligations were assigned through the protocol’s annex structure."
+            }
+          ],
+          "historicalDate": "1997-12-11"
+        },
+        {
+          "track": "decisions",
+          "slug": "pilot-before-annual-commitment",
+          "title": "The annual deal or the two-week pilot?",
+          "subtitle": "A short trial is useful only if it answers the question that matters.",
+          "source": "HM Treasury · The Green Book: appraisal of options",
+          "sourceURL": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+          "ideas": [
+            {
+              "title": "Name the uncertainty you’re paying to resolve",
+              "text": "An annual subscription discount looks good in a spreadsheet. A two-week pilot can tell you whether the new tool still saves time after correcting errors and checking the outputs.",
+              "action": "Pick one workflow and track total time, including fixes."
+            },
+            {
+              "title": "Separate the test from the sales pitch",
+              "text": "Choose what counts as a win before the trial. If the test team is unusually skilled or the jobs are unusually easy, the same result may not hold during normal work.",
+              "action": "Set one success threshold and one reason to stop before starting a trial."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which pilot measurement best reflects the tool’s value?",
+              "options": [
+                "Total time including review and fixes",
+                "Number of features clicked",
+                "The vendor’s demo speed"
+              ],
+              "answer": 0,
+              "explanation": "It measures how the tool works in practice, not just how fast one step looks."
+            },
+            {
+              "question": "What makes a trial harder to interpret?",
+              "options": [
+                "Writing down the pass mark first",
+                "Testing on ordinary work",
+                "Changing the pass mark after seeing the result"
+              ],
+              "answer": 2,
+              "explanation": "A shifting threshold can make weak evidence look stronger than it is."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A supplier offers a discount for a year of workflow software. You can run a two-week trial at a higher monthly-equivalent rate, or keep your current process for now.",
+            "evidence": [
+              "The current workflow takes five staff hours a week, including review and corrections.",
+              "The annual discount is real, but standard jobs vary in complexity and the demo used the easiest one."
+            ],
+            "question": "How do you respond to the offer?",
+            "plays": [
+              [
+                "Run a two-week pilot",
+                "Learning",
+                "You keep the decision open and spend a little to get evidence.",
+                "Which jobs go into the trial?",
+                [
+                  [
+                    "Use ordinary jobs, including exceptions",
+                    "You learn about the days most likely to expose the tool’s limits."
+                  ],
+                  [
+                    "Use only the fastest jobs",
+                    "The trial looks good but tells you little about the jobs that consume the most time."
+                  ]
+                ]
+              ],
+              [
+                "Accept the annual deal",
+                "Price",
+                "You secure the discount but commit before seeing real-world performance.",
+                "How do you limit the rollout risk?",
+                [
+                  [
+                    "Keep the old process available during a staged launch",
+                    "You preserve a way back if the tool fails a live workflow."
+                  ],
+                  [
+                    "Move every team over immediately",
+                    "A single poor fit can disrupt more work at once."
+                  ]
+                ]
+              ],
+              [
+                "Keep the current process",
+                "Stability",
+                "There is no change this week, but you might miss a genuine improvement.",
+                "What makes you reopen the decision?",
+                [
+                  [
+                    "Record baseline costs and set a review date",
+                    "The next proposal can be compared against actual time and error rates."
+                  ],
+                  [
+                    "Leave it open indefinitely",
+                    "The same uncertainty can persist without anyone collecting evidence."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Compare the cost of learning with the cost of being wrong. Set the success criteria before a pilot starts."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "sleep-timing-weekend-shift",
+          "title": "Sleep timing across the week",
+          "subtitle": "Duration is only one part of a sleep routine; timing matters too.",
+          "source": "NIH National Heart, Lung, and Blood Institute · Healthy sleep habits",
+          "sourceURL": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+          "ideas": [
+            {
+              "title": "Compare timing as well as totals",
+              "text": "Two nights can include the same number of hours but happen at very different times. NHLBI recommends keeping sleep and wake times fairly consistent, including across weekdays and weekends.",
+              "action": "As a learning exercise, compare bedtimes and wake times in a sample week and circle the biggest shifts."
+            },
+            {
+              "title": "Notice the conditions before bed",
+              "text": "NHLBI suggests a quiet period before bed and avoiding bright artificial light during that time. A busy last hour and a quieter one are different conditions even when bedtime stays the same.",
+              "action": "In the same sample diary, note whether the last hour was bright and busy or quiet and dim."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which pair best shows a timing change without a change in sleep duration?",
+              "options": [
+                "10 pm–6 am and midnight–8 am",
+                "10 pm–6 am and 10 pm–5 am",
+                "11 pm–7 am on both nights"
+              ],
+              "answer": 0,
+              "explanation": "Both nights last eight hours, but bedtime and wake time move two hours later."
+            },
+            {
+              "question": "Which example matches the NHLBI general guidance about the hour before bed?",
+              "options": [
+                "Keep the lights bright and finish a hard workout",
+                "Make time for a quieter, dimmer period",
+                "Use the hour to catch up on notifications at full brightness"
+              ],
+              "answer": 1,
+              "explanation": "A quieter period with less bright artificial light matches the general guidance."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
