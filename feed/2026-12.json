@@ -1029,6 +1029,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "make-the-message-concrete",
+          "title": "Make the handoff hard to misread",
+          "subtitle": "Give the next person a scene they can picture and an action they can take.",
+          "source": "Random House · Made to Stick",
+          "sourceURL": "https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/9781588365965/",
+          "ideas": [
+            {
+              "title": "Replace the abstraction",
+              "text": "A memorable instruction lets the reader picture what happens. Instead of saying ‘close the loop’, name the open question and where the answer should go.",
+              "action": "Rewrite one vague handoff as a concrete action with a destination."
+            },
+            {
+              "title": "Test the takeaway",
+              "text": "A message can sound good and still leave its reader unsure what to do. A quick paraphrase is a better check than asking whether the message makes sense.",
+              "action": "Ask a colleague what they would do first after reading your instruction."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which reminder is easier to act on?",
+              "options": [
+                "Improve handover quality",
+                "Put the signed quote in the order folder before handing the job to finance",
+                "Align the team on excellence"
+              ],
+              "answer": 1,
+              "explanation": "It names the object, destination and point in the workflow."
+            },
+            {
+              "question": "How can you spot a handoff that sounds clearer than it is?",
+              "options": [
+                "Ask someone to explain their first action",
+                "Count the number of words",
+                "Add another slogan"
+              ],
+              "answer": 0,
+              "explanation": "A paraphrase shows whether the recipient understood what to do."
+            }
+          ],
+          "book": {
+            "id": "made-to-stick",
+            "title": "Made to Stick",
+            "author": "Chip Heath and Dan Heath",
+            "category": "Interpersonal Skills",
+            "sourceURL": "https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/9781588365965/"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "costco-measure-the-renewal",
+          "title": "Costco: Measure the renewal, not just the join",
+          "subtitle": "One month of sign-ups tells you little about whether members choose to stay.",
+          "source": "Costco FY2025 Form 10-K · SEC",
+          "sourceURL": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm",
+          "ideas": [
+            {
+              "title": "Count the right people",
+              "text": "Membership sales happen immediately, but renewal can only be measured when a member is eligible to renew. Comparing cohorts at the same age helps separate timing from loyalty.",
+              "action": "Add a renewal-due month to a simple membership report."
+            },
+            {
+              "title": "Read geographic averages carefully",
+              "text": "In its fiscal 2025 filing Costco reported different renewal rates for the U.S. and Canada and for the world overall. A company-wide rate can hide differences between markets or acquisition channels.",
+              "action": "Compare two cohorts with the same renewal window before drawing a conclusion."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which measure best describes whether members stay?",
+              "options": [
+                "All visits last weekend",
+                "Sign-ups over the last three days",
+                "Renewals among members whose term came due"
+              ],
+              "answer": 2,
+              "explanation": "Only members eligible to renew had the choice to stay or leave."
+            },
+            {
+              "question": "Why keep acquisition channels separate?",
+              "options": [
+                "Their later renewal behaviour can differ",
+                "Different channels cannot sell the same product",
+                "A global average is always incorrect"
+              ],
+              "answer": 0,
+              "explanation": "An aggregate figure can hide weaker or stronger retention in one channel."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You manage a buying club. A discount doubled sign-ups, but most new members are not yet eligible to renew. Your team wants to make the promotion permanent.",
+            "evidence": [
+              "Promo and full-price cohorts can be marked separately.",
+              "You can measure activation now, but renewal only once the members come due."
+            ],
+            "question": "What would you do before making the promotion permanent?",
+            "plays": [
+              [
+                "Cap the promotion",
+                "REVERSIBILITY",
+                "You keep collecting data without committing the full budget.",
+                "Where would you put the cap?",
+                [
+                  [
+                    "Limit the next cohort and set a review date",
+                    "You can stop the spend while retaining a defined group to compare."
+                  ],
+                  [
+                    "Leave the cap informal",
+                    "Different teams interpret the cap differently and costs can drift."
+                  ]
+                ]
+              ],
+              [
+                "Compare renewals",
+                "RETENTION",
+                "You build two cohorts and wait until they are old enough to compare.",
+                "How do you align them?",
+                [
+                  [
+                    "Use the same time since joining",
+                    "Both groups had an equivalent chance to reach renewal."
+                  ],
+                  [
+                    "Compare both today",
+                    "The older group has had more opportunities to renew, so the comparison misleads."
+                  ]
+                ]
+              ],
+              [
+                "Measure early usage",
+                "LEADING SIGNAL",
+                "You see which new members used the service but still do not know whether they will pay again.",
+                "How do you present this to finance?",
+                [
+                  [
+                    "Label it as early usage only",
+                    "Finance can use it as a clue while waiting for renewals."
+                  ],
+                  [
+                    "Report it as renewal intent",
+                    "A useful signal becomes an unsupported claim about future payment."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Use renewal eligibility and comparable cohorts before treating acquisition growth as lasting demand.",
+            "result": "In fiscal 2025 Costco reported a 92.3% member renewal rate in the U.S. and Canada and 89.8% worldwide. The buying-club choices above are fictional."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "kenya-independence-december-1963",
+          "title": "Kenya, 1963: Independence on 12 December",
+          "subtitle": "Look at the legal record and the public celebration as different kinds of evidence.",
+          "source": "Kenya Presidential Library · Independence Order",
+          "sourceURL": "https://www.presidentiallibrary.go.ke/documents/statutory-instruments-1963-number-1968-kenya-independence-order-council-196312121963",
+          "ideas": [
+            {
+              "title": "Place the date",
+              "text": "Kenya gained independence on 12 December 1963. The Presidential Library archives the Independence Order and material from the celebrations.",
+              "action": "Pin 12 December 1963 on a timeline and label it independence."
+            },
+            {
+              "title": "Read the evidence by type",
+              "text": "A legal instrument records formal arrangements. A photograph captures a place and moment. Each can answer useful questions, but neither shows how every Kenyan experienced the change.",
+              "action": "Write one question for the legal text and a different question for a photograph."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which date belongs to Kenya’s independence?",
+              "options": [
+                "12 December 1963",
+                "12 December 1973",
+                "11 December 1963"
+              ],
+              "answer": 0,
+              "explanation": "The Kenyan Presidential Library records independence celebrations on 12 December 1963."
+            },
+            {
+              "question": "Which source would best show what a celebration looked like?",
+              "options": [
+                "A later population estimate",
+                "A statutory number",
+                "An archived photograph with its caption"
+              ],
+              "answer": 2,
+              "explanation": "Images with provenance can show visible details of a particular scene."
+            }
+          ],
+          "historicalDate": "1963-12-12"
+        },
+        {
+          "track": "decisions",
+          "slug": "rehearse-one-file-restore",
+          "title": "Can you get the file back?",
+          "subtitle": "Choose a backup strategy by testing what recovery actually takes.",
+          "source": "CISA · StopRansomware Guide",
+          "sourceURL": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5",
+          "ideas": [
+            {
+              "title": "Define recovery before counting copies",
+              "text": "A backup is useful only if you can retrieve the version you need. A restore drill tests access, completeness and time rather than just whether a job reported success.",
+              "action": "Pick a non-sensitive sample file and write down the expected restore time."
+            },
+            {
+              "title": "Separate a backup from its failure source",
+              "text": "A copy that shares the same failure path as the original may disappear with it. CISA recommends keeping critical backups offline and testing them regularly.",
+              "action": "Describe what would still be readable if your main device or account was unavailable."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What best confirms a usable backup?",
+              "options": [
+                "A green status icon",
+                "Restoring a sample into a separate folder and opening it",
+                "Renaming the original file"
+              ],
+              "answer": 1,
+              "explanation": "A restore checks that the copy can actually be retrieved and read."
+            },
+            {
+              "question": "What risk does an isolated copy reduce?",
+              "options": [
+                "Two copies being lost in the same incident",
+                "The restored file retaining its name",
+                "The time spent deciding what matters"
+              ],
+              "answer": 0,
+              "explanation": "Keeping a copy separate reduces dependence on the same device or access path."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A small studio is delivering a client project tomorrow. Its working files sync to one online folder, but nobody has checked whether a deleted version can be recovered.",
+            "evidence": [
+              "The team can spare 20 minutes today.",
+              "The client needs just three critical files to meet the deadline."
+            ],
+            "question": "How will you make those files recoverable?",
+            "plays": [
+              [
+                "Test a restore now",
+                "EVIDENCE",
+                "You learn quickly whether the current version history works.",
+                "How do you run a harmless test?",
+                [
+                  [
+                    "Restore a sample into a separate location",
+                    "You verify the file without replacing live work."
+                  ],
+                  [
+                    "Overwrite the live folder as a test",
+                    "A recovery drill creates unnecessary risk to the working files."
+                  ]
+                ]
+              ],
+              [
+                "Make a separate backup",
+                "RESILIENCE",
+                "You reduce reliance on the synced folder but have not proved the new copy opens.",
+                "What would you do next?",
+                [
+                  [
+                    "Open one copied file and record where it lives",
+                    "You check readability and leave instructions another teammate can use."
+                  ],
+                  [
+                    "Assume the finished copy dialog proves it",
+                    "A successful copy message does not test access during recovery."
+                  ]
+                ]
+              ],
+              [
+                "Prioritise the essentials",
+                "SPEED",
+                "You narrow the immediate job to three files and can handle the rest after delivery.",
+                "How do you avoid losing track of what remains?",
+                [
+                  [
+                    "Record what is covered and schedule a broader test",
+                    "The deadline is protected and the rest stays visible."
+                  ],
+                  [
+                    "Call the whole project backed up",
+                    "The team may assume files outside the narrow check are recoverable."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Protect what matters now, and test a restore without touching live work."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "protect-hearing-in-loud-places",
+          "title": "Use distance to protect your hearing",
+          "subtitle": "Loudness and time both contribute to exposure. A little planning gives you options.",
+          "source": "CDC · Preventing Noise-Induced Hearing Loss",
+          "sourceURL": "https://www.cdc.gov/hearing-loss/prevention/",
+          "ideas": [
+            {
+              "title": "Spot the need to raise your voice",
+              "text": "The CDC uses having to shout to be heard as a practical sign that a setting may be too loud. It is a rough cue rather than a sound measurement.",
+              "action": "At your next loud event, notice where normal conversation becomes difficult."
+            },
+            {
+              "title": "Change where and how long you listen",
+              "text": "Moving away from loudspeakers and stepping into a quieter area can reduce exposure. Well-fitting hearing protection is useful when you cannot avoid the sound.",
+              "action": "Pick a quieter spot or a break point before you arrive."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What is a practical signal that your surroundings may be too loud?",
+              "options": [
+                "You can hear someone from across a quiet room",
+                "You have to shout to be heard",
+                "You notice music has a steady beat"
+              ],
+              "answer": 1,
+              "explanation": "Needing to shout is a practical signal described by the CDC."
+            },
+            {
+              "question": "What can reduce your exposure at a loud event?",
+              "options": [
+                "Move farther from the speaker and take quiet breaks",
+                "Stand closer so the sound is clearer",
+                "Wait for your ears to get used to it"
+              ],
+              "answer": 0,
+              "explanation": "Distance and less time in the loud area reduce exposure."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
