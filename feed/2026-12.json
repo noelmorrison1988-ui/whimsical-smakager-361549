@@ -1371,6 +1371,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "count-the-queue-and-its-flows",
+          "title": "Count what piles up, not just what comes in",
+          "subtitle": "A one-minute systems check for a backlog that never seems to clear.",
+          "source": "The Donella Meadows Project · Stocks and flows",
+          "sourceURL": "https://donellameadows.org/systems-thinking-resources/",
+          "book": {
+            "id": "thinking-in-systems",
+            "title": "Thinking in Systems",
+            "author": "Donella Meadows",
+            "category": "Habits & Life Skills",
+            "sourceURL": "https://www.chelseagreen.com/product/thinking-in-systems/"
+          },
+          "ideas": [
+            {
+              "title": "Name the stock",
+              "text": "Open requests are a stock: a count at one moment. Incoming and resolved requests are flows: how many arrive or leave in a period.",
+              "action": "Write down one backlog count and measure its two flows over the same week."
+            },
+            {
+              "title": "Check the difference",
+              "text": "If 14 requests arrive and the team resolves 11, the queue grows by 3, even if 11 is a busy week. To shrink it, completions must exceed arrivals or avoidable arrivals must fall.",
+              "action": "Pick one repeated request you could prevent without making access harder."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which is a stock?",
+              "options": [
+                "Requests resolved per day",
+                "Unresolved requests right now",
+                "Requests arriving per week"
+              ],
+              "answer": 1,
+              "explanation": "The unresolved count is an accumulation at one moment."
+            },
+            {
+              "question": "Eight requests arrive and ten are closed. What changed?",
+              "options": [
+                "The backlog dropped by two",
+                "The backlog rose by two",
+                "The backlog stayed flat"
+              ],
+              "answer": 0,
+              "explanation": "Outflow exceeded inflow by two."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "amazon-measure-repeat-orders",
+          "title": "Amazon: Track whether buyers come back",
+          "subtitle": "Use the 1997 shareholder letter to separate first purchases from lasting customer behaviour.",
+          "source": "Amazon · Original 1997 shareholder letter",
+          "sourceURL": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+          "ideas": [
+            {
+              "title": "Read the denominator",
+              "text": "A rising share of orders from repeat buyers is not the same as a rising share of first-time buyers returning. Frequent shoppers can move the order-share metric even if most new buyers never return.",
+              "action": "Write down what counts as a repeat order and which orders form the denominator."
+            },
+            {
+              "title": "Follow a group over time",
+              "text": "To learn if customers come back sooner, track first-time buyers from one month and count how many place a second order within a fixed window.",
+              "action": "Choose a 30- or 60-day window that suits the buying cycle and compare only groups that have had the full window."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which measure answers whether new buyers returned within 60 days?",
+              "options": [
+                "Share of orders from repeat customers",
+                "Share of first-time buyers who placed a second order within 60 days",
+                "Total sales growth"
+              ],
+              "answer": 1,
+              "explanation": "Follow individual buyers from their first purchase to measure their return rate."
+            },
+            {
+              "question": "Why wait the full 60 days before comparing groups?",
+              "options": [
+                "Newer groups otherwise have less time to return",
+                "It makes every group the same size",
+                "It removes the cost of discounts"
+              ],
+              "answer": 0,
+              "explanation": "Equal observation windows prevent an unfair comparison."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You run an online stationery store. You have a small budget to spend on attracting first-time buyers or getting your recent customers to order again.",
+            "evidence": [
+              "First-time orders rose from 80 to 140 after a promotion.",
+              "Only 16 of the previous 80 first-time buyers placed a second order within 60 days."
+            ],
+            "question": "What do you do with the next month’s budget?",
+            "plays": [
+              [
+                "Repeat the acquisition promotion",
+                "Reach",
+                "More people discover the store, but the discount could bring in buyers who only wanted the deal.",
+                "How will you separate lasting growth from one-off traffic?",
+                [
+                  [
+                    "Track second orders by promotion group",
+                    "You learn whether promotion buyers return within the same window."
+                  ],
+                  [
+                    "Report all orders together",
+                    "You can see sales volume but cannot isolate how these new buyers behaved."
+                  ]
+                ]
+              ],
+              [
+                "Improve the second-order experience",
+                "Retention",
+                "You focus on helping existing buyers find useful refills, but discovery may slow.",
+                "What second-order barrier will you test?",
+                [
+                  [
+                    "Add an easy reorder link",
+                    "You test whether convenience helps without having to cut prices."
+                  ],
+                  [
+                    "Test a time-limited refill offer",
+                    "You may get more second orders, but need to check contribution after the discount."
+                  ]
+                ]
+              ],
+              [
+                "Split the budget into two tests",
+                "Learning",
+                "You can compare two routes to growth, but each test starts with a smaller sample.",
+                "How will you judge a winner?",
+                [
+                  [
+                    "Compare 60-day contribution and return rate",
+                    "The decision accounts for discount cost as well as repeat behaviour."
+                  ],
+                  [
+                    "Pick the highest week-one order count",
+                    "The metric favours immediate sales and leaves repeat demand unknown."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Pair an acquisition measure with a repeat-purchase measure and keep their denominators distinct.",
+            "result": "Amazon reported that orders from repeat customers went from over 46% in Q4 1996 to over 58% in Q4 1997. The letter tracked this alongside growth; it did not present that order share as a new-buyer retention rate."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "apollo-17-final-moonwalk-begins",
+          "title": "Apollo 17: The final Apollo moonwalk",
+          "subtitle": "The last surface excursion began on 13 December 1972, while a third astronaut worked in lunar orbit.",
+          "source": "NASA · Apollo 17 mission details",
+          "sourceURL": "https://www.nasa.gov/missions/apollo/apollo-17-mission-details/",
+          "historicalDate": "1972-12-13",
+          "ideas": [
+            {
+              "title": "A date marks the start",
+              "text": "NASA records the final excursion starting late on 13 December and finishing on 14 December. The crew lifted off from the lunar surface later on the 14th.",
+              "action": "Write down the start, end and liftoff as three separate timeline events."
+            },
+            {
+              "title": "Two on the surface, one in orbit",
+              "text": "Eugene Cernan and Harrison Schmitt explored Taurus-Littrow. Ronald Evans was the command module pilot and worked in orbit while the two were on the surface.",
+              "action": "Sketch the surface and orbit roles and name who did each."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "On which date did the final Apollo moonwalk begin?",
+              "options": [
+                "11 December 1972",
+                "13 December 1972",
+                "19 December 1972"
+              ],
+              "answer": 1,
+              "explanation": "NASA records its start late on 13 December, with the excursion ending the next day."
+            },
+            {
+              "question": "Who stayed in lunar orbit while Cernan and Schmitt were on the surface?",
+              "options": [
+                "Ronald Evans",
+                "John Young",
+                "Charles Duke"
+              ],
+              "answer": 0,
+              "explanation": "Evans was the command module pilot; Cernan and Schmitt made the surface excursions."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "measure-before-the-energy-upgrade",
+          "title": "The power bill jumped. What do you buy first?",
+          "subtitle": "Decide what to measure before paying for the biggest-looking fix.",
+          "source": "U.S. Department of Energy · Home upgrades and energy assessments",
+          "sourceURL": "https://www.energy.gov/save/home-upgrades",
+          "ideas": [
+            {
+              "title": "Compare units before costs",
+              "text": "A higher monthly bill can reflect a higher tariff, longer billing period or more electricity use. Compare kWh per day before inferring that equipment became less efficient.",
+              "action": "Divide each bill’s kWh by the number of billing days and compare the tariff separately."
+            },
+            {
+              "title": "Rank the savings you can verify",
+              "text": "An energy assessment can help identify which upgrades deserve priority. When comparing appliances, combine power draw with how long each runs; a modest continuous load can matter.",
+              "action": "For an ordinary plug-in device, use a suitably rated plug-in meter over representative days. Leave fixed wiring to professionals."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Your bill rose but daily kWh stayed flat. What should you check first?",
+              "options": [
+                "The tariff and billing period",
+                "Whether all appliances must be replaced",
+                "Whether the lights need to be brighter"
+              ],
+              "answer": 0,
+              "explanation": "Stable daily consumption makes price and billing differences worth checking before hardware."
+            },
+            {
+              "question": "Which can use more electricity over a day?",
+              "options": [
+                "A 30 W device running 24 hours",
+                "A 100 W device running 1 hour",
+                "They always use the same"
+              ],
+              "answer": 0,
+              "explanation": "30 W × 24 h is 720 Wh, while 100 W × 1 h is 100 Wh."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A shared studio’s monthly electricity bill climbs. The team can afford one upgrade and wants an answer before the next budget meeting.",
+            "evidence": [
+              "This bill covers 34 days; the last covered 28.",
+              "A plug-in equipment rack was recently left running overnight, but nobody has metered it."
+            ],
+            "question": "What do you do before approving the purchase?",
+            "plays": [
+              [
+                "Compare daily kWh first",
+                "Baseline",
+                "You remove the billing-period distortion, but do not yet know what caused any remaining change.",
+                "What if daily use really did rise?",
+                [
+                  [
+                    "Measure the new load over several days",
+                    "You can check whether the added runtime explains the rise."
+                  ],
+                  [
+                    "Buy replacement lighting now",
+                    "You spend the budget before establishing whether lighting mattered."
+                  ]
+                ]
+              ],
+              [
+                "Measure the equipment rack first",
+                "Direct measurement",
+                "You can quantify one suspect but might miss changes elsewhere.",
+                "What if the rack explains only a little?",
+                [
+                  [
+                    "Check tariffs and other loads",
+                    "You look beyond the visible change before making a costly decision."
+                  ],
+                  [
+                    "Replace the rack anyway",
+                    "You risk spending most of the budget on a small share of the increase."
+                  ]
+                ]
+              ],
+              [
+                "Request a professional assessment",
+                "Whole-site view",
+                "You can get help with fixed equipment, but an assessment costs time and may have a fee.",
+                "What evidence do you prepare for the assessor?",
+                [
+                  [
+                    "Bring bills and operating schedules",
+                    "The assessor can compare measurements with actual usage patterns."
+                  ],
+                  [
+                    "Bring only the latest bill",
+                    "They have less context to distinguish changed use from changed billing."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Normalise the bill, test the likely cause, then compare the cost of fixing it with the measurable savings."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "wash-hands-at-the-right-moments",
+          "title": "Wash hands when it matters most",
+          "subtitle": "Make handwashing easier to remember at the moments germs are most likely to spread.",
+          "source": "CDC · About Handwashing",
+          "sourceURL": "https://www.cdc.gov/clean-hands/about/index.html",
+          "ideas": [
+            {
+              "title": "Tie it to a moment",
+              "text": "Wash with soap and water before preparing food and after using the toilet. Washing after handling raw meat also helps avoid transferring germs to other foods or surfaces.",
+              "action": "Make sure soap is within reach at the kitchen and bathroom sinks."
+            },
+            {
+              "title": "Cover the easy-to-miss spots",
+              "text": "Scrub for at least 20 seconds and include the backs of your hands, between your fingers and under nails. Rinse and dry afterward.",
+              "action": "Practise one wash and notice whether you usually miss a spot."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "When is washing with soap and water particularly useful?",
+              "options": [
+                "Only at the end of the day",
+                "After handling raw meat and before touching other food",
+                "Only when hands smell unusual"
+              ],
+              "answer": 1,
+              "explanation": "Washing after raw food handling helps reduce transfer to ready-to-eat food and surfaces."
+            },
+            {
+              "question": "What is the CDC’s recommended minimum scrub time in community settings?",
+              "options": [
+                "5 seconds",
+                "10 seconds",
+                "20 seconds"
+              ],
+              "answer": 2,
+              "explanation": "The scrub step should last at least 20 seconds and cover the whole hand."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
