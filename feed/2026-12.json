@@ -1713,6 +1713,373 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "leave-room-for-the-overrun",
+          "title": "Leave room for the overrun",
+          "subtitle": "When time feels scarce, the urgent task can crowd out the work that keeps tomorrow manageable.",
+          "source": "Penguin · Sendhil Mullainathan and Eldar Shafir, Scarcity",
+          "sourceURL": "https://www.penguin.co.uk/books/178585/scarcity-by-shafir-sendhil-mullainathan-and-eldar/9780141961194",
+          "book": {
+            "id": "scarcity-mullainathan-shafir",
+            "title": "Scarcity: Why Having Too Little Means So Much",
+            "author": "Sendhil Mullainathan and Eldar Shafir",
+            "category": "Behavioural economics",
+            "sourceURL": "https://www.penguin.co.uk/books/178585/scarcity-by-shafir-sendhil-mullainathan-and-eldar/9780141961194"
+          },
+          "ideas": [
+            {
+              "title": "Notice what urgency hides",
+              "text": "A looming deadline can help you focus on what must happen next. It can also make quieter work, like handing off files or confirming a booking, easier to miss.",
+              "action": "Write down one useful task your current deadline is pushing out."
+            },
+            {
+              "title": "Give a buffer a job",
+              "text": "A gap that isn't spoken for can absorb an overrun. If nothing runs late, it can go back to planned work; it doesn't need to be filled in advance.",
+              "action": "Leave one short gap after a task that often runs over."
+            },
+            {
+              "title": "Make the next step easy",
+              "text": "If a small task keeps getting crowded out, reduce the effort to start it. A reminder that says exactly what to do is more useful than one that says 'sort this out'.",
+              "action": "Rewrite one reminder as a verb and a specific object."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What can happen when an urgent task narrows your attention?",
+              "options": [
+                "You may miss a less urgent but important task",
+                "The task always takes less time",
+                "Other deadlines no longer matter"
+              ],
+              "answer": 0,
+              "explanation": "Focus can help the immediate task while pushing other commitments out of view."
+            },
+            {
+              "question": "What makes a gap useful as a buffer?",
+              "options": [
+                "It is fully booked",
+                "It is protected until you know whether the earlier task overran",
+                "It has no possible purpose"
+              ],
+              "answer": 1,
+              "explanation": "Protected space can absorb slippage without moving the next commitment."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "adobe-switching-to-subscriptions",
+          "title": "Adobe: What changes when customers subscribe?",
+          "subtitle": "Track adoption and cash timing separately as up-front sales turn into recurring revenue.",
+          "source": "Adobe · Fiscal 2013 Form 10-K filed with the SEC",
+          "sourceURL": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000004/adbe10kfy13.htm",
+          "ideas": [
+            {
+              "title": "Compare the timing",
+              "text": "An up-front software sale and a subscription can bring in revenue on different schedules. A drop during the switch doesn't by itself tell you that fewer customers want the product.",
+              "action": "Put the timing of old and new receipts on two lines."
+            },
+            {
+              "title": "Track the customers who stay",
+              "text": "New signups show interest. Following the same group over time tells you whether customers keep paying once they have tried the service.",
+              "action": "Pick one cohort and count how many still subscribe at the next renewal."
+            },
+            {
+              "title": "Budget for the gap",
+              "text": "Even a promising shift may need enough cash to keep delivering while receipts build. Separate the sales forecast from the cash forecast.",
+              "action": "Model a slow uptake month and check how much cash remains."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which measure shows whether the same customers keep paying?",
+              "options": [
+                "Paid subscriptions retained from a starting cohort",
+                "Launch-day website traffic",
+                "Total email opens"
+              ],
+              "answer": 0,
+              "explanation": "A cohort retention measure follows the original customers across renewal periods."
+            },
+            {
+              "question": "Why can reported revenue fall during a subscription transition?",
+              "options": [
+                "A subscription always costs less over its lifetime",
+                "Revenue can be recognised over time instead of largely up front",
+                "New customers are never counted"
+              ],
+              "answer": 1,
+              "explanation": "The shift changes when revenue is recognised; adoption and timing need separate measures."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation inspired by Adobe's shift: you run a small design software company and must decide how to introduce a subscription without losing customers or exhausting your cash buffer.",
+            "evidence": [
+              "Some agencies want regular updates; others budget for one-off purchases.",
+              "You can model receipts monthly, but you haven't observed a renewal cycle yet."
+            ],
+            "question": "How would you introduce the new model?",
+            "plays": [
+              [
+                "Switch new customers immediately",
+                "Speed",
+                "You get a clear signal on demand, but costs arrive ahead of some receipts.",
+                "What do you do about the first cash shortfall?",
+                [
+                  [
+                    "Delay noncritical spending",
+                    "You protect the buffer while keeping the product launch schedule."
+                  ],
+                  [
+                    "Discount annual prepayment",
+                    "Cash comes sooner in this simulation, but each prepaid account brings in less over the year."
+                  ]
+                ]
+              ],
+              [
+                "Run both options for one quarter",
+                "Choice",
+                "Buyers can choose, but some delay committing while they compare the plans.",
+                "How do you decide whether to keep both plans?",
+                [
+                  [
+                    "Track retention and support effort",
+                    "You learn which offer customers keep and what each costs to serve."
+                  ],
+                  [
+                    "Count signups only",
+                    "A popular launch could hide expensive support and early cancellations."
+                  ]
+                ]
+              ],
+              [
+                "Pilot with a small agency group",
+                "Learning",
+                "The pilot surfaces billing questions before you change the offer for everyone.",
+                "Who should join the next cohort?",
+                [
+                  [
+                    "Include occasional users",
+                    "You learn whether infrequent users value an ongoing subscription."
+                  ],
+                  [
+                    "Recruit only heavy users",
+                    "You get faster feedback on features but a weaker test of broad demand."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Measure adoption, retention and cash timing separately. They answer different questions during the switch.",
+            "result": "Adobe reported 1.4 million paid Creative Cloud subscriptions at fiscal year-end 2013, versus 0.3 million a year earlier. In the same report, Digital Media revenue fell by $476 million year over year; Adobe primarily attributed the drop to strong adoption of subscription-based offerings during the transition."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "mariner-two-venus-flyby",
+          "title": "Mariner 2: The first successful planetary flyby",
+          "subtitle": "A spacecraft went past Venus on 14 December 1962 and sent home measurements without ever landing.",
+          "source": "NASA Jet Propulsion Laboratory · Mariner 2 mission",
+          "sourceURL": "https://www.jpl.nasa.gov/missions/mariner-2/",
+          "historicalDate": "1962-12-14",
+          "ideas": [
+            {
+              "title": "Collect useful data without stopping",
+              "text": "Passing Venus was enough for Mariner 2 to study the planet up close. The spacecraft didn't need to land to gather new evidence.",
+              "action": "Sketch the difference between a flyby, an orbit and a landing."
+            },
+            {
+              "title": "Pick instruments for the question",
+              "text": "Venus's clouds hide its surface from visible light. The spacecraft carried radiometers to study its thermal conditions rather than relying on a normal camera.",
+              "action": "Pick a question about a distant object and name a measurement that could answer it."
+            },
+            {
+              "title": "The journey is part of the experiment",
+              "text": "Mariner 2 gathered information about the space between Earth and Venus as well as the planet itself.",
+              "action": "Name one measurement a spacecraft could take before reaching its destination."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What did Mariner 2 do at Venus?",
+              "options": [
+                "Landed",
+                "Entered orbit around Venus",
+                "Flew past and took measurements"
+              ],
+              "answer": 2,
+              "explanation": "A flyby allows close measurements while the craft continues on its path."
+            },
+            {
+              "question": "Why were radiometers useful at Venus?",
+              "options": [
+                "They helped investigate its thermal conditions",
+                "They deployed a landing vehicle",
+                "They sent a normal photograph through the clouds"
+              ],
+              "answer": 0,
+              "explanation": "Radiometers collect radiation measurements that inform temperature studies."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "used-car-inspection-decision",
+          "title": "Would you pay to check the cheaper car?",
+          "subtitle": "Compare the sticker price with the repair risk before an urgent offer makes the choice for you.",
+          "source": "U.S. Federal Trade Commission · Independent mechanical inspection guidance",
+          "sourceURL": "https://consumer.ftc.gov/articles/buying-used-car-dealer",
+          "ideas": [
+            {
+              "title": "Price the uncertainty",
+              "text": "A cheaper car isn't necessarily cheaper to own. An independent inspection can uncover repairs before you commit, although it can't eliminate all future risk.",
+              "action": "List one repair cost that would erase the price difference."
+            },
+            {
+              "title": "Don't confuse records with condition",
+              "text": "Service paperwork can show past maintenance, but it doesn't replace a look at the current mechanical condition.",
+              "action": "Ask what an inspection can see that the service record cannot."
+            },
+            {
+              "title": "Agree on your limit in advance",
+              "text": "A deadline can make an uncertain purchase feel like the only option. Decide what evidence you need and what repair bill would make you walk away.",
+              "action": "Write a maximum total cost including immediate repairs."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which step gives you better information about present mechanical condition?",
+              "options": [
+                "Check the paint colour",
+                "Get an independent mechanic’s inspection",
+                "Rely on the advertised discount"
+              ],
+              "answer": 1,
+              "explanation": "A mechanic can identify some current issues that the price and appearance don't reveal."
+            },
+            {
+              "question": "Which comparison is most useful before committing?",
+              "options": [
+                "Sticker price alone",
+                "Sticker price plus known immediate repairs, with an allowance for uncertainty",
+                "Only the seller's deadline"
+              ],
+              "answer": 1,
+              "explanation": "The price plus foreseeable expenses offers a fairer comparison."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional simulation: two similar used cars fit your needs. Car A costs 8,000 less, but its service records are incomplete. The seller wants an answer today.",
+            "evidence": [
+              "An independent inspection costs 900 and has an opening tomorrow.",
+              "Car B is still available and its seller will allow an inspection."
+            ],
+            "question": "What do you do about Car A first?",
+            "plays": [
+              [
+                "Ask for time to inspect",
+                "Evidence",
+                "The seller agrees to wait one day; the mechanic finds work that could use most of the discount.",
+                "How do you use the repair estimate?",
+                [
+                  [
+                    "Negotiate against the written estimate",
+                    "You test whether the price still makes sense after repairs."
+                  ],
+                  [
+                    "Compare Car B before committing",
+                    "You learn whether the alternative offers a better total cost."
+                  ]
+                ]
+              ],
+              [
+                "Accept the advertised price now",
+                "Speed",
+                "You secure the car, but a repair issue appears after the sale in this simulation.",
+                "How do you handle the surprise expense?",
+                [
+                  [
+                    "Get a second written repair quote",
+                    "You have a better basis for choosing who does the work."
+                  ],
+                  [
+                    "Approve the first quote immediately",
+                    "You save time up front but lose the chance to compare scope and cost."
+                  ]
+                ]
+              ],
+              [
+                "Move on to Car B",
+                "Risk control",
+                "You lose the cheaper deal but can inspect the alternative before deciding.",
+                "What if Car B also needs repairs?",
+                [
+                  [
+                    "Recalculate against your limit",
+                    "You can proceed only if the total still fits."
+                  ],
+                  [
+                    "Buy because it has better records",
+                    "You mistake a useful record for a guarantee of condition."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Paying for better information can make sense when the price difference is small compared with the possible repair bill."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "make-movement-fit-the-day",
+          "title": "Make movement fit the day",
+          "subtitle": "Physical activity doesn't have to happen in one uninterrupted session.",
+          "source": "CDC · Adult Activity: An Overview",
+          "sourceURL": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+          "ideas": [
+            {
+              "title": "Keep the short window",
+              "text": "Activity can be spread across the week and broken into shorter sessions. Missing a planned longer session doesn't make a brief opportunity pointless.",
+              "action": "Identify a short window where an activity you enjoy could fit."
+            },
+            {
+              "title": "Choose a repeatable cue",
+              "text": "A routine you already do can remind you to move, without needing another alert or a perfect start time.",
+              "action": "Pick one everyday cue, such as finishing lunch, for a movement break."
+            },
+            {
+              "title": "Check what you actually did",
+              "text": "A rough weekly record can tell you what fits your life better than counting how many perfect days you had.",
+              "action": "Track activity for a week and notice which windows you use."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Does physical activity have to be done in a single block to count?",
+              "options": [
+                "Yes, every session must be continuous",
+                "No, it can be spread across shorter sessions",
+                "Only weekend activity counts"
+              ],
+              "answer": 1,
+              "explanation": "The CDC notes that activity can be broken up and spread across the week."
+            },
+            {
+              "question": "What is a practical way to remember a movement break?",
+              "options": [
+                "Wait for a day with no interruptions",
+                "Link it to a routine you already have",
+                "Change the cue every day"
+              ],
+              "answer": 1,
+              "explanation": "A familiar event provides a predictable reminder."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
