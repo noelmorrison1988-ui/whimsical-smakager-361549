@@ -2080,6 +2080,352 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "show-that-the-click-worked",
+          "title": "Show that the click worked",
+          "subtitle": "A button needs a visible next action and clear feedback after the press.",
+          "source": "Don Norman · The Design of Everyday Things",
+          "sourceURL": "https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/",
+          "book": {
+            "id": "the-design-of-everyday-things",
+            "title": "The Design of Everyday Things",
+            "author": "Don Norman",
+            "category": "Design & Technology",
+            "sourceURL": "https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/"
+          },
+          "ideas": [
+            {
+              "title": "Make the action visible",
+              "text": "A signifier tells someone what to do. On an upload screen, a label such as “Choose a file” tells a first-time visitor more than an unexplained arrow icon.",
+              "action": "Find one action in a tool you use that depends on recognising an icon. Write a clearer label."
+            },
+            {
+              "title": "Show progress and completion separately",
+              "text": "A pressed button confirms the tap, not the outcome. After a file is chosen, “Uploading…” signals work in progress; “Upload complete” confirms the result.",
+              "action": "Sketch three states for one button: ready, working and finished."
+            },
+            {
+              "title": "Test the first attempt",
+              "text": "Ask someone new to complete a task without showing them where to click. Watch where they pause or repeat an action before changing the screen.",
+              "action": "Test one task, then change the first unclear cue you observed."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which message confirms the upload succeeded?",
+              "options": [
+                "Choose a file",
+                "Upload complete",
+                "Uploading…"
+              ],
+              "answer": 1,
+              "explanation": "Completion feedback confirms the outcome, rather than simply inviting or acknowledging the action."
+            },
+            {
+              "question": "A first-time user ignores an unlabelled icon. What is the simplest change to test?",
+              "options": [
+                "Add a clear action label",
+                "Make the page load more slowly",
+                "Put extra instructions on another page"
+              ],
+              "answer": 0,
+              "explanation": "The action label makes the available next step easier to discover."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "spotify-direct-listing",
+          "title": "Spotify: Going public without raising cash",
+          "subtitle": "Separate shareholder liquidity from money the business needs to raise.",
+          "source": "Spotify · 2018 registration statement filed with the SEC",
+          "sourceURL": "https://www.sec.gov/Archives/edgar/data/1639920/000119312518063434/d494294df1.htm",
+          "ideas": [
+            {
+              "title": "Ask who gets the money",
+              "text": "Spotify’s 2018 registration covered the resale of existing shares by certain shareholders. If they sold those shares, Spotify would not receive the sale proceeds.",
+              "action": "For a business case, draw one arrow from the buyer to the recipient of the sale proceeds."
+            },
+            {
+              "title": "Separate two different goals",
+              "text": "Trading on an exchange can give existing investors a place to sell. Raising operating cash instead requires a transaction that channels money to the company.",
+              "action": "In a fundraising proposal, write down whether the objective is shareholder liquidity, new cash for the business, or both."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Who would receive proceeds from selling the registered existing shares?",
+              "options": [
+                "Spotify",
+                "The selling shareholder",
+                "The stock exchange"
+              ],
+              "answer": 1,
+              "explanation": "The registration covered resale by existing shareholders, not sales by Spotify."
+            },
+            {
+              "question": "What would the board still need to solve if the business had a funding shortfall?",
+              "options": [
+                "A capital-raising plan",
+                "A new exchange ticker",
+                "A bigger list of selling shareholders"
+              ],
+              "answer": 0,
+              "explanation": "A resale-only listing leaves the company’s funding shortfall unchanged."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A software company wants to go public. Early employees want to sell some shares, but the product team may also need funding if a renewal slips.",
+            "evidence": [
+              "The current cash plan works only if a large contract renews.",
+              "In Spotify’s 2018 structure, registered shareholders could resell shares, but the company received none of those proceeds."
+            ],
+            "question": "Which objective do you address first?",
+            "plays": [
+              [
+                "Plan a resale-only listing",
+                "Shareholder liquidity",
+                "Employees get a route to sell, but the business still depends on the renewal.",
+                "What if the customer delays its decision?",
+                [
+                  [
+                    "Reduce near-term spending",
+                    "The company buys time but has to delay part of its planned work."
+                  ],
+                  [
+                    "Seek separate financing",
+                    "The company pursues cash directly but negotiations could take time."
+                  ]
+                ]
+              ],
+              [
+                "Explore a capital raise",
+                "Company funding",
+                "New cash could protect the product budget, but employees still want to know when they can sell.",
+                "How will you respond to employees?",
+                [
+                  [
+                    "Explain the different goals",
+                    "Employees get an honest explanation but no immediate exit."
+                  ],
+                  [
+                    "Explore a separate resale route",
+                    "The company may address both goals but adds coordination work."
+                  ]
+                ]
+              ],
+              [
+                "Wait for the renewal",
+                "More evidence",
+                "The company avoids committing to a structure before it knows what cash it needs.",
+                "What will you do while you wait?",
+                [
+                  [
+                    "Set a decision deadline",
+                    "A defined date makes it harder for indecision to become the default."
+                  ],
+                  [
+                    "Prepare both financing cases",
+                    "The board can move faster once it receives news, at the cost of parallel preparation."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Choose a transaction based on who needs the money and when, rather than treating a listing as another word for fundraising.",
+            "result": "Spotify went public via a direct listing in 2018. Its registration covered resale by certain existing shareholders; Spotify said it would receive none of their sale proceeds."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "bill-of-rights-ratification",
+          "title": "1791: Why twelve proposals became ten amendments",
+          "subtitle": "A proposal and a ratified amendment are two different historical events.",
+          "source": "U.S. National Archives · Engrossed Bill of Rights",
+          "sourceURL": "https://www.archives.gov/milestone-documents/bill-of-rights",
+          "historicalDate": "1791-12-15",
+          "ideas": [
+            {
+              "title": "Read the proposal count closely",
+              "text": "The U.S. Congress proposed twelve amendments in September 1789. Articles three to twelve were ratified on 15 December 1791 and became the first ten amendments.",
+              "action": "Make a two-column annotation: twelve proposed, ten ratified in 1791."
+            },
+            {
+              "title": "Date the event, not just the paper",
+              "text": "One archive page can contain both the 1789 document date and the 1791 ratification date. They represent separate steps.",
+              "action": "Label a timeline with both verbs: “proposed” and “ratified”."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "How many proposed articles were ratified on 15 December 1791?",
+              "options": [
+                "Twelve",
+                "Two",
+                "Ten"
+              ],
+              "answer": 2,
+              "explanation": "Articles three through twelve were ratified together, making ten."
+            },
+            {
+              "question": "Why can the same source give 1789 and 1791?",
+              "options": [
+                "Proposal and ratification happened at different times",
+                "The archives list two alternate dates for one vote",
+                "The ratification happened before the proposal"
+              ],
+              "answer": 0,
+              "explanation": "The dates mark distinct steps in the process."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "check-the-extended-warranty",
+          "title": "Does the extra warranty cover the risk you care about?",
+          "subtitle": "Price the protection only after you check for overlap, exclusions and fees.",
+          "source": "U.S. Federal Trade Commission · Extended Warranties and Service Contracts",
+          "sourceURL": "https://consumer.ftc.gov/articles/extended-warranties-and-service-contracts",
+          "ideas": [
+            {
+              "title": "Compare the contracts side by side",
+              "text": "A service plan can cost extra and duplicate a warranty that comes with the product. Compare the start date, end date and covered failures rather than the headline number of years.",
+              "action": "Write down one failure covered only by the extra plan. If you cannot find one, ask for the terms."
+            },
+            {
+              "title": "Test the plan against a real claim",
+              "text": "Even a covered repair may involve a deductible or shipping charge. For a fictional one-claim example, a R600 plan and R250 deductible mean R850 paid before other costs.",
+              "action": "Pick the failure you are most concerned about and calculate the difference between paying for it with and without the plan."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "A R600 plan charges R250 for your one covered claim. What have you spent on the plan and claim together?",
+              "options": [
+                "R600",
+                "R850",
+                "R250"
+              ],
+              "answer": 1,
+              "explanation": "The premium and deductible both count, even though they are paid at different times."
+            },
+            {
+              "question": "Which detail matters most if drops are the main risk?",
+              "options": [
+                "Whether accidental damage is covered",
+                "The thickness of the brochure",
+                "Whether the plan has a longer name"
+              ],
+              "answer": 0,
+              "explanation": "Longer coverage is not useful for this risk if accidental damage is excluded."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A checkout screen offers a laptop service plan. You travel with the laptop, and a drop worries you more than a factory defect.",
+            "evidence": [
+              "The plan costs R600 and charges R250 per approved claim.",
+              "The included warranty covers defects for a year. The checkout summary does not mention drops."
+            ],
+            "question": "What do you do before checking out?",
+            "plays": [
+              [
+                "Read the full terms",
+                "Actual coverage",
+                "You find accidental damage excluded in this simulation.",
+                "How do you handle the risk the plan leaves out?",
+                [
+                  [
+                    "Set aside a repair fund",
+                    "You keep the money available for a repair, but a large loss may exceed it."
+                  ],
+                  [
+                    "Compare separate damage cover",
+                    "You can price the risk you care about, subject to that policy’s exclusions."
+                  ]
+                ]
+              ],
+              [
+                "Buy the add-on immediately",
+                "Speed",
+                "You finish checking out quickly but still do not know whether the main risk is covered.",
+                "What do you check the same day?",
+                [
+                  [
+                    "Check the exclusions and cancellation terms",
+                    "You learn whether the extra payment helps and whether cancellation is possible."
+                  ],
+                  [
+                    "Put only the receipt away",
+                    "You save a record but learn nothing about whether a claim would succeed."
+                  ]
+                ]
+              ],
+              [
+                "Decline and keep the cash",
+                "Flexibility",
+                "You avoid the fee and retain the risk of paying for a repair yourself.",
+                "What would make you revisit your choice?",
+                [
+                  [
+                    "Confirm a costly covered failure",
+                    "You can compare a written benefit against the cost of carrying the risk yourself."
+                  ],
+                  [
+                    "Wait for a bigger discount alone",
+                    "A lower price still does not help if the plan excludes the failure you care about."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "An extra plan has value only to the extent it covers a risk you want to transfer, at a cost you can justify."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "generator-carbon-monoxide-distance",
+          "title": "Why an open garage isn’t a safe generator spot",
+          "subtitle": "Make a carbon monoxide prevention plan before a power cut.",
+          "source": "CDC · Avoiding Carbon Monoxide Poisoning",
+          "sourceURL": "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+          "ideas": [
+            {
+              "title": "You can’t smell the warning",
+              "text": "Fuel-burning generators can produce carbon monoxide. The gas has no smell or colour, so noticing exhaust is not a reliable safety check.",
+              "action": "Before an outage, make sure everyone knows that no smell does not mean no risk."
+            },
+            {
+              "title": "Measure from the openings",
+              "text": "The CDC says to keep portable generators outdoors at least 20 feet, about 6 metres, from doors, windows and vents. An open garage or carport is not a substitute.",
+              "action": "Identify a potential outdoor location and check the distance to every nearby opening."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which situation follows the CDC distance guidance?",
+              "options": [
+                "In a garage with the door open",
+                "Outside next to a window",
+                "Outdoors at least 20 feet from doors, windows and vents"
+              ],
+              "answer": 2,
+              "explanation": "An open garage still isn’t an outdoor placement that meets the distance guidance."
+            },
+            {
+              "question": "Can you rely on smell to detect carbon monoxide?",
+              "options": [
+                "No",
+                "Yes, but only outdoors"
+              ],
+              "answer": 0,
+              "explanation": "Carbon monoxide is odourless. Prevention cannot rely on noticing a smell."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
