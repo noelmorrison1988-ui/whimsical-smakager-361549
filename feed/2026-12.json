@@ -2426,6 +2426,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "write-the-workshop-finish-line",
+          "title": "Write the workshop’s finish line first",
+          "subtitle": "Plan what people will do, not how many slides you’ll show.",
+          "source": "Rob Fitzpatrick and Devin Hunt · The Workshop Survival Guide",
+          "sourceURL": "https://www.workshopsurvival.com/",
+          "book": {
+            "id": "workshop-survival-guide",
+            "title": "The Workshop Survival Guide",
+            "author": "Rob Fitzpatrick and Devin Hunt",
+            "category": "Communication & Teaching",
+            "sourceURL": "https://www.workshopsurvival.com/"
+          },
+          "ideas": [
+            {
+              "title": "Use a verb you can see",
+              "text": "‘Understand feedback’ is hard to verify. ‘Rewrite a vague comment as one observable behaviour and a next step’ gives participants something to try and you something to check.",
+              "action": "Rewrite your next session’s goal as one action participants can demonstrate."
+            },
+            {
+              "title": "Pick the activity before the slides",
+              "text": "If the aim is to have a hard conversation, one paired rehearsal reveals more than another slide. If the task is comparing two options, a short worked example and a decision prompt might be enough.",
+              "action": "Block time for the activity and a quick debrief before filling in the explanation."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which is the clearest workshop outcome?",
+              "options": [
+                "Cover five rules",
+                "Understand the topic",
+                "Rewrite one unclear instruction so a partner can act on it"
+              ],
+              "answer": 2,
+              "explanation": "The rewrite is observable and lets the facilitator check that the skill transferred."
+            },
+            {
+              "question": "If people need to practise a conversation, what belongs on the agenda?",
+              "options": [
+                "A short rehearsal with feedback",
+                "More slides instead of practice",
+                "A longer introduction"
+              ],
+              "answer": 0,
+              "explanation": "A rehearsal lets people try the specific skill and adjust it before the session ends."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "netflix-retiring-the-dvd-service",
+          "title": "Netflix: How to retire a product people still use",
+          "subtitle": "A smaller customer base can still deserve a clear exit plan.",
+          "source": "Netflix Newsroom · Netflix DVD: The Final Season",
+          "sourceURL": "https://about.netflix.com/en/news/netflix-dvd-the-final-season",
+          "ideas": [
+            {
+              "title": "Separate viability from customer value",
+              "text": "Netflix said its DVD business had shrunk, making its desired service standard harder to maintain. That operational problem can coexist with real value for the customers who remain.",
+              "action": "For one legacy offer, list separately what customers would lose and what it takes to keep serving them."
+            },
+            {
+              "title": "Give people a date, not just a decision",
+              "text": "Netflix announced the plan in April and gave a specific date for final shipments. A clear transition date gives customers a chance to make alternative plans.",
+              "action": "Write a two-sentence retirement notice: what ends and when, then what customers can still do before then."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Why is low demand alone an incomplete retirement plan?",
+              "options": [
+                "It does not tell remaining customers what happens next",
+                "It guarantees the service is affordable",
+                "It means no active users remain"
+              ],
+              "answer": 0,
+              "explanation": "The demand trend informs the business decision, but customers still need transition information."
+            },
+            {
+              "question": "What should a retirement notice specify?",
+              "options": [
+                "Only why the business is changing",
+                "A firm cutoff and what users can do before it",
+                "A vague promise that service will continue"
+              ],
+              "answer": 1,
+              "explanation": "People can plan around a date and a concrete next step."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You run a small mail-order rental service. Orders have fallen, but a core group relies on it. These choices are fictional and not Netflix’s internal process.",
+            "evidence": [
+              "Order volumes have declined, increasing the cost per shipment.",
+              "Some customers have prepaid balances and rely on the service’s specialist catalogue."
+            ],
+            "question": "What do you do about the service?",
+            "plays": [
+              [
+                "Announce a sunset with notice",
+                "Customer continuity",
+                "Users get time to prepare, but you must run the service through the cutoff.",
+                "How do you handle balances?",
+                [
+                  [
+                    "Set a clear refund or credit process",
+                    "Customers know their options; the team needs a record of each resolution."
+                  ],
+                  [
+                    "Leave balances for support to handle case by case",
+                    "A quick announcement creates a slower and less consistent handover."
+                  ]
+                ]
+              ],
+              [
+                "Try a smaller service first",
+                "Test viability",
+                "A narrower offer may preserve value, but it needs a fixed decision date.",
+                "What decides whether the test continues?",
+                [
+                  [
+                    "Set a service and cost threshold upfront",
+                    "You can assess whether the smaller operation is viable without shifting the goalposts."
+                  ],
+                  [
+                    "Continue as long as some users complain",
+                    "The test can drift without showing whether remaining demand covers the cost."
+                  ]
+                ]
+              ],
+              [
+                "Stop new orders now",
+                "Limit new obligations",
+                "New commitments stop immediately, but existing customers still need answers.",
+                "How do you support current customers?",
+                [
+                  [
+                    "Notify them directly with a timeline",
+                    "They know what happens to their orders and when to contact support."
+                  ],
+                  [
+                    "Put a notice on the homepage only",
+                    "Customers who rarely visit may miss the change and assume their orders are unaffected."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Whether you narrow or close an offer, account for existing commitments separately from the decision to take on new ones.",
+            "result": "Netflix announced the closure in April 2023 and scheduled its final DVD shipments for 29 September 2023, citing the challenge of maintaining service as the business shrank."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "south-africa-day-of-reconciliation-1995",
+          "title": "1995: South Africa’s first Day of Reconciliation",
+          "subtitle": "Why a date with different meanings was kept and given a new civic purpose.",
+          "source": "South African Government · Day of Reconciliation",
+          "sourceURL": "https://www.gov.za/day-reconciliation",
+          "historicalDate": "1995-12-16",
+          "ideas": [
+            {
+              "title": "One date, different memories",
+              "text": "Before the democratic transition, 16 December held different meanings for Afrikaner and liberation struggle traditions. Those histories explain why the date was already significant.",
+              "action": "On a timeline, separate the date’s earlier meanings from the decision to keep it as a public holiday."
+            },
+            {
+              "title": "Keep the date, change its purpose",
+              "text": "South Africa first observed the renamed public holiday on 16 December 1995. The democratic government kept the date to promote reconciliation and national unity.",
+              "action": "Explain in one sentence what changed in 1995 without implying the underlying histories were erased."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "When was the public holiday first observed as the Day of Reconciliation?",
+              "options": [
+                "16 December 1995",
+                "27 April 1994",
+                "16 December 1961"
+              ],
+              "answer": 0,
+              "explanation": "The South African Government identifies 16 December 1995 as the first observance under the new name."
+            },
+            {
+              "question": "Why keep 16 December?",
+              "options": [
+                "To give an already significant date a purpose of reconciliation and unity",
+                "Because it marked the first democratic election",
+                "Because it had no historical associations"
+              ],
+              "answer": 0,
+              "explanation": "The date already mattered to different traditions; the holiday’s new purpose acknowledged that history."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "verify-changed-supplier-bank-details",
+          "title": "The supplier’s bank details changed. Do you pay?",
+          "subtitle": "Keep a genuine deadline from overriding a payment check.",
+          "source": "FBI · Business Email Compromise",
+          "sourceURL": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-email-compromise",
+          "ideas": [
+            {
+              "title": "Verify through a separate channel",
+              "text": "An expected invoice can still contain an unverified change. If bank details change, do not rely on the same email thread to confirm them.",
+              "action": "Call the supplier on a number you already know, not the number in the change request."
+            },
+            {
+              "title": "Record the check before releasing payment",
+              "text": "A short audit trail makes it clear which details were verified, when and by whom. If verification is pending, keep the payment on hold.",
+              "action": "Add a ‘verified by’ and ‘verified on’ field to your supplier change process."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which check is independent of the message?",
+              "options": [
+                "Replying to the sender",
+                "Calling the advertised number in the request",
+                "Calling the supplier using an established contact number"
+              ],
+              "answer": 2,
+              "explanation": "The established number does not rely on contact information from the request being checked."
+            },
+            {
+              "question": "What if the supplier cannot verify the change before cutoff?",
+              "options": [
+                "Release a small test payment",
+                "Hold payment and document the reason",
+                "Ask the same email address to resend the invoice"
+              ],
+              "answer": 1,
+              "explanation": "A missed cutoff is generally easier to address than sending money to an unverified account."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A regular supplier emails a familiar invoice with new bank details. The supplier says payment is due this afternoon.",
+            "evidence": [
+              "The invoice amount matches the purchase order, but the bank account differs from the supplier record.",
+              "The number already stored in your supplier record goes to voicemail."
+            ],
+            "question": "What do you do first?",
+            "plays": [
+              [
+                "Hold while you verify",
+                "Verification",
+                "You protect the funds and may miss the cutoff.",
+                "How do you manage the delay?",
+                [
+                  [
+                    "Tell your team the payment is pending verification",
+                    "The hold has an owner and the deadline can be managed."
+                  ],
+                  [
+                    "Wait without telling anyone",
+                    "A colleague might release the payment without seeing the warning."
+                  ]
+                ]
+              ],
+              [
+                "Ask a colleague to verify independently",
+                "Double check",
+                "A second reviewer can help, provided they do not use the details from the request.",
+                "What evidence do you require?",
+                [
+                  [
+                    "Confirmation from an established supplier contact",
+                    "You have a source separate from the message and can log the result."
+                  ],
+                  [
+                    "A second copy of the same invoice",
+                    "Matching documents do not independently confirm the bank change."
+                  ]
+                ]
+              ],
+              [
+                "Release payment to meet the deadline",
+                "Speed",
+                "The payment goes to an unverified account and may be difficult to recover.",
+                "What if the supplier says it never arrived?",
+                [
+                  [
+                    "Contact the bank immediately and preserve records",
+                    "The bank can advise on recovery steps while you document the incident."
+                  ],
+                  [
+                    "Wait for the next statement",
+                    "The delay can reduce your options for recovering funds."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Treat a bank change as a separate approval from the invoice. Verify it independently before releasing funds."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "spot-fibre-in-an-ordinary-meal",
+          "title": "Spot fibre in a meal you already eat",
+          "subtitle": "Look for plant foods you can swap in without changing the whole menu.",
+          "source": "CDC · Healthy eating tips",
+          "sourceURL": "https://www.cdc.gov/nutrition/features/healthy-eating-tips.html",
+          "ideas": [
+            {
+              "title": "Start with familiar sources",
+              "text": "Beans, lentils, whole grains, vegetables, fruit, nuts and seeds all provide dietary fibre. It supports digestive health.",
+              "action": "Pick one meal and identify which ingredients supply fibre."
+            },
+            {
+              "title": "Change one ingredient",
+              "text": "A soup can stay a soup when you add lentils. Oats can still be breakfast when you add berries. You don’t need to replace the entire dish.",
+              "action": "Think of one meal you cook regularly and name one fibre-containing ingredient that would fit."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which ingredient adds fibre to a soup?",
+              "options": [
+                "Lentils",
+                "Butter",
+                "Table salt"
+              ],
+              "answer": 0,
+              "explanation": "Lentils are legumes and a source of dietary fibre."
+            },
+            {
+              "question": "Which breakfast is built around a whole grain?",
+              "options": [
+                "Boiled egg",
+                "Plain yoghurt",
+                "Oats"
+              ],
+              "answer": 2,
+              "explanation": "Oats are a whole grain and a source of fibre."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
