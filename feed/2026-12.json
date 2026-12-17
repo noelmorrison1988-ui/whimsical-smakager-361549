@@ -2768,6 +2768,353 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "judge-the-call-before-the-result",
+          "title": "Judge the call before you know the result",
+          "subtitle": "Give your future self a fair record of why you chose.",
+          "source": "Portfolio · How to Decide by Annie Duke",
+          "sourceURL": "https://www.penguinrandomhouse.com/books/610848/how-to-decide-by-annie-duke/",
+          "ideas": [
+            {
+              "title": "Write down what you know now",
+              "text": "An outcome can make a choice look obvious in hindsight. Keep a short record of the evidence and uncertainty you actually faced.",
+              "action": "Before your next decision, write your choice, two supporting facts and one uncertainty."
+            },
+            {
+              "title": "Set a review signal",
+              "text": "Decide in advance what would make you stick with the choice or reverse it. Then a good or bad day alone won’t rewrite the rule.",
+              "action": "Complete this sentence: I will review this choice on [date], or earlier if [signal]."
+            },
+            {
+              "title": "Respect a lucky win",
+              "text": "A good result can come from a weak decision, just as a careful choice can end badly. Look for patterns across several decisions.",
+              "action": "At review, rate the reasoning and the outcome separately."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "A supplier turns out great despite you skipping every reference check. What does that prove?",
+              "options": [
+                "Skipping checks was a sound rule",
+                "This outcome was good, but the reasoning still needs review",
+                "The references could never have mattered"
+              ],
+              "answer": 1,
+              "explanation": "One favourable outcome does not establish that the decision was well made."
+            },
+            {
+              "question": "Which note is most useful later?",
+              "options": [
+                "I knew it would work",
+                "Everyone was confident",
+                "We chose B based on two quotes; we’ll reconsider if lead time doubles"
+              ],
+              "answer": 2,
+              "explanation": "The note records both the evidence and a condition that would change the choice."
+            }
+          ],
+          "book": {
+            "id": "how-to-decide",
+            "title": "How to Decide",
+            "author": "Annie Duke",
+            "category": "Decision-Making",
+            "sourceURL": "https://www.penguinrandomhouse.com/books/610848/how-to-decide-by-annie-duke/"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "microsoft-office-ipad-free-and-paid",
+          "title": "Microsoft on iPad: What should be free?",
+          "subtitle": "Separate a useful first experience from the features people pay for.",
+          "source": "Microsoft · Office for iPad launch, March 2014",
+          "sourceURL": "https://www.microsoft.com/en-us/copilot/blog/2014/03/27/announcing-the-office-you-love-now-on-the-ipad/",
+          "ideas": [
+            {
+              "title": "Give the free tier a real job",
+              "text": "At launch, Microsoft allowed people to view documents and present slides for free on iPad. Editing and creating required an Office 365 subscription.",
+              "action": "Name one task your free user could finish without a sales call or upgrade."
+            },
+            {
+              "title": "Track the reason to upgrade",
+              "text": "Downloads tell you about reach, not whether users value the paid feature. For a tiered product, measure the path from completing a free task to using a paid feature.",
+              "action": "Write down the first free success and first paid success as two separate events."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What required Office 365 at the March 2014 iPad launch?",
+              "options": [
+                "Reading a Word document",
+                "Creating or editing a document",
+                "Downloading the app"
+              ],
+              "answer": 1,
+              "explanation": "Reading, viewing and presenting were available free at launch; creation and editing required a subscription."
+            },
+            {
+              "question": "Which measure best tests whether paid editing is useful?",
+              "options": [
+                "How many people visit the download page",
+                "How many installers recognise the logo",
+                "How many active free users upgrade and then complete an edit"
+              ],
+              "answer": 2,
+              "explanation": "This measures a move from real free use to value from the specific paid feature."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: Imagine deciding where to draw the free/paid line for an iPad document app. You need people to try it while giving paying users a clear reason to subscribe.",
+            "evidence": [
+              "Reading shared documents is an immediate use case.",
+              "Creation and editing take more investment and can support a paid product."
+            ],
+            "question": "What do you offer at launch?",
+            "plays": [
+              [
+                "Make viewing free and editing paid",
+                "Conversion",
+                "People can try it immediately, but some discover the boundary at an awkward moment.",
+                "Where do you explain the limit?",
+                [
+                  [
+                    "At the first editing prompt",
+                    "The paid action is clear, but users may feel interrupted."
+                  ],
+                  [
+                    "On the onboarding screen",
+                    "Users see the limit early, although some skip the explanation."
+                  ]
+                ]
+              ],
+              [
+                "Offer a limited full-feature trial",
+                "Demonstrated value",
+                "People can finish their first edit, but the upcoming cutoff can surprise them.",
+                "How do you manage the end of the trial?",
+                [
+                  [
+                    "Show when it ends and keep viewing free",
+                    "People can still access files and know what changes."
+                  ],
+                  [
+                    "Remove the app experience at expiration",
+                    "The boundary is simple for the team but interrupts access to work."
+                  ]
+                ]
+              ],
+              [
+                "Require payment before use",
+                "Paid intent",
+                "You filter for paying customers early but learn less about people unwilling to pay upfront.",
+                "How will prospects judge fit before paying?",
+                [
+                  [
+                    "Publish a realistic workflow demo",
+                    "People can judge a common use case without signing in."
+                  ],
+                  [
+                    "Lead with a broad feature list",
+                    "It saves production time but leaves how the app works less clear."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Design the free tier to prove something real, and measure the first successful paid task rather than the download alone.",
+            "result": "In March 2014 Microsoft released Word, Excel and PowerPoint for iPad. People could read, view and present for free. Editing and creating documents required an Office 365 subscription at launch."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "wright-flyer-four-powered-flights",
+          "title": "1903: The Wright brothers flew four times",
+          "subtitle": "The famous 12-second flight was just the first test that morning.",
+          "source": "U.S. National Park Service · Four Powered Flights",
+          "sourceURL": "https://www.nps.gov/places/3-four-powered-flights.htm",
+          "ideas": [
+            {
+              "title": "The first flight lasted 12 seconds",
+              "text": "On 17 December 1903, Orville Wright piloted the first flight. The Flyer travelled 120 feet, about 37 metres.",
+              "action": "Picture a 37-metre marker to put that first flight in scale."
+            },
+            {
+              "title": "The fourth test went much farther",
+              "text": "The brothers made four powered flights that morning. On the fourth, Wilbur covered 852 feet in 59 seconds. The first result mattered, but the repeated flights showed more than the first alone.",
+              "action": "For a project you’re trying, name one measurement you’ll record on every attempt."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What happened on 17 December 1903?",
+              "options": [
+                "The Wright brothers made four powered flights",
+                "The first flight lasted 59 seconds",
+                "Only one test ever left the ground"
+              ],
+              "answer": 0,
+              "explanation": "The brothers made four successful powered flights that morning."
+            },
+            {
+              "question": "Which numbers describe the first flight?",
+              "options": [
+                "59 seconds and 852 feet",
+                "12 seconds and 120 feet",
+                "15 seconds and 200 feet"
+              ],
+              "answer": 1,
+              "explanation": "Orville’s first flight covered 120 feet in 12 seconds. The other figures describe later flights."
+            }
+          ],
+          "historicalDate": "1903-12-17"
+        },
+        {
+          "track": "decisions",
+          "slug": "minimum-seats-before-you-book",
+          "title": "How many paid seats justify the booking?",
+          "subtitle": "Calculate the commitment threshold, then decide when to trigger it.",
+          "source": "U.S. Small Business Administration · Break-even point calculator",
+          "sourceURL": "https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/",
+          "ideas": [
+            {
+              "title": "Count what each seat leaves behind",
+              "text": "In this fictional event, a R300 ticket uses R100 in per-person costs. Each sale contributes R200 toward the fixed venue bill.",
+              "action": "Subtract the per-person costs from the ticket price before counting seats."
+            },
+            {
+              "title": "Turn the threshold into a deadline",
+              "text": "If the venue costs R1,400, seven paid seats cover the costs stated in this exercise. Interest is not payment, and additional costs would raise the target.",
+              "action": "Pick a deadline before a deposit becomes non-refundable. Set the threshold in paid seats, not expressions of interest."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does each R300 seat contribute after R100 in per-person costs?",
+              "options": [
+                "R100",
+                "R200",
+                "R300"
+              ],
+              "answer": 1,
+              "explanation": "R300 minus R100 leaves R200 to cover the venue."
+            },
+            {
+              "question": "How many paid seats cover the R1,400 fixed cost in this scenario?",
+              "options": [
+                "Five",
+                "Six",
+                "Seven"
+              ],
+              "answer": 2,
+              "explanation": "R1,400 divided by R200 is seven seats. This covers stated costs, not omitted costs or profit."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You’re planning a Saturday class. A venue costs R1,400 and won’t keep the slot without a decision on Thursday. Five seats are paid for by Wednesday.",
+            "evidence": [
+              "Each R300 ticket carries R100 in variable costs, leaving R200 for the venue.",
+              "Two people said they’re interested but haven’t paid. Assume a smaller venue would have the same per-person cost."
+            ],
+            "question": "What would you do before committing?",
+            "plays": [
+              [
+                "Wait for seven paid seats",
+                "Limit downside",
+                "You avoid turning interest into a commitment, but the venue might give up the slot.",
+                "If Thursday arrives with six paid seats, what do you do?",
+                [
+                  [
+                    "Request a no-penalty extension",
+                    "An extension buys time only if the venue agrees."
+                  ],
+                  [
+                    "Move the date with a refund option",
+                    "You avoid this commitment but could lose attendees."
+                  ]
+                ]
+              ],
+              [
+                "Book with five paid seats",
+                "Secure the date",
+                "You lock in the date but leave R400 of stated costs uncovered at current sales.",
+                "How do you handle the shortfall?",
+                [
+                  [
+                    "Approve a R400 loss limit",
+                    "You know the maximum shortfall at five paid seats if other costs and sales stay unchanged."
+                  ],
+                  [
+                    "Assume the interested people will pay",
+                    "You retain the same exposure until their payments arrive."
+                  ]
+                ]
+              ],
+              [
+                "Price a smaller space",
+                "Lower fixed cost",
+                "A less expensive room can change the threshold, but it might restrict capacity or change the experience.",
+                "What criterion do you use to choose the room?",
+                [
+                  [
+                    "Confirm fit and a cost of R1,000 or less",
+                    "Five paid seats can cover the stated costs if the variable cost stays unchanged."
+                  ],
+                  [
+                    "Take any room below R1,400",
+                    "A smaller bill helps, but a R1,200 room would still need six seats."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Use paid demand and a deadline to decide when to take on a fixed cost. Include a margin for costs you haven’t yet priced."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "bring-fresh-air-into-shared-rooms",
+          "title": "Make a shared room less stuffy",
+          "subtitle": "Outdoor air and filtration can help lower airborne virus levels indoors.",
+          "source": "CDC · Taking Steps for Cleaner Air for Respiratory Virus Prevention",
+          "sourceURL": "https://www.cdc.gov/respiratory-viruses/prevention/air-quality.html",
+          "ideas": [
+            {
+              "title": "Bring in outside air when it’s safe",
+              "text": "Opening a window or door can bring in fresh outdoor air, which can lower the concentration of particles people breathe out. It reduces risk rather than eliminating it.",
+              "action": "Before people arrive, check whether you can safely open a window or use an exhaust fan that vents outside."
+            },
+            {
+              "title": "Use filtration when windows are not practical",
+              "text": "If outdoor air quality is poor or opening windows isn’t safe, the CDC lists portable HEPA cleaners as another way to improve indoor air.",
+              "action": "Check that the cleaner is suitable for your room size rather than assuming any unit will do."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What can fresh outdoor air do in an occupied room?",
+              "options": [
+                "Lower the concentration of airborne particles",
+                "Guarantee nobody gets sick",
+                "Replace all other precautions"
+              ],
+              "answer": 0,
+              "explanation": "Ventilation can dilute airborne particles; it can’t eliminate the risk."
+            },
+            {
+              "question": "What is an option when it isn’t safe to open windows?",
+              "options": [
+                "An air freshener",
+                "A portable HEPA cleaner sized for the room",
+                "A fan recirculating air by itself"
+              ],
+              "answer": 1,
+              "explanation": "The CDC lists portable HEPA filtration as a way to remove particles indoors."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
