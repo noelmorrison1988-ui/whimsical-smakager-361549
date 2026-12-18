@@ -3115,6 +3115,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "explain-the-why-before-the-how",
+          "title": "Explain the why before the how",
+          "subtitle": "Give the listener a reason to care before asking them to absorb detail.",
+          "source": "Lee LeFever · The Art of Explanation",
+          "sourceURL": "https://leelefever.com/art-explanation/",
+          "book": {
+            "id": "the-art-of-explanation",
+            "title": "The Art of Explanation",
+            "author": "Lee LeFever",
+            "category": "Communication",
+            "sourceURL": "https://leelefever.com/art-explanation/"
+          },
+          "ideas": [
+            {
+              "title": "Open on a familiar problem",
+              "text": "If a colleague has never used your reconciliation sheet, start with the duplicate payment it helps them catch, not with the formula behind the orange cell.",
+              "action": "Rewrite the opening of one explanation around a problem the listener recognises."
+            },
+            {
+              "title": "Check what landed",
+              "text": "A polite nod tells you very little. If your colleague can point to the next action on a fresh example, you have a better signal that the explanation worked.",
+              "action": "Show a second example and ask what they would do next."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What should come before a tour of spreadsheet formulas?",
+              "options": [
+                "A problem the listener recognises",
+                "A glossary of every field",
+                "A transcript of the design meeting"
+              ],
+              "answer": 0,
+              "explanation": "The problem makes the details worth learning."
+            },
+            {
+              "question": "Which response better tests understanding?",
+              "options": [
+                "They say it makes sense",
+                "They work through a new example",
+                "They remember the presenter’s job title"
+              ],
+              "answer": 1,
+              "explanation": "Applying the idea in a new example tests more than agreement."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "lego-sell-the-operation-keep-the-brand",
+          "title": "LEGO: Keep the brand, sell the operation",
+          "subtitle": "A business can fit your brand without needing to sit on your balance sheet.",
+          "source": "The LEGO Group · 2005 Annual Report",
+          "sourceURL": "https://www.lego.com/cdn/cs/aboutus/assets/blt6eacf5a8b7af1359/Annual_Report_2005_ENG.pdf#page=13",
+          "ideas": [
+            {
+              "title": "Brand fit is not operating fit",
+              "text": "A theme park can make the brick brand tangible and still need expertise and capital that a toy maker could use elsewhere.",
+              "action": "Name one adjacent activity that fits your brand but strains your operations."
+            },
+            {
+              "title": "Separate the assets",
+              "text": "Ownership, day-to-day operation and brand exposure can be negotiated separately. A sale does not need to answer every question about the brand relationship.",
+              "action": "List what you would keep, transfer and protect in a partnership."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What was the distinction in the LEGOLAND case?",
+              "options": [
+                "The parks had no brand connection",
+                "The parks fit the brand but were outside core operations",
+                "LEGO stopped producing toys"
+              ],
+              "answer": 1,
+              "explanation": "The annual report distinguishes the parks from LEGO’s core business."
+            },
+            {
+              "question": "What would make a sale comparison useful?",
+              "options": [
+                "Only compare sale price",
+                "Only compare yearly attendance",
+                "Compare cash, future commitments and control"
+              ],
+              "answer": 2,
+              "explanation": "The ownership decision affects capital and influence after closing."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation based on the LEGO case: you run a construction-toy company and also own its theme parks. The toy division needs investment, and the parks need capital of their own.",
+            "evidence": [
+              "The parks bring the product to life, but operating them requires different people and assets.",
+              "A specialist operator is interested; any price or terms in this exercise would be hypothetical."
+            ],
+            "question": "How would you free up capital without unnecessarily losing the brand connection?",
+            "plays": [
+              [
+                "Keep and operate the parks",
+                "CONTROL",
+                "You keep the full guest experience, but future investment competes with the toy division.",
+                "Where would you draw the spending line?",
+                [
+                  [
+                    "Ring-fence investment for toys",
+                    "The company protects its core investment but may need to defer park upgrades."
+                  ],
+                  [
+                    "Fund the strongest projects in either division",
+                    "Parks can win capital, but both divisions need comparable forecasts and risk assumptions."
+                  ]
+                ]
+              ],
+              [
+                "Sell the operation and keep a stake",
+                "PARTNERSHIP",
+                "The operator takes the day-to-day burden while you retain some financial exposure.",
+                "What would you negotiate first?",
+                [
+                  [
+                    "Define guest experience and brand standards",
+                    "Both parties know what to maintain after the transfer."
+                  ],
+                  [
+                    "Maximise the price and defer brand terms",
+                    "You gain negotiating room on cash today but lose leverage over standards later."
+                  ]
+                ]
+              ],
+              [
+                "Sell outright with a licence",
+                "LIQUIDITY",
+                "You can reduce capital exposure further but have less ownership influence.",
+                "How would you monitor the licensed brand?",
+                [
+                  [
+                    "Set review and renewal rights",
+                    "You can check performance against agreed standards."
+                  ],
+                  [
+                    "Use an unrestricted long licence",
+                    "The deal may be easier to close, but changing course later could be difficult."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Decide which part of an adjacent business you need to own and which part you merely need protected.",
+            "result": "LEGO sold its direct ownership and operation of the LEGOLAND parks in 2005 and retained a smaller financial stake in the combined parks business."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "migrant-worker-convention-adopted",
+          "title": "1990: The UN adopts the migrant workers convention",
+          "subtitle": "Adoption and entry into force are separate milestones.",
+          "source": "United Nations Treaty Collection · Migrant Workers Convention",
+          "sourceURL": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=4&clang=_en&mtdsg_no=IV-13&src=TREATY",
+          "historicalDate": "1990-12-18",
+          "ideas": [
+            {
+              "title": "Adoption fixes the text",
+              "text": "On 18 December 1990, the General Assembly adopted a convention on the rights of migrant workers and their family members. Adoption did not make every UN member a party.",
+              "action": "Find the adoption date before adding a treaty to a timeline."
+            },
+            {
+              "title": "Ratification changes the status",
+              "text": "The convention entered into force on 1 July 2003. The UN Treaty Collection tracks which countries have joined separately from recording the text’s adoption.",
+              "action": "Label adoption and entry into force as separate milestones."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What happened on 18 December 1990?",
+              "options": [
+                "The convention was adopted",
+                "The convention entered into force",
+                "Every member ratified it"
+              ],
+              "answer": 0,
+              "explanation": "The General Assembly adopted the text in 1990; entry into force came in 2003."
+            },
+            {
+              "question": "Where should you verify whether a country is a party?",
+              "options": [
+                "A news headline about adoption",
+                "The treaty’s official status record",
+                "The date the treaty was drafted"
+              ],
+              "answer": 1,
+              "explanation": "The status record lists country actions, such as ratification or accession."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "test-copy-within-each-channel",
+          "title": "Did the email win, or did the audience?",
+          "subtitle": "Compare versions within each audience rather than giving each its own audience.",
+          "source": "NIST/SEMATECH · Randomized Block Designs",
+          "sourceURL": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+          "ideas": [
+            {
+              "title": "Do not confuse message and segment",
+              "text": "If warm leads see A and cold leads see B, a gap could come from the lead type, the message or both.",
+              "action": "Write down the biggest existing difference between the groups."
+            },
+            {
+              "title": "Split inside each segment",
+              "text": "Randomly assign both versions within warm leads and again within cold leads. Keep the follow-up window and success measure the same.",
+              "action": "Sketch a four-cell plan before sending anything."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which design helps separate copy from lead type?",
+              "options": [
+                "A to warm leads and B to cold leads",
+                "Randomly split warm and cold leads separately",
+                "Give A a longer follow-up period"
+              ],
+              "answer": 1,
+              "explanation": "Both versions get tested within each audience."
+            },
+            {
+              "question": "Why choose bookings as the metric before sending?",
+              "options": [
+                "To guarantee more wins",
+                "To make a small sample conclusive",
+                "To avoid switching to whichever metric looks better"
+              ],
+              "answer": 2,
+              "explanation": "A predefined measure makes the comparison easier to interpret."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional simulation: a sales team has two emails and a list of warm referrals and cold prospects. It has one week to compare the emails.",
+            "evidence": [
+              "Warm referrals usually book more often than cold prospects.",
+              "The team can randomly divide each audience and use one booking window."
+            ],
+            "question": "How would you compare the emails before choosing the default?",
+            "plays": [
+              [
+                "Send A to warm and B to cold",
+                "SPEED",
+                "A looks better, but A had the warmer audience.",
+                "Will you reuse A for cold prospects?",
+                [
+                  [
+                    "Run a fresh split among cold prospects",
+                    "You collect a comparison that can inform that specific audience."
+                  ],
+                  [
+                    "Use A everywhere",
+                    "You may be scaling what the audience contributed rather than what the email did."
+                  ]
+                ]
+              ],
+              [
+                "Split both audiences separately",
+                "FAIR COMPARISON",
+                "You can compare like with like, but some cells have very few bookings.",
+                "How do you handle a narrow lead?",
+                [
+                  [
+                    "Extend under the same rules",
+                    "More observations may help separate signal from chance."
+                  ],
+                  [
+                    "Call it conclusive after one booking",
+                    "You get a quick decision at the cost of confidence."
+                  ]
+                ]
+              ],
+              [
+                "Test on referrals only",
+                "FOCUS",
+                "Both versions face similar leads, but the result only directly speaks to referrals.",
+                "How will you label the result?",
+                [
+                  [
+                    "Referral evidence only",
+                    "The claim stays within the audience tested."
+                  ],
+                  [
+                    "Best email for every lead",
+                    "The claim extends beyond your evidence."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Randomise within meaningful groups and match your conclusion to the audience you actually tested."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "caffeine-and-the-sleep-window",
+          "title": "That afternoon coffee can follow you to bed",
+          "subtitle": "Caffeine timing is one variable to notice when sleep feels less refreshing.",
+          "source": "CDC · About Sleep",
+          "sourceURL": "https://www.cdc.gov/sleep/about/",
+          "ideas": [
+            {
+              "title": "Notice timing, not just the drink",
+              "text": "The CDC includes avoiding caffeine in the afternoon or evening among its sleep habits. Coffee is not the only drink worth counting: check labels on tea, cola and energy drinks too.",
+              "action": "Note the time of your last caffeinated drink on a normal day."
+            },
+            {
+              "title": "Count quality as well as hours",
+              "text": "A long window in bed is not the same as uninterrupted, refreshing sleep. A diary can capture both the schedule and how the night felt.",
+              "action": "Record bedtime, wake time and whether you felt refreshed alongside caffeine timing."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which habit does the CDC list for better sleep?",
+              "options": [
+                "Avoid caffeine in the afternoon or evening",
+                "Switch from coffee to any energy drink",
+                "Judge sleep by time in bed alone"
+              ],
+              "answer": 0,
+              "explanation": "The CDC calls out caffeine timing, regardless of the drink."
+            },
+            {
+              "question": "Which detail adds information beyond hours in bed?",
+              "options": [
+                "The brand of pillowcase",
+                "Whether sleep was interrupted or refreshing",
+                "How many unread emails you had"
+              ],
+              "answer": 1,
+              "explanation": "Sleep quality includes how continuous and refreshing it was."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
