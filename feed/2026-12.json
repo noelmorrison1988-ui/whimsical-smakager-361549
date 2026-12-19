@@ -3457,6 +3457,358 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "map-the-customer-handoff",
+          "title": "Map the bit your customer has to do",
+          "subtitle": "Follow one customer goal across teams instead of drawing another org chart.",
+          "source": "O’Reilly · Jim Kalbach, Mapping Experiences",
+          "sourceURL": "https://www.oreilly.com/library/view/mapping-experiences-3rd/0642572266486/",
+          "ideas": [
+            {
+              "title": "Start with a finish line",
+              "text": "A repair customer wants a working device back, not a ticket marked closed. A map that stops at the ticket can hide the trip back to the shop or a repeat fault.",
+              "action": "Name one customer goal and write down what observable event tells you they reached it."
+            },
+            {
+              "title": "Put customer and staff steps side by side",
+              "text": "If a customer repeats their details to three people, each team might think its own step worked. The friction only appears when you join the steps together.",
+              "action": "Make two rows: what the customer does and what the organisation does. Circle the first handoff that makes the customer repeat work."
+            },
+            {
+              "title": "Mark the bits you guessed",
+              "text": "A confident-looking map is not evidence. If nobody has watched customers use the returns page, the map should say that rather than quietly assuming where they get stuck.",
+              "action": "Mark one assumption and check it with an observation or a short customer conversation."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What is the best endpoint for a repair journey map?",
+              "options": [
+                "A technician closes the ticket",
+                "The customer gets the repaired device and can use it",
+                "The weekly report is sent"
+              ],
+              "answer": 1,
+              "explanation": "Use the outcome the customer came for, not the internal milestone."
+            },
+            {
+              "question": "What should you do when staff disagree about a step nobody has observed?",
+              "options": [
+                "Give each team a separate map",
+                "Pick the version from the most senior person",
+                "Mark the uncertainty and observe a real example"
+              ],
+              "answer": 2,
+              "explanation": "A useful map shows where evidence is still missing."
+            }
+          ],
+          "book": {
+            "id": "mapping-experiences",
+            "title": "Mapping Experiences",
+            "author": "Jim Kalbach",
+            "category": "Customer Experience",
+            "sourceURL": "https://www.oreilly.com/library/view/mapping-experiences-3rd/0642572266486/"
+          },
+          "clip": {
+            "id": "iRq-JSCsB6Y",
+            "title": "Jim Kalbach: Mapping Experiences: From Insight to Action",
+            "channel": "CraftHub Events"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "separate-ownership-keep-continuity",
+          "title": "eBay and PayPal: What stays connected after a split?",
+          "subtitle": "A spin-off changes ownership; it doesn’t make shared operations disappear.",
+          "source": "PayPal Form 8-K · SEC EDGAR",
+          "sourceURL": "https://www.sec.gov/Archives/edgar/data/1633917/000119312515257121/d93601d8k.htm",
+          "ideas": [
+            {
+              "title": "Separate ownership from operations",
+              "text": "eBay and PayPal became separate companies in 2015, but the filing lists agreements for the relationship after separation. These are two distinct decisions: who owns the business and how the businesses keep working together.",
+              "action": "For two units you know, list one thing that can separate quickly and one that needs a handover."
+            },
+            {
+              "title": "Specify what stops and when",
+              "text": "A transition agreement can keep a dependent service running while its replacement is built. Without a named owner and exit criteria, a temporary handover can quietly become permanent.",
+              "action": "Choose one shared service and write a test for when the receiving team can take it over."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Why can two independent companies still need a transition agreement?",
+              "options": [
+                "Shared services may still be needed during a handover",
+                "Separation automatically removes dependencies",
+                "An agreement means they have the same owners"
+              ],
+              "answer": 0,
+              "explanation": "The legal change and the operational handover run on different clocks."
+            },
+            {
+              "question": "What is a stronger exit condition for a temporary service?",
+              "options": [
+                "Everyone wants to finish by Friday",
+                "The receiving team handles a full cycle and successfully tests exceptions",
+                "The linked service has a new name"
+              ],
+              "answer": 1,
+              "explanation": "A demonstrated capability gives both parties a concrete reason to end the temporary arrangement."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation inspired by the eBay–PayPal separation. You run a fictional marketplace preparing to spin off its payments team. How would you protect merchants while giving each team room to operate?",
+            "evidence": [
+              "Most existing merchants use the shared checkout. The teams still share a dispute queue.",
+              "The payments team wants to serve other marketplaces. Building separate dispute tooling will take months."
+            ],
+            "question": "What would you separate first?",
+            "plays": [
+              [
+                "Split ownership now; maintain the shared queue temporarily",
+                "Continuity",
+                "Merchants keep a single route for disputes, but both teams can still delay a case.",
+                "How will you end the shared queue?",
+                [
+                  [
+                    "Require a passed handover test",
+                    "The successor team handles sample disputes and owns escalations before access changes."
+                  ],
+                  [
+                    "Set a date with no readiness check",
+                    "The date is clear, but unresolved cases may have no owner on switch day."
+                  ]
+                ]
+              ],
+              [
+                "Separate everything on the same day",
+                "Independence",
+                "Each team controls its own priorities earlier, but the untested queue is the weak link.",
+                "How do you protect disputes already open?",
+                [
+                  [
+                    "Reconcile and assign each open case",
+                    "The teams know who owes each customer a reply through cutover."
+                  ],
+                  [
+                    "Ask customers to resubmit open cases",
+                    "You save some transfer work but hand the cost of the split to merchants."
+                  ]
+                ]
+              ],
+              [
+                "Pilot a separate queue before the ownership split",
+                "Evidence",
+                "You get a smaller real-world test, though the split may take longer.",
+                "What evidence decides whether the pilot grows?",
+                [
+                  [
+                    "Track lost cases and resolution time",
+                    "You see whether the new team can sustain service as volume rises."
+                  ],
+                  [
+                    "Count how many new logins were created",
+                    "Setup looks busy, but you learn little about handling a disputed payment."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Treat legal separation, customer continuity and operational independence as separate milestones.",
+            "result": "eBay completed the distribution and separation on 17 July 2015. PayPal’s filing lists agreements covering transition services and payments after separation."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "valley-forge-march-in",
+          "title": "1777: Valley Forge was built, not found",
+          "subtitle": "The Continental Army reached its winter quarters on 19 December and still had to make them liveable.",
+          "source": "U.S. National Park Service · Valley Forge journals and general orders",
+          "sourceURL": "https://www.nps.gov/articles/000/journals-of-valley-forge-dec.htm",
+          "ideas": [
+            {
+              "title": "Arrival was the start of another job",
+              "text": "The army marched into Valley Forge on 19 December 1777, beginning its winter encampment. Arrival did not mean permanent shelter was already waiting. The troops had to build huts.",
+              "action": "Put the march, the start of construction and winter occupation in order. Avoid treating them as a single event."
+            },
+            {
+              "title": "Orders and journals answer different questions",
+              "text": "The entries collected by the National Park Service include military orders and first-person accounts. Orders show what commanders wanted done; personal accounts show what one person noticed or endured.",
+              "action": "When reading one historical source, ask whether it describes a plan, an observation or a later interpretation."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does 19 December 1777 mark at Valley Forge?",
+              "options": [
+                "The end of the winter encampment",
+                "The army’s arrival and beginning of the encampment",
+                "The end of the American Revolutionary War"
+              ],
+              "answer": 1,
+              "explanation": "The date marks the beginning of the encampment, not its outcome."
+            },
+            {
+              "question": "What does a military order establish most directly?",
+              "options": [
+                "What its author intended people to do",
+                "What happened in every camp",
+                "How each soldier felt about the order"
+              ],
+              "answer": 0,
+              "explanation": "An order records an instruction. You need other evidence to establish how it played out."
+            }
+          ],
+          "historicalDate": "1777-12-19"
+        },
+        {
+          "track": "decisions",
+          "slug": "test-the-scale-before-switching",
+          "title": "Did the fill weight change or did the scales?",
+          "subtitle": "Check your measurement before you change a process.",
+          "source": "NIST/SEMATECH · Engineering Statistics Handbook: Variability",
+          "sourceURL": "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc114.htm",
+          "ideas": [
+            {
+              "title": "Same gauge, same item",
+              "text": "Weighing the same pack several times on one scale shows short-term spread in the readings. Similar readings do not prove the scale is right: it could consistently read high.",
+              "action": "For one important metric, decide how you would distinguish inconsistent readings from a consistent offset."
+            },
+            {
+              "title": "Change one thing at a time",
+              "text": "Readings taken across days or with different handling may vary more than consecutive readings. A stable check item gives you something to compare without also changing the product.",
+              "action": "Use the same reference across two instruments or days, and record which conditions changed."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "The scale repeats a reading but disagrees with a known reference. What might be wrong?",
+              "options": [
+                "Nothing, because the readings match each other",
+                "The scale may be precise but systematically off",
+                "The pack must have changed weight between readings"
+              ],
+              "answer": 1,
+              "explanation": "Repeatability tells you how tightly readings cluster, not whether they agree with the reference."
+            },
+            {
+              "question": "What first test helps isolate a difference between two scales?",
+              "options": [
+                "Use different packs for each scale",
+                "Ask which scale was more expensive",
+                "Measure the same known reference on both scales"
+              ],
+              "answer": 2,
+              "explanation": "Holding the reference constant helps separate instrument effects from differences between packs."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional simulation. You pack coffee in 250 g bags. The new bench scale shows the same sealed test bag as 246 g; the old scale shows 250 g. You have a collection deadline this afternoon.",
+            "evidence": [
+              "The difference is 4 g for the same bag. Neither scale has been checked today.",
+              "A verified reference mass is available and the affected batch can be held separately."
+            ],
+            "question": "What do you do before changing the filler?",
+            "plays": [
+              [
+                "Retest both scales with the known reference",
+                "Measurement",
+                "You can compare readings against a stable value instead of guessing which scale is right.",
+                "If just one scale fails the check, what next?",
+                [
+                  [
+                    "Set it aside and reassess the batch on verified equipment",
+                    "You learn which bags, if any, need rework without changing a possibly good filler."
+                  ],
+                  [
+                    "Average the readings from both scales",
+                    "The average still includes a known suspect reading and can conceal the offset."
+                  ]
+                ]
+              ],
+              [
+                "Turn up the filler based on the new scale",
+                "Speed",
+                "Production continues, but the extra fill could be correcting a scale error rather than a packing problem.",
+                "The old scale now reads 254 g. What do you do?",
+                [
+                  [
+                    "Hold the changed batch and verify the gauges",
+                    "You separate the new production from the original batch and can decide what to recheck."
+                  ],
+                  [
+                    "Keep packing until the target looks steady",
+                    "Steady readings make the change look controlled without showing it was necessary."
+                  ]
+                ]
+              ],
+              [
+                "Hold the affected batch and check yesterday’s records",
+                "Containment",
+                "The suspect batch stays out of dispatch. Yesterday’s paperwork may show a pattern but cannot verify either scale today.",
+                "Collection time is approaching. What earns release?",
+                [
+                  [
+                    "Check the reference and verify the relevant bags",
+                    "The batch gets released only after you establish that the measurements can be trusted."
+                  ],
+                  [
+                    "Release based only on yesterday’s readings",
+                    "A good historical record can’t rule out a fault that started today."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Separate measuring the process from changing it. A repeatable number can still be wrong."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "walks-and-strength-are-different",
+          "title": "Walking and strength work aren’t the same box",
+          "subtitle": "The CDC describes two distinct types of activity in its adult guidelines.",
+          "source": "U.S. CDC · Adult Activity: An Overview",
+          "sourceURL": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+          "ideas": [
+            {
+              "title": "Count two things, not one",
+              "text": "The CDC’s general adult guidance pairs weekly aerobic activity with muscle-strengthening activity on at least two days. A brisk walk can contribute to aerobic activity, even if the week has no separate strength work.",
+              "action": "On a sample weekly planner, use one row for aerobic minutes and another for strengthening days."
+            },
+            {
+              "title": "Look beyond one muscle group",
+              "text": "The CDC describes strengthening work across the major muscle groups, including legs, hips, back, abdomen, chest, shoulders and arms. Repeating one arm exercise is not the same as covering that range.",
+              "action": "Look at a sample weekly activity plan and highlight which major muscle groups it covers."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "A sample week includes five brisk 30-minute walks and no strength work. What’s missing from the CDC example?",
+              "options": [
+                "The separate muscle-strengthening component",
+                "Another 150 aerobic minutes",
+                "Nothing: a walk automatically covers every major muscle group"
+              ],
+              "answer": 0,
+              "explanation": "The walks contribute to the aerobic target; strengthening is a separate part of the guidance."
+            },
+            {
+              "question": "Which is a better way to track both parts?",
+              "options": [
+                "Count only how many days you left the house",
+                "Record all activities as one total",
+                "Record aerobic minutes and strengthening days separately"
+              ],
+              "answer": 2,
+              "explanation": "Separate rows make it apparent when one type of activity is missing."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
