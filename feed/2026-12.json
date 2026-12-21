@@ -3809,6 +3809,700 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "test-the-assumption-not-the-feature",
+          "title": "Learn before you build the feature",
+          "subtitle": "Keep an outcome, a customer problem and your proposed fix on separate lines.",
+          "source": "Product Talk · Teresa Torres, Continuous Discovery Habits",
+          "sourceURL": "https://www.producttalk.org/continuous-discovery-habits/",
+          "ideas": [
+            {
+              "title": "Make the outcome observable",
+              "text": "A venue wants more prospective customers to finish their enquiry. A redesigned form is a possible fix, not the outcome. A completed enquiry is something the team can count.",
+              "action": "Write one outcome without mentioning the feature you want to build."
+            },
+            {
+              "title": "Separate what happened from what might help",
+              "text": "A customer says they stopped because they didn't know what information they'd need. That's evidence of friction. A checklist and a shorter form are two possible responses, not two separate customer problems.",
+              "action": "Ask someone to walk you through their last attempt. Record one obstacle in their words."
+            },
+            {
+              "title": "Test what would sink your favourite idea",
+              "text": "If your checklist only works when people see it before opening the form, test whether they notice a rough version there. That is a cheaper question than whether a finished redesign works.",
+              "action": "Put one assumption in an if-then sentence and decide what observation would make you drop it."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which is a measurable outcome?",
+              "options": [
+                "Launch a redesigned form",
+                "Increase completed enquiries",
+                "Interview five people"
+              ],
+              "answer": 1,
+              "explanation": "A redesign and interviews are activities. Completed enquiries reflect a change in behaviour."
+            },
+            {
+              "question": "What does one account of an abandoned form establish?",
+              "options": [
+                "The checklist is the right fix",
+                "All customers have that obstacle",
+                "One customer encountered a specific obstacle"
+              ],
+              "answer": 2,
+              "explanation": "It gives you an example to investigate, not proof that a proposed fix will work."
+            }
+          ],
+          "book": {
+            "id": "continuous-discovery-habits",
+            "title": "Continuous Discovery Habits",
+            "author": "Teresa Torres",
+            "category": "Product & Customer Research",
+            "sourceURL": "https://www.producttalk.org/continuous-discovery-habits/"
+          },
+          "clip": {
+            "id": "A6Jlk8vPDS8",
+            "title": "Continuous Discovery in Product Management: The What, Why, and How (with Teresa Torres)",
+            "channel": "Productside"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "patagonia-votes-and-cash",
+          "title": "Patagonia: Who votes, and who gets the dividends?",
+          "subtitle": "Voting rights and the economic benefit of ownership need not travel together.",
+          "source": "Patagonia · Yvon Chouinard’s ownership announcement",
+          "sourceURL": "https://www.patagonia.com/ownership/",
+          "ideas": [
+            {
+              "title": "Read two lines in the ownership table",
+              "text": "In Patagonia’s 2022 announcement, the Purpose Trust held all voting shares but only 2% of the company. The Holdfast Collective held the other 98%, all nonvoting shares.",
+              "action": "For a fictional company, create separate columns for percentage ownership and voting authority."
+            },
+            {
+              "title": "Ask what comes out before dividends",
+              "text": "Patagonia said it would distribute excess profits to the Collective after reinvesting in the business. That is different from earmarking a fixed percentage of all sales.",
+              "action": "List two legitimate cash needs a company might have before making a distribution."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Who held all the voting shares under the announced structure?",
+              "options": [
+                "Holdfast Collective",
+                "Patagonia Purpose Trust",
+                "Outside investors"
+              ],
+              "answer": 1,
+              "explanation": "The trust held the voting shares; Holdfast held the nonvoting shares."
+            },
+            {
+              "question": "Was Patagonia converted into a nonprofit?",
+              "options": [
+                "Yes, it became the Holdfast Collective",
+                "Yes, because all shares lost economic value",
+                "No, Patagonia remained a for-profit business"
+              ],
+              "answer": 2,
+              "explanation": "The ownership structure changed, not the company’s for-profit status."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You own a profitable outdoor brand. You want a durable environmental commitment without starving inventory, staff or product development of funding.",
+            "evidence": [
+              "Voting rights and economic rights can differ, as Patagonia’s announced ownership illustrates.",
+              "In this fictional case, a weak season can sharply reduce the money available after reinvestment."
+            ],
+            "question": "Which ownership path do you explore first?",
+            "plays": [
+              [
+                "Sell and donate part of the proceeds",
+                "Immediate funding",
+                "You can create a sizeable one-off donation. The buyer would make future operating decisions unless the deal protects specific commitments.",
+                "The buyer resists a long-term commitment. What do you do?",
+                [
+                  [
+                    "Negotiate a narrow, measurable covenant",
+                    "There is a concrete obligation to evaluate, but you still need to assess enforcement and price."
+                  ],
+                  [
+                    "Accept the clean sale",
+                    "The cause receives one-off funding, but the company’s future support is no longer in your hands."
+                  ]
+                ]
+              ],
+              [
+                "Explore separate voting and economic rights",
+                "Mission continuity",
+                "You can give control and distributions different homes, but the plan needs rules for board changes and reinvestment.",
+                "How will you handle a year when inventory absorbs nearly all free cash?",
+                [
+                  [
+                    "Set a clear reinvestment policy",
+                    "The recipients understand when a smaller dividend is justified and where to look for evidence."
+                  ],
+                  [
+                    "Promise the same dividend regardless",
+                    "The commitment may force borrowing or cuts during a year when cash is already tight."
+                  ]
+                ]
+              ],
+              [
+                "Keep ownership and formalise annual giving",
+                "Flexibility",
+                "You can act now without restructuring. A future owner might still change the arrangement.",
+                "A succession plan is due next year. What should it cover?",
+                [
+                  [
+                    "Write down who can change the commitment",
+                    "The next owner can see where discretion sits and what oversight is expected."
+                  ],
+                  [
+                    "Leave it as a verbal understanding",
+                    "No one can reliably tell whether a future change is an exception or a reversal."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Write down who can make which decisions and what gets funded before money is distributed. Evaluate both before choosing the structure.",
+            "result": "Patagonia announced in September 2022 that all voting stock went to the Patagonia Purpose Trust and all nonvoting stock to the Holdfast Collective. Patagonia remained a for-profit company."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "louisiana-transfer-new-orleans",
+          "title": "1803: The treaty and the handover were different events",
+          "subtitle": "Read the New Orleans proclamation to distinguish a purchase agreement from a transfer of authority.",
+          "source": "U.S. National Archives · Claiborne’s proclamation, 20 December 1803",
+          "sourceURL": "https://www.archives.gov/legislative/features/louisiana-statehood/claiborne-proclamation.html",
+          "ideas": [
+            {
+              "title": "Date the event, not just the deal",
+              "text": "The treaty was agreed earlier in 1803. The proclamation dated 20 December records the ceremonial transfer at New Orleans and announces that the United States had taken possession.",
+              "action": "When you see one date attached to a treaty, check if it refers to agreement, ratification or transfer."
+            },
+            {
+              "title": "Read for voice and limits",
+              "text": "The proclamation tells us what the incoming administration announced. An official document can be strong evidence of the ceremony without telling you how all people living in the territory understood or experienced it.",
+              "action": "Name one other kind of evidence you would seek to learn how residents responded."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does 20 December 1803 date in this lesson?",
+              "options": [
+                "The transfer ceremony at New Orleans",
+                "The opening of treaty negotiations",
+                "Louisiana’s admission as a state"
+              ],
+              "answer": 0,
+              "explanation": "That is the date of Claiborne’s proclamation and the New Orleans transfer."
+            },
+            {
+              "question": "Which claim goes beyond what the proclamation can support?",
+              "options": [
+                "The authorities announced the transfer",
+                "The proclamation addressed the people of New Orleans",
+                "Everyone in the territory agreed with the transfer"
+              ],
+              "answer": 2,
+              "explanation": "An official announcement is not evidence of universal consent."
+            }
+          ],
+          "historicalDate": "1803-12-20"
+        },
+        {
+          "track": "decisions",
+          "slug": "recover-the-first-deadline",
+          "title": "Which service needs to be back first?",
+          "subtitle": "Prioritise by the work an outage blocks, not by the loudest complaint.",
+          "source": "NIST · Contingency Planning Guide for Federal Information Systems",
+          "sourceURL": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+          "ideas": [
+            {
+              "title": "Measure the impact of the delay",
+              "text": "A missing sign-in sheet can block entry, while the reporting dashboard may wait until tomorrow. The two tools may be equally broken but cause different harm per minute.",
+              "action": "Pick two services and write down what cannot happen after an hour without each one."
+            },
+            {
+              "title": "Check the dependencies after recovery",
+              "text": "Getting the booking screen online does not get people through the door if no one can see the confirmed list. Test recovery by completing the actual task.",
+              "action": "Define one end-to-end check that tells the team work can resume."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which service should usually be a priority?",
+              "options": [
+                "The one that cost most to buy",
+                "The one that blocks the first critical deadline",
+                "The one with the most attractive dashboard"
+              ],
+              "answer": 1,
+              "explanation": "Operational impact and timing tell you more about urgency than cost or appearance."
+            },
+            {
+              "question": "What proves check-in can resume?",
+              "options": [
+                "The login screen appears",
+                "The vendor says the incident is closed",
+                "Staff can find a confirmed booking and complete a test check-in"
+              ],
+              "answer": 2,
+              "explanation": "A working task is stronger evidence than a working screen."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: An hour before a paid workshop, the check-in app and reporting dashboard fail. One support person is available. You need a queue that moves and a reliable record of arrivals.",
+            "evidence": [
+              "The door opens in 60 minutes. Sponsors need the dashboard report tomorrow morning.",
+              "A restricted staff device holds a confirmed bookings export saved 15 minutes before the outage."
+            ],
+            "question": "What do you ask the support person to do first?",
+            "plays": [
+              [
+                "Restore check-in first",
+                "Critical deadline",
+                "The sign-in page comes back, but the latest bookings have not yet synced.",
+                "What counts as permission to reopen digital check-in?",
+                [
+                  [
+                    "Test a known confirmed booking end to end",
+                    "You catch the missing sync before people are incorrectly turned away."
+                  ],
+                  [
+                    "Reopen as soon as the home screen loads",
+                    "Staff see a working interface but cannot find some people who have paid."
+                  ]
+                ]
+              ],
+              [
+                "Start with the offline list",
+                "Service continuity",
+                "Your door lead can start checking people in, but recent changes may be missing.",
+                "Someone arrives with a booking absent from the export. How do you handle it?",
+                [
+                  [
+                    "Send exceptions to one named staff member",
+                    "Routine entry continues and a designated person checks the receipt and records the outcome."
+                  ],
+                  [
+                    "Have both desks update separate lists",
+                    "The line moves, but duplicate and contradictory records make reconciliation harder."
+                  ]
+                ]
+              ],
+              [
+                "Restore reporting first",
+                "Reporting quality",
+                "The sponsors’ dashboard looks normal again, but the imminent check-in deadline is still uncovered.",
+                "You have 15 minutes until doors open. What now?",
+                [
+                  [
+                    "Send the door lead the restricted fallback list",
+                    "There’s still a path to check people in, though staff have less time to practise."
+                  ],
+                  [
+                    "Ask arriving guests to wait for a full fix",
+                    "The delay is now visible to customers even though reporting is back."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Restore the work with the earliest serious impact. Keep a fallback and test one real task before declaring recovery."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "put-leftovers-away-on-time",
+          "title": "Put the leftovers away before the timer wins",
+          "subtitle": "Plan how to chill perishable food when a meal stretches into a long evening.",
+          "source": "CDC · Preventing Food Poisoning",
+          "sourceURL": "https://www.cdc.gov/food-safety/prevention/",
+          "ideas": [
+            {
+              "title": "Use the clock, not the smell",
+              "text": "CDC advises refrigerating perishable food within two hours, or one hour when exposed to temperatures above about 32°C (90°F). Food does not have to smell unusual for time out of refrigeration to matter.",
+              "action": "Set a reminder when you put perishable food out, especially outdoors or in a hot car."
+            },
+            {
+              "title": "Make room before serving",
+              "text": "A fridge full of drinks makes it easy to leave cooked leftovers out. Having clean containers and a clear shelf ready removes the extra steps when people are busy.",
+              "action": "Before a gathering, set out clean containers and clear space for leftovers."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "How quickly should perishable food be refrigerated when exposed to 35°C?",
+              "options": [
+                "Within one hour",
+                "Within two hours",
+                "Once it reaches room temperature"
+              ],
+              "answer": 0,
+              "explanation": "35°C is above the CDC’s hot-weather threshold, so the shorter window applies."
+            },
+            {
+              "question": "What is the more reliable cue for putting food away?",
+              "options": [
+                "Whether it still smells fine",
+                "How long it has been out and how hot it is",
+                "Whether the last guest has left"
+              ],
+              "answer": 1,
+              "explanation": "Time and temperature are the cues in the CDC guidance; smell does not replace them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "find-the-challenge-you-can-move",
+          "title": "Pick the challenge you can actually move",
+          "subtitle": "A useful strategy starts with a hard problem you can do something about.",
+          "source": "PublicAffairs · Richard P. Rumelt, The Crux",
+          "sourceURL": "https://www.hachettebookgroup.com/titles/richard-p-rumelt/the-crux/9781541701243/",
+          "ideas": [
+            {
+              "title": "Turn the ambition into a problem",
+              "text": "‘Grow the business’ describes what you want. ‘Qualified enquiries wait two days for a reply’ gives you something to investigate and change.",
+              "action": "Rewrite one ambition as an obstacle you can observe."
+            },
+            {
+              "title": "Choose a point of leverage",
+              "text": "Suppose customers who get a same-day reply often book, and the team already has empty slots. That makes response time a better first target than a redesign of the booking site.",
+              "action": "Choose one action and name what would tell you it helped."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which statement gives you a problem you can investigate?",
+              "options": [
+                "Be the best in the market",
+                "Follow up with everyone eventually",
+                "Qualified enquiries wait two days for a reply"
+              ],
+              "answer": 2,
+              "explanation": "It names an observable obstacle instead of a desired outcome."
+            },
+            {
+              "question": "What makes an obstacle a good first target?",
+              "options": [
+                "It matters and you have a plausible way to change it",
+                "It has the most impressive name",
+                "It requires every department to start over"
+              ],
+              "answer": 0,
+              "explanation": "A good target combines impact with a credible place to act."
+            }
+          ],
+          "book": {
+            "id": "the-crux",
+            "title": "The Crux: How Leaders Become Strategists",
+            "author": "Richard P. Rumelt",
+            "category": "Business & Strategy",
+            "sourceURL": "https://www.hachettebookgroup.com/titles/richard-p-rumelt/the-crux/9781541701243/"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "ikea-design-for-the-box",
+          "title": "IKEA: Design for the box as well as the room",
+          "subtitle": "Changing how a product ships can change how it has to be designed.",
+          "source": "IKEA Global · Our packaging journey",
+          "sourceURL": "https://www.ikea.com/global/en/our-business/how-we-work/our-packaging-journey/",
+          "ideas": [
+            {
+              "title": "Bring packaging into design",
+              "text": "IKEA describes designing products and packaging together. Sometimes the shape of a part changes so it fits the box without compromising function.",
+              "action": "Sketch how one product moves from the factory to the customer. Mark where it takes up unnecessary space."
+            },
+            {
+              "title": "Count the work you move",
+              "text": "Packing a table flat can reduce its shipping volume, but somebody still has to assemble it. Include assembly time, missing parts and returns when comparing the two designs.",
+              "action": "Test assembly with someone who has never seen the product."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What changed in IKEA’s approach?",
+              "options": [
+                "Packaging became part of product design",
+                "Packaging had to be designed after launch",
+                "All products used the same box"
+              ],
+              "answer": 0,
+              "explanation": "IKEA treats how the parts fit in the box as a design constraint."
+            },
+            {
+              "question": "What might a shipping-only comparison miss?",
+              "options": [
+                "The number of screws in the warehouse",
+                "The customer’s assembly effort",
+                "The colour of the delivery vehicle"
+              ],
+              "answer": 1,
+              "explanation": "Lower freight costs don’t capture extra work shifted to the customer."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You sell occasional tables online. Bulky boxes make deliveries expensive. Your team can keep the product assembled, redesign it for home assembly, or test a compromise.",
+            "evidence": [
+              "The courier charges by volume on your current parcel tier.",
+              "Return notes suggest some customers struggle with assembly, even on simpler products."
+            ],
+            "question": "What do you test first?",
+            "plays": [
+              [
+                "Prototype flat-pack legs",
+                "Shipping volume",
+                "The sample falls into a cheaper parcel tier, but two testers attach the legs backwards.",
+                "How do you handle the assembly error?",
+                [
+                  [
+                    "Make the attachment fit only one way",
+                    "You test a physical fix, then remeasure box size and assembly time."
+                  ],
+                  [
+                    "Launch with clearer photos only",
+                    "The packaging savings are immediate, but you still don’t know whether the mistake repeats."
+                  ]
+                ]
+              ],
+              [
+                "Keep it assembled and renegotiate freight",
+                "Customer effort",
+                "A courier offers a discount tied to minimum volume.",
+                "Do you accept the minimum?",
+                [
+                  [
+                    "Compare it with a slow-month forecast",
+                    "You see the cost of commitments when sales drop."
+                  ],
+                  [
+                    "Sign on projected growth",
+                    "You preserve convenience but take on a fixed obligation before demand is proven."
+                  ]
+                ]
+              ],
+              [
+                "Trial flat-packed and assembled as options",
+                "Customer choice",
+                "Some customers pay for the assembled option, but fulfilment now splits into two processes.",
+                "What tells you the second option is worth keeping?",
+                [
+                  [
+                    "Compare margin, returns and packing time",
+                    "You see whether the premium covers the extra work."
+                  ],
+                  [
+                    "Compare order counts alone",
+                    "You see which option sells more, not which makes more money."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Judge a packaging change from factory to living room. Freight savings matter, but measure the work and risk you move elsewhere.",
+            "result": "IKEA introduced home-assembly tables in the 1950s and made compact packaging part of product design."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "apollo-eight-earth-orbit",
+          "title": "1968: Apollo 8 leaves Earth orbit",
+          "subtitle": "The first crew to orbit the Moon lifted off three days before reaching lunar orbit.",
+          "source": "NASA · Apollo 8 mission record",
+          "sourceURL": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo8info.html",
+          "ideas": [
+            {
+              "title": "Separate departure from arrival",
+              "text": "Frank Borman, Jim Lovell and Bill Anders launched on 21 December 1968. Apollo 8 left Earth orbit on its way to the Moon and entered lunar orbit on 24 December.",
+              "action": "Put launch, lunar orbit and return in their proper order."
+            },
+            {
+              "title": "Orbiting was the achievement",
+              "text": "Apollo 8 was the first crewed mission to orbit the Moon, not the first to land. The crew returned to Earth on 27 December.",
+              "action": "Explain the difference between entering lunar orbit and landing on the Moon in one sentence."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which milestone happened on 21 December?",
+              "options": [
+                "Apollo 8 entered lunar orbit",
+                "Apollo 8 launched",
+                "Apollo 8 returned to Earth"
+              ],
+              "answer": 1,
+              "explanation": "The crew launched on the 21st and reached lunar orbit on the 24th."
+            },
+            {
+              "question": "What did Apollo 8 do that no earlier crew had done?",
+              "options": [
+                "Land on the Moon",
+                "Stay a month in Earth orbit",
+                "Travel to and orbit the Moon"
+              ],
+              "answer": 2,
+              "explanation": "The mission orbited the Moon without landing."
+            }
+          ],
+          "historicalDate": "1968-12-21"
+        },
+        {
+          "track": "decisions",
+          "slug": "compare-fridge-running-cost",
+          "title": "The cheaper fridge has a second price tag",
+          "subtitle": "Compare the purchase price with estimated electricity over the years you expect to keep it.",
+          "source": "U.S. Federal Trade Commission · EnergyGuide labels",
+          "sourceURL": "https://consumer.ftc.gov/articles/how-use-energyguide-label-shop-home-appliances",
+          "ideas": [
+            {
+              "title": "Start with annual kWh",
+              "text": "The annual energy-use figure is more useful than copying a cost printed for another market. Multiply kWh per year by an appropriate local rate to estimate the electricity cost.",
+              "action": "Find annual kWh figures for two models of comparable size."
+            },
+            {
+              "title": "Find the break-even year",
+              "text": "In this fictional example the efficient model costs R1,200 more and uses 120 kWh less a year. At an assumed R3/kWh, that’s R360 a year, or about three years and four months to recover the premium.",
+              "action": "Repeat the calculation at a lower rate or a shorter ownership period."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What are the estimated annual savings in the example?",
+              "options": [
+                "R120",
+                "R360",
+                "R1,200"
+              ],
+              "answer": 1,
+              "explanation": "120 kWh multiplied by R3 per kWh is R360."
+            },
+            {
+              "question": "What might prevent you from recovering the premium?",
+              "options": [
+                "Keeping the fridge for only two years",
+                "Comparing the same size of fridge",
+                "Using annual energy figures"
+              ],
+              "answer": 0,
+              "explanation": "Two years of estimated savings total R720, less than the purchase premium."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: Two fridges meet your needs. You expect to keep the purchase for three to five years and want to avoid paying more for a saving you won’t see.",
+            "evidence": [
+              "Model A is R4,800 and uses 360 kWh/year; Model B is R6,000 and uses 240 kWh/year.",
+              "Assume R3/kWh for the first comparison, not a quoted local tariff. The labels estimate typical use."
+            ],
+            "question": "What do you do with the price difference?",
+            "plays": [
+              [
+                "Buy Model A now",
+                "Cash today",
+                "You keep R1,200 upfront but expect to pay more on electricity each year.",
+                "What do you do if you keep it for five years?",
+                [
+                  [
+                    "Budget for the extra electricity",
+                    "You account for the estimated R1,800 difference over five years."
+                  ],
+                  [
+                    "Treat the upfront saving as the whole result",
+                    "You miss that the energy estimate could outweigh the upfront saving."
+                  ]
+                ]
+              ],
+              [
+                "Choose Model B for the longer hold",
+                "Running costs",
+                "At five years, energy savings are projected to exceed the premium by R600.",
+                "What if a planned move cuts the hold to two years?",
+                [
+                  [
+                    "Recalculate with two years",
+                    "Estimated savings drop to R720, below the premium."
+                  ],
+                  [
+                    "Keep the five-year estimate",
+                    "The arithmetic stays the same but no longer describes your expected use."
+                  ]
+                ]
+              ],
+              [
+                "Confirm your tariff before buying",
+                "Uncertainty",
+                "Your latest bill lets you refine the energy-cost assumption.",
+                "How do you deal with future price changes?",
+                [
+                  [
+                    "Use low and high estimates",
+                    "You see whether the choice changes across plausible rates."
+                  ],
+                  [
+                    "Assume the bill rate is fixed forever",
+                    "You get a tidy estimate but hide how sensitive your choice is."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Compare like-for-like models over a realistic ownership period. Treat energy savings as an estimate, not a promise."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "check-uv-not-just-temperature",
+          "title": "Check the UV index, not just the temperature",
+          "subtitle": "Use the UV forecast to decide when you need sun protection.",
+          "source": "World Health Organization · The ultraviolet index",
+          "sourceURL": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-%2528uv%2529-index",
+          "ideas": [
+            {
+              "title": "Read the right forecast",
+              "text": "Temperature describes how warm it is. The UV index indicates potential harm from ultraviolet radiation, which rises with the index. WHO recommends protection from a UV index of 3.",
+              "action": "Check both numbers when planning an outdoor break."
+            },
+            {
+              "title": "Don’t make sunscreen do everything",
+              "text": "WHO recommends combining protection such as shade, clothing, a hat, sunglasses and sunscreen. When UV is high, moving an outdoor activity away from the middle of the day is another option.",
+              "action": "Pick a shaded spot or an earlier time for one outdoor activity."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does the UV index measure?",
+              "options": [
+                "How hot the air feels",
+                "How strong ultraviolet radiation is",
+                "How humid the air is"
+              ],
+              "answer": 1,
+              "explanation": "UV measures radiation, not temperature or humidity."
+            },
+            {
+              "question": "At what UV index does WHO recommend sun protection?",
+              "options": [
+                "3 and higher",
+                "Only 8 and higher",
+                "Only on the hottest days"
+              ],
+              "answer": 0,
+              "explanation": "Protection is recommended from 3, even when the day doesn’t feel especially hot."
+            }
+          ]
+        }
+      ]
     }
-  ,{"date":"2026-12-20","lessons":[{"track":"daily","slug":"test-the-assumption-not-the-feature","title":"Learn before you build the feature","subtitle":"Keep an outcome, a customer problem and your proposed fix on separate lines.","source":"Product Talk · Teresa Torres, Continuous Discovery Habits","sourceURL":"https://www.producttalk.org/continuous-discovery-habits/","ideas":[{"title":"Make the outcome observable","text":"A venue wants more prospective customers to finish their enquiry. A redesigned form is a possible fix, not the outcome. A completed enquiry is something the team can count.","action":"Write one outcome without mentioning the feature you want to build."},{"title":"Separate what happened from what might help","text":"A customer says they stopped because they didn't know what information they'd need. That's evidence of friction. A checklist and a shorter form are two possible responses, not two separate customer problems.","action":"Ask someone to walk you through their last attempt. Record one obstacle in their words."},{"title":"Test what would sink your favourite idea","text":"If your checklist only works when people see it before opening the form, test whether they notice a rough version there. That is a cheaper question than whether a finished redesign works.","action":"Put one assumption in an if-then sentence and decide what observation would make you drop it."}],"quiz":[{"question":"Which is a measurable outcome?","options":["Launch a redesigned form","Increase completed enquiries","Interview five people"],"answer":1,"explanation":"A redesign and interviews are activities. Completed enquiries reflect a change in behaviour."},{"question":"What does one account of an abandoned form establish?","options":["The checklist is the right fix","All customers have that obstacle","One customer encountered a specific obstacle"],"answer":2,"explanation":"It gives you an example to investigate, not proof that a proposed fix will work."}],"book":{"id":"continuous-discovery-habits","title":"Continuous Discovery Habits","author":"Teresa Torres","category":"Product & Customer Research","sourceURL":"https://www.producttalk.org/continuous-discovery-habits/"},"clip":{"id":"A6Jlk8vPDS8","title":"Continuous Discovery in Product Management: The What, Why, and How (with Teresa Torres)","channel":"Productside"}},{"track":"business","slug":"patagonia-votes-and-cash","title":"Patagonia: Who votes, and who gets the dividends?","subtitle":"Voting rights and the economic benefit of ownership need not travel together.","source":"Patagonia · Yvon Chouinard’s ownership announcement","sourceURL":"https://www.patagonia.com/ownership/","ideas":[{"title":"Read two lines in the ownership table","text":"In Patagonia’s 2022 announcement, the Purpose Trust held all voting shares but only 2% of the company. The Holdfast Collective held the other 98%, all nonvoting shares.","action":"For a fictional company, create separate columns for percentage ownership and voting authority."},{"title":"Ask what comes out before dividends","text":"Patagonia said it would distribute excess profits to the Collective after reinvesting in the business. That is different from earmarking a fixed percentage of all sales.","action":"List two legitimate cash needs a company might have before making a distribution."}],"quiz":[{"question":"Who held all the voting shares under the announced structure?","options":["Holdfast Collective","Patagonia Purpose Trust","Outside investors"],"answer":1,"explanation":"The trust held the voting shares; Holdfast held the nonvoting shares."},{"question":"Was Patagonia converted into a nonprofit?","options":["Yes, it became the Holdfast Collective","Yes, because all shares lost economic value","No, Patagonia remained a for-profit business"],"answer":2,"explanation":"The ownership structure changed, not the company’s for-profit status."}],"scenario":{"brief":"Simulation: You own a profitable outdoor brand. You want a durable environmental commitment without starving inventory, staff or product development of funding.","evidence":["Voting rights and economic rights can differ, as Patagonia’s announced ownership illustrates.","In this fictional case, a weak season can sharply reduce the money available after reinvestment."],"question":"Which ownership path do you explore first?","plays":[["Sell and donate part of the proceeds","Immediate funding","You can create a sizeable one-off donation. The buyer would make future operating decisions unless the deal protects specific commitments.","The buyer resists a long-term commitment. What do you do?",[["Negotiate a narrow, measurable covenant","There is a concrete obligation to evaluate, but you still need to assess enforcement and price."],["Accept the clean sale","The cause receives one-off funding, but the company’s future support is no longer in your hands."]]],["Explore separate voting and economic rights","Mission continuity","You can give control and distributions different homes, but the plan needs rules for board changes and reinvestment.","How will you handle a year when inventory absorbs nearly all free cash?",[["Set a clear reinvestment policy","The recipients understand when a smaller dividend is justified and where to look for evidence."],["Promise the same dividend regardless","The commitment may force borrowing or cuts during a year when cash is already tight."]]],["Keep ownership and formalise annual giving","Flexibility","You can act now without restructuring. A future owner might still change the arrangement.","A succession plan is due next year. What should it cover?",[["Write down who can change the commitment","The next owner can see where discretion sits and what oversight is expected."],["Leave it as a verbal understanding","No one can reliably tell whether a future change is an exception or a reversal."]]]],"lesson":"Write down who can make which decisions and what gets funded before money is distributed. Evaluate both before choosing the structure.","result":"Patagonia announced in September 2022 that all voting stock went to the Patagonia Purpose Trust and all nonvoting stock to the Holdfast Collective. Patagonia remained a for-profit company."}},{"track":"history","slug":"louisiana-transfer-new-orleans","title":"1803: The treaty and the handover were different events","subtitle":"Read the New Orleans proclamation to distinguish a purchase agreement from a transfer of authority.","source":"U.S. National Archives · Claiborne’s proclamation, 20 December 1803","sourceURL":"https://www.archives.gov/legislative/features/louisiana-statehood/claiborne-proclamation.html","ideas":[{"title":"Date the event, not just the deal","text":"The treaty was agreed earlier in 1803. The proclamation dated 20 December records the ceremonial transfer at New Orleans and announces that the United States had taken possession.","action":"When you see one date attached to a treaty, check if it refers to agreement, ratification or transfer."},{"title":"Read for voice and limits","text":"The proclamation tells us what the incoming administration announced. An official document can be strong evidence of the ceremony without telling you how all people living in the territory understood or experienced it.","action":"Name one other kind of evidence you would seek to learn how residents responded."}],"quiz":[{"question":"What does 20 December 1803 date in this lesson?","options":["The transfer ceremony at New Orleans","The opening of treaty negotiations","Louisiana’s admission as a state"],"answer":0,"explanation":"That is the date of Claiborne’s proclamation and the New Orleans transfer."},{"question":"Which claim goes beyond what the proclamation can support?","options":["The authorities announced the transfer","The proclamation addressed the people of New Orleans","Everyone in the territory agreed with the transfer"],"answer":2,"explanation":"An official announcement is not evidence of universal consent."}],"historicalDate":"1803-12-20"},{"track":"decisions","slug":"recover-the-first-deadline","title":"Which service needs to be back first?","subtitle":"Prioritise by the work an outage blocks, not by the loudest complaint.","source":"NIST · Contingency Planning Guide for Federal Information Systems","sourceURL":"https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final","ideas":[{"title":"Measure the impact of the delay","text":"A missing sign-in sheet can block entry, while the reporting dashboard may wait until tomorrow. The two tools may be equally broken but cause different harm per minute.","action":"Pick two services and write down what cannot happen after an hour without each one."},{"title":"Check the dependencies after recovery","text":"Getting the booking screen online does not get people through the door if no one can see the confirmed list. Test recovery by completing the actual task.","action":"Define one end-to-end check that tells the team work can resume."}],"quiz":[{"question":"Which service should usually be a priority?","options":["The one that cost most to buy","The one that blocks the first critical deadline","The one with the most attractive dashboard"],"answer":1,"explanation":"Operational impact and timing tell you more about urgency than cost or appearance."},{"question":"What proves check-in can resume?","options":["The login screen appears","The vendor says the incident is closed","Staff can find a confirmed booking and complete a test check-in"],"answer":2,"explanation":"A working task is stronger evidence than a working screen."}],"scenario":{"brief":"Simulation: An hour before a paid workshop, the check-in app and reporting dashboard fail. One support person is available. You need a queue that moves and a reliable record of arrivals.","evidence":["The door opens in 60 minutes. Sponsors need the dashboard report tomorrow morning.","A restricted staff device holds a confirmed bookings export saved 15 minutes before the outage."],"question":"What do you ask the support person to do first?","plays":[["Restore check-in first","Critical deadline","The sign-in page comes back, but the latest bookings have not yet synced.","What counts as permission to reopen digital check-in?",[["Test a known confirmed booking end to end","You catch the missing sync before people are incorrectly turned away."],["Reopen as soon as the home screen loads","Staff see a working interface but cannot find some people who have paid."]]],["Start with the offline list","Service continuity","Your door lead can start checking people in, but recent changes may be missing.","Someone arrives with a booking absent from the export. How do you handle it?",[["Send exceptions to one named staff member","Routine entry continues and a designated person checks the receipt and records the outcome."],["Have both desks update separate lists","The line moves, but duplicate and contradictory records make reconciliation harder."]]],["Restore reporting first","Reporting quality","The sponsors’ dashboard looks normal again, but the imminent check-in deadline is still uncovered.","You have 15 minutes until doors open. What now?",[["Send the door lead the restricted fallback list","There’s still a path to check people in, though staff have less time to practise."],["Ask arriving guests to wait for a full fix","The delay is now visible to customers even though reporting is back."]]]],"lesson":"Restore the work with the earliest serious impact. Keep a fallback and test one real task before declaring recovery."}},{"track":"health","slug":"put-leftovers-away-on-time","title":"Put the leftovers away before the timer wins","subtitle":"Plan how to chill perishable food when a meal stretches into a long evening.","source":"CDC · Preventing Food Poisoning","sourceURL":"https://www.cdc.gov/food-safety/prevention/","ideas":[{"title":"Use the clock, not the smell","text":"CDC advises refrigerating perishable food within two hours, or one hour when exposed to temperatures above about 32°C (90°F). Food does not have to smell unusual for time out of refrigeration to matter.","action":"Set a reminder when you put perishable food out, especially outdoors or in a hot car."},{"title":"Make room before serving","text":"A fridge full of drinks makes it easy to leave cooked leftovers out. Having clean containers and a clear shelf ready removes the extra steps when people are busy.","action":"Before a gathering, set out clean containers and clear space for leftovers."}],"quiz":[{"question":"How quickly should perishable food be refrigerated when exposed to 35°C?","options":["Within one hour","Within two hours","Once it reaches room temperature"],"answer":0,"explanation":"35°C is above the CDC’s hot-weather threshold, so the shorter window applies."},{"question":"What is the more reliable cue for putting food away?","options":["Whether it still smells fine","How long it has been out and how hot it is","Whether the last guest has left"],"answer":1,"explanation":"Time and temperature are the cues in the CDC guidance; smell does not replace them."}]}]}]
+  ]
 }
