@@ -4503,6 +4503,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "remove-one-repeat-obstacle",
+          "title": "Remove friction without removing safeguards",
+          "subtitle": "Make recurring work easier while keeping the checks that protect it.",
+          "source": "St. Martin’s Press · Robert I. Sutton and Huggy Rao",
+          "sourceURL": "https://academic.macmillan.com/academictrade/9781250284419/thefrictionproject/",
+          "ideas": [
+            {
+              "title": "Notice the repeated obstacle",
+              "text": "A form asking customers for information you already hold makes every customer repeat work. An inconvenience repeated hundreds of times adds up.",
+              "action": "Find one duplicated step in a routine process."
+            },
+            {
+              "title": "Keep the useful pause",
+              "text": "A review before a large transfer can prevent costly mistakes. Asking two people to approve ordinary wording may produce delay with little benefit.",
+              "action": "Identify one safeguard to keep and one redundant step to test removing."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which step is worth retaining?",
+              "options": [
+                "Duplicate data entry",
+                "A check that prevents a mistaken transfer",
+                "Approving every standard greeting"
+              ],
+              "answer": 1,
+              "explanation": "Safeguards can protect against costly errors."
+            },
+            {
+              "question": "What should you measure after simplifying?",
+              "options": [
+                "Only fewer steps",
+                "Time saved and errors",
+                "Number of meetings"
+              ],
+              "answer": 1,
+              "explanation": "Check both efficiency and quality."
+            }
+          ],
+          "book": {
+            "id": "the-friction-project",
+            "title": "The Friction Project",
+            "author": "Robert I. Sutton and Huggy Rao",
+            "category": "Business & Systems",
+            "sourceURL": "https://academic.macmillan.com/academictrade/9781250284419/thefrictionproject/"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "ups-optimize-the-whole-route",
+          "title": "UPS: optimize the route, not just the next stop",
+          "subtitle": "Consider the whole sequence and real-world constraints.",
+          "source": "UPS · 2018 UPSNav deployment announcement",
+          "sourceURL": "https://about.ups.com/us/en/newsroom/press-releases/innovation-driven/ups-deploys-purpose-built-navigation-for-ups-service-personnel.html",
+          "ideas": [
+            {
+              "title": "Plan the sequence",
+              "text": "UPS's ORION system plans the order of deliveries and collections. UPSNav supplies directions to actual receiving locations, including loading docks.",
+              "action": "Compare two possible orders for five daily tasks."
+            },
+            {
+              "title": "Include the constraints",
+              "text": "A short route can still waste time if the entrance is wrong or a customer closes early. Include actual receiving conditions in planning.",
+              "action": "Identify one constraint that could change the best sequence."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does ORION optimize?",
+              "options": [
+                "The order of delivery and pickup stops",
+                "Every parcel's size",
+                "Address prices"
+              ],
+              "answer": 0,
+              "explanation": "The tool optimizes a sequence, not merely the next leg."
+            },
+            {
+              "question": "Which outcome matters most?",
+              "options": [
+                "Shortest individual leg",
+                "Time and distance across the complete route, with required stops served",
+                "Distance regardless of arrival times"
+              ],
+              "answer": 1,
+              "explanation": "A schedule needs to satisfy its requirements as well as save travel."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A courier has six deliveries and one pickup. Two customers close at noon, while the nearest drop-off is flexible.",
+            "evidence": [
+              "The two early-closing customers are near the collection point but further from the depot.",
+              "The nearest flexible drop-off can be served later without penalty."
+            ],
+            "question": "How will you plan today's route?",
+            "plays": [
+              [
+                "Start with the nearest stop",
+                "CONVENIENCE",
+                "The easy delivery is complete, but the early-closing cluster remains.",
+                "What do you do next?",
+                [
+                  [
+                    "Check remaining time against customer hours",
+                    "You may still reach the cluster in time."
+                  ],
+                  [
+                    "Keep choosing the nearest stop",
+                    "Short legs can still miss a narrow delivery window."
+                  ]
+                ]
+              ],
+              [
+                "Group the time-sensitive stops",
+                "SERVICE",
+                "You plan the early deliveries and pickup together.",
+                "What do you verify first?",
+                [
+                  [
+                    "Confirm receiving hours and entrance details",
+                    "Your route reflects actual on-site requirements."
+                  ],
+                  [
+                    "Assume the entrance is obvious",
+                    "Time spent searching can undermine the plan."
+                  ]
+                ]
+              ],
+              [
+                "Compare complete routes",
+                "OPERATIONS",
+                "Two routes seem viable but one has more time buffer.",
+                "Which measure wins?",
+                [
+                  [
+                    "Consider time, distance and all deadlines",
+                    "You compare complete outcomes."
+                  ],
+                  [
+                    "Pick solely by distance",
+                    "You may save travel but miss a deadline."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Optimize the full sequence and its constraints, not just the next task.",
+            "result": "In 2018 UPS reported expanding UPSNav after a pilot with about 5,000 U.S. drivers and some in Canada. The company reported fewer miles on targeted routes."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "bell-labs-transistor-demo",
+          "title": "A small amplifier changes electronics",
+          "subtitle": "Distinguish a laboratory demonstration from commercialization.",
+          "source": "Computer History Museum · The Silicon Engine",
+          "sourceURL": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+          "ideas": [
+            {
+              "title": "Identify the milestone",
+              "text": "On 23 December 1947 John Bardeen and Walter Brattain demonstrated the point-contact transistor to Bell Labs officials, after successful amplification earlier that month.",
+              "action": "Place the internal demonstration and June 1948 public announcement in order."
+            },
+            {
+              "title": "Prototype is not production",
+              "text": "The working device demonstrated feasibility. Further designs and manufacturing improvements made semiconductor devices increasingly useful.",
+              "action": "Name one challenge a new prototype must overcome to scale."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What happened on 23 December 1947?",
+              "options": [
+                "The first smartphone launched",
+                "The point-contact transistor was demonstrated internally at Bell Labs",
+                "The first integrated circuit entered mass production"
+              ],
+              "answer": 1,
+              "explanation": "The demonstration preceded wide commercial adoption."
+            },
+            {
+              "question": "What does a functioning prototype establish?",
+              "options": [
+                "An idea works under tested conditions",
+                "Every production challenge has been solved",
+                "Sales are certain"
+              ],
+              "answer": 0,
+              "explanation": "Feasibility is not the same as scalability."
+            }
+          ],
+          "historicalDate": "1947-12-23"
+        },
+        {
+          "track": "decisions",
+          "slug": "compare-the-actual-work-in-quotes",
+          "title": "Compare the work before comparing the price",
+          "subtitle": "Make a repair decision using equivalent written scopes.",
+          "source": "U.S. Federal Trade Commission · Avoiding home improvement scams",
+          "sourceURL": "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam",
+          "ideas": [
+            {
+              "title": "Ask what is included",
+              "text": "One price may omit preparation or materials that another includes. Written specifications make the offers comparable.",
+              "action": "List the work, materials and completion date before asking for quotes."
+            },
+            {
+              "title": "Verify independently",
+              "text": "Past customers, applicable credentials and insurance can help evaluate a contractor. A deadline to decide today does not prove service quality.",
+              "action": "Find a relevant reference and compare written estimates."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What comes first when quotes differ greatly?",
+              "options": [
+                "Accept the cheapest",
+                "Compare scopes and exclusions",
+                "Assume a higher price means better work"
+              ],
+              "answer": 1,
+              "explanation": "Only comparable work gives meaningful price comparisons."
+            },
+            {
+              "question": "Which evidence is useful?",
+              "options": [
+                "A verbal promise alone",
+                "Pressure to pay quickly",
+                "Independent credentials and a reference where relevant"
+              ],
+              "answer": 2,
+              "explanation": "Independent checks reduce reliance on promises."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: Two repair firms quote R4,500 and R6,300. The cheaper one asks for a large advance without a written scope. The higher quote includes materials, preparation and removal.",
+            "evidence": [
+              "The cheaper estimate does not indicate whether old material will be removed.",
+              "The job is not an emergency."
+            ],
+            "question": "How would you evaluate the options?",
+            "plays": [
+              [
+                "Request the written scope",
+                "CLARITY",
+                "The contractor can explain the exclusions.",
+                "What if the document is incomplete?",
+                [
+                  [
+                    "Request the missing details",
+                    "You can compare equivalent work."
+                  ],
+                  [
+                    "Treat the original price as final",
+                    "Unexpected costs may arise later."
+                  ]
+                ]
+              ],
+              [
+                "Check the higher firm's references",
+                "RELIABILITY",
+                "The scope is clear but reliability needs evidence.",
+                "How do you check?",
+                [
+                  [
+                    "Speak to a relevant past customer",
+                    "You learn from someone who has seen similar work."
+                  ],
+                  [
+                    "Rely on marketing photographs",
+                    "Images alone do not establish reliability."
+                  ]
+                ]
+              ],
+              [
+                "Get a third written estimate",
+                "OPTIONS",
+                "You gain another point of comparison.",
+                "What about the deadline to accept?",
+                [
+                  [
+                    "Decide after verification",
+                    "You retain time to evaluate the offers."
+                  ],
+                  [
+                    "Pay to secure the deal today",
+                    "You commit before understanding the terms."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Compare written work scopes, independent reliability evidence and payment terms before committing."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "radon-is-not-visible",
+          "title": "Invisible air risk: what radon testing tells you",
+          "subtitle": "Understand why measuring indoor air can matter.",
+          "source": "U.S. CDC · Radon and Your Health",
+          "sourceURL": "https://www.cdc.gov/radon/about/",
+          "ideas": [
+            {
+              "title": "Recognize what senses cannot detect",
+              "text": "Radon is a naturally occurring radioactive gas with no smell or visible warning. Elevated indoor exposure over time increases lung cancer risk.",
+              "action": "Look up public-health guidance about radon in your region."
+            },
+            {
+              "title": "Use an appropriate measurement",
+              "text": "Testing, rather than looking at or smelling a room, establishes its radon level. Local guidance explains how to interpret results.",
+              "action": "Find regional testing resources."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Can smell detect elevated radon?",
+              "options": [
+                "Yes",
+                "Only at night",
+                "No, testing is needed"
+              ],
+              "answer": 2,
+              "explanation": "Radon's lack of odor makes testing necessary."
+            },
+            {
+              "question": "Why test indoor air?",
+              "options": [
+                "Radon can accumulate without obvious signs",
+                "Radon appears as coloured dust",
+                "A pleasant smell proves higher exposure"
+              ],
+              "answer": 0,
+              "explanation": "Testing supplies evidence that the senses cannot provide."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
