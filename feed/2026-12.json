@@ -4845,6 +4845,353 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "measure-contribution-not-busyness",
+          "title": "Put a result on the calendar",
+          "subtitle": "A full diary is not the same as a useful week.",
+          "source": "Routledge · Peter F. Drucker, The Effective Executive",
+          "sourceURL": "https://www.routledge.com/The-Effective-Executive-The-Definitive-Guide-to-Getting-the-Right-Things-Done/Drucker/p/book/9780080549354",
+          "book": {
+            "id": "the-effective-executive",
+            "title": "The Effective Executive",
+            "author": "Peter F. Drucker",
+            "category": "Leadership & Management",
+            "sourceURL": "https://www.routledge.com/The-Effective-Executive-The-Definitive-Guide-to-Getting-the-Right-Things-Done/Drucker/p/book/9780080549354"
+          },
+          "ideas": [
+            {
+              "title": "Give your time a destination",
+              "text": "A calendar entry called 'review operations' describes effort. An entry called 'decide which two fulfilment delays to fix' defines a contribution. Both might occupy the same hour, but the second makes the intended output visible.",
+              "action": "Rename one meeting or work block with the result it should produce."
+            },
+            {
+              "title": "Compare commitments with results",
+              "text": "At the end of the week, compare completed outputs with the time invested. A recurring meeting can be worth keeping even if brief; an elaborate status report might be worth shortening if no decision depends on it.",
+              "action": "Identify one recurring block whose value you can test next week."
+            },
+            {
+              "title": "Use the right strength",
+              "text": "If a colleague can turn raw numbers into a clear explanation faster than you, let that strength shape the division of work. Your own contribution might be deciding which question the analysis needs to answer.",
+              "action": "Assign a defined outcome based on a colleague’s demonstrated strength."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which calendar entry makes the expected contribution clearest?",
+              "options": [
+                "Check things",
+                "Decide which two delivery delays to fix",
+                "Attend operations meeting"
+              ],
+              "answer": 1,
+              "explanation": "It specifies the decision to be produced, not merely attendance or activity."
+            },
+            {
+              "question": "What is the best evidence that a recurring task deserves time?",
+              "options": [
+                "It has always been scheduled",
+                "It produces a valuable output or decision",
+                "It takes a long time"
+              ],
+              "answer": 1,
+              "explanation": "A recurring commitment should earn its place through contribution, not duration."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "franchise-rent-royalty-economics",
+          "title": "McDonald’s: The economics of franchising",
+          "subtitle": "Separate the sales at a restaurant from what the brand owner earns.",
+          "source": "McDonald’s Corporation · 2025 Annual Report, property and equipment / revenue",
+          "sourceURL": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/MCD%202025%20Annual%20Report.pdf#page=61",
+          "ideas": [
+            {
+              "title": "Separate the two businesses",
+              "text": "A franchise operator sells meals and bears local operating expenses. In McDonald’s conventional franchise arrangements, the parent company receives rental and royalty income, together with initial fees. Store revenue and franchisor revenue are different measurements.",
+              "action": "Draw two columns for operator and brand owner; list each party's revenue and costs."
+            },
+            {
+              "title": "Understand the minimum",
+              "text": "In a fictional contract, rent is the greater of R20,000 or 8% of monthly sales, and royalties are 5%. At R200,000 sales the percentage rent would be R16,000, so the minimum rent applies and total rent plus royalties is R30,000.",
+              "action": "Calculate the same fictional charges at R300,000 of sales."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "At R300,000 in sales, what is rent plus royalty under the fictional contract?",
+              "options": [
+                "R24,000",
+                "R35,000",
+                "R39,000"
+              ],
+              "answer": 2,
+              "explanation": "Rent is R24,000 because it exceeds the minimum; royalty is R15,000."
+            },
+            {
+              "question": "Who ordinarily records the meal sales in a conventional franchise arrangement?",
+              "options": [
+                "The franchise operator",
+                "The brand owner as its own restaurant revenue",
+                "The landlord alone"
+              ],
+              "answer": 0,
+              "explanation": "The operator sells the meals; the franchisor’s contractual fees are distinct."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You own a successful cafe brand and are considering a second site operated by a franchise partner rather than by your own staff.",
+            "evidence": [
+              "A prospective operator expects R300,000 monthly sales, but its estimate has not been independently tested.",
+              "The partner would pay for staff and stock; your team would support quality, branding and training."
+            ],
+            "question": "How would you design the expansion agreement?",
+            "plays": [
+              [
+                "Test franchise economics before signing",
+                "EVIDENCE",
+                "A downside forecast identifies that the operator struggles to cover rent in quiet months.",
+                "What should you negotiate next?",
+                [
+                  [
+                    "Use a lower base plus a sales-linked charge",
+                    "This may improve operator resilience while sharing stronger sales, subject to the brand owner’s costs."
+                  ],
+                  [
+                    "Keep the initial fees unchanged",
+                    "This protects near-term contractual income but raises the risk of a struggling operator."
+                  ]
+                ]
+              ],
+              [
+                "Own and operate a second site",
+                "CONTROL",
+                "You retain control over training and cash flow, but need capital and management capacity.",
+                "What would you test before committing funds?",
+                [
+                  [
+                    "Run a small location trial",
+                    "You learn about demand before assuming a long lease."
+                  ],
+                  [
+                    "Sign a long lease based on the first shop",
+                    "You take on location risk before confirming that the first shop’s economics transfer."
+                  ]
+                ]
+              ],
+              [
+                "License the brand with limited support",
+                "CAPACITY",
+                "The agreement requires less time from your head office, but quality may vary.",
+                "How would you protect the brand?",
+                [
+                  [
+                    "Agree on measurable service and quality checks",
+                    "The operator knows which outcomes it is responsible for and how exceptions are handled."
+                  ],
+                  [
+                    "Rely on informal assurances",
+                    "The deal is simpler initially but creates ambiguity when standards drift."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Compare both parties’ economics: sustainable fees require a viable operator and a brand owner able to deliver the promised support.",
+            "result": "McDonald’s 2025 annual report records conventional franchise arrangements with fees, ongoing royalties and rent, including minimum rental payments; its reported franchised restaurant revenue was about $16.55 billion."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "treaty-ghent-signing-ratification",
+          "title": "1814: The signing of the Treaty of Ghent",
+          "subtitle": "A diplomatic signature and the implementation of peace are distinct milestones.",
+          "source": "US National Archives · Treaty of Ghent (1814), original treaty",
+          "sourceURL": "https://www.archives.gov/milestone-documents/treaty-of-ghent",
+          "historicalDate": "1814-12-24",
+          "ideas": [
+            {
+              "title": "Record the signing date",
+              "text": "Representatives of Britain and the United States signed the treaty on 24 December 1814 in Ghent, in present-day Belgium. The treaty negotiated an end to the War of 1812. The document itself establishes the date of signature.",
+              "action": "Locate the date at the end of the archival transcript."
+            },
+            {
+              "title": "Check when agreements become binding",
+              "text": "Article XI provided that the agreement became binding after ratification by both parties and an exchange of the ratifications. In the era before rapid communications, military forces did not receive the news immediately.",
+              "action": "Find Article XI and summarize the condition for the agreement to become binding."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What happened in Ghent on 24 December 1814?",
+              "options": [
+                "The treaty was signed",
+                "The first declaration of war was issued",
+                "The US Constitution was adopted"
+              ],
+              "answer": 0,
+              "explanation": "The treaty’s closing text records the signature date and location."
+            },
+            {
+              "question": "What did Article XI require before the treaty was binding?",
+              "options": [
+                "A new declaration of war",
+                "Ratification by both sides and exchange of ratifications",
+                "An immediate public referendum"
+              ],
+              "answer": 1,
+              "explanation": "The agreement specified further formal steps after signing."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "ignore-irrecoverable-costs",
+          "title": "Would you spend more to rescue a stalled project?",
+          "subtitle": "Distinguish costs you cannot recover from the choices still available.",
+          "source": "HM Treasury · The Green Book (2026), sunk costs",
+          "sourceURL": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+          "ideas": [
+            {
+              "title": "Draw a line at today",
+              "text": "A fictional project has already used R12,000 that cannot be recovered. Spending another R8,000 is a separate decision. Compare the future benefits of continuing with the future cost and alternatives rather than trying to justify the money already spent.",
+              "action": "List what you can still change, then exclude the unrecoverable spend from the next choice."
+            },
+            {
+              "title": "Count recoverable value separately",
+              "text": "A partly built prototype could be reused or sold. Those options have future value, even though the original development cost is gone. Continuing the project could mean giving up that value.",
+              "action": "Name one asset, skill or item you could redeploy if you stop a project."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which figure should count as a new cash expense when deciding whether to continue?",
+              "options": [
+                "R12,000 already lost",
+                "R8,000 still to be spent",
+                "R20,000 regardless of choice"
+              ],
+              "answer": 1,
+              "explanation": "The past irrecoverable expense is the same whichever option is chosen."
+            },
+            {
+              "question": "A prototype could be sold today for R2,000. What should you do with this information?",
+              "options": [
+                "Ignore it because the prototype was bought in the past",
+                "Treat the foregone sale value as relevant when continuing",
+                "Add its original cost again"
+              ],
+              "answer": 1,
+              "explanation": "Recoverable value can be given up by choosing an alternative, so it matters."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A small manufacturer has spent R12,000 on a prototype. A contractor requests another R8,000 to complete a feature that potential customers have not tested.",
+            "evidence": [
+              "The original payment is non-refundable; the prototype could be sold now for R2,000.",
+              "The remaining budget could also fund a R1,000 customer test before a larger commitment."
+            ],
+            "question": "What would you do with the remaining budget?",
+            "plays": [
+              [
+                "Run a small demand test",
+                "EVIDENCE",
+                "You show a demo and learn whether buyers will pay for the proposed feature.",
+                "If the signal is weak, what next?",
+                [
+                  [
+                    "Pause and investigate the buyer’s actual need",
+                    "You preserve most of the budget while addressing the uncertainty."
+                  ],
+                  [
+                    "Complete the feature anyway to justify past spending",
+                    "You risk using new money to defend an old decision."
+                  ]
+                ]
+              ],
+              [
+                "Complete the feature immediately",
+                "SPEED",
+                "You may learn from the finished product sooner, but commit R8,000 before validating demand.",
+                "What guardrail would you choose?",
+                [
+                  [
+                    "Set a measurable acceptance and demand milestone",
+                    "You have a clear point to reassess whether the remaining work is useful."
+                  ],
+                  [
+                    "Promise to keep funding until it succeeds",
+                    "The project has no defined stopping rule."
+                  ]
+                ]
+              ],
+              [
+                "Stop development and sell the prototype",
+                "CAPITAL",
+                "The proposed sale could recover R2,000 for another project, although no buyer is guaranteed.",
+                "How would you evaluate the exit?",
+                [
+                  [
+                    "Obtain a real offer and compare alternatives",
+                    "You measure recoverable value rather than guessing."
+                  ],
+                  [
+                    "Assume its build cost equals resale value",
+                    "You may overestimate what the market will pay."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Past spending may teach you something, but future costs, benefits and opportunities should govern the next commitment."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "two-part-plaque-control",
+          "title": "Brushing and cleaning between teeth",
+          "subtitle": "Two small habits reach different surfaces.",
+          "source": "CDC · Oral Health Tips for Adults",
+          "sourceURL": "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+          "ideas": [
+            {
+              "title": "Protect the surfaces you can reach",
+              "text": "Dental plaque is a bacterial film that builds up on teeth. The CDC recommends brushing thoroughly twice each day using fluoride toothpaste. Establishing a repeatable morning and evening cue can help make that routine consistent.",
+              "action": "Identify a reliable daily cue for each brushing session."
+            },
+            {
+              "title": "Reach the spaces a brush may miss",
+              "text": "The CDC also recommends flossing between teeth to remove plaque. Cleaning between adjacent teeth complements brushing instead of replacing it. A dental professional can help with suitable techniques or cleaning aids.",
+              "action": "Check whether your usual oral hygiene routine includes cleaning between teeth."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What type of toothpaste does the CDC recommend for adult brushing?",
+              "options": [
+                "Fluoride toothpaste",
+                "Toothpaste selected only by flavour",
+                "No toothpaste"
+              ],
+              "answer": 0,
+              "explanation": "Fluoride toothpaste helps prevent tooth decay."
+            },
+            {
+              "question": "Why clean between teeth as well as brushing?",
+              "options": [
+                "It replaces brushing entirely",
+                "It cleans areas a toothbrush may not reach well",
+                "It makes dental care unnecessary"
+              ],
+              "answer": 1,
+              "explanation": "The two methods complement each other; neither makes professional care unnecessary."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
