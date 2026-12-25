@@ -5192,6 +5192,357 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "improve-the-limiting-step",
+          "title": "Make the slowest step count",
+          "subtitle": "A busy team is not necessarily producing more finished work.",
+          "source": "North River Press · The Goal",
+          "sourceURL": "https://northriverpress.com/the-goal-30th-anniversary-edition/",
+          "book": {
+            "id": "the-goal-goldratt",
+            "title": "The Goal",
+            "author": "Eliyahu M. Goldratt & Jeff Cox",
+            "category": "Business & Systems",
+            "sourceURL": "https://northriverpress.com/the-goal-30th-anniversary-edition/"
+          },
+          "ideas": [
+            {
+              "title": "Find where output is stuck",
+              "text": "The publisher’s explanation of the Theory of Constraints describes how dependent steps can limit the system. Imagine a studio that drafts twelve layouts a day but can approve only six. Drafting faster alone will increase the queue rather than finished layouts.",
+              "action": "Measure completed output and pending work at each stage of a process."
+            },
+            {
+              "title": "Protect the scarce resource",
+              "text": "If approval is the limiting step, give the reviewer complete briefs and reserve time for the decisions only they can make. Remove avoidable rework upstream before hiring another designer.",
+              "action": "Identify one interruption or incomplete input that wastes time at the limiting step."
+            },
+            {
+              "title": "Look again after improvement",
+              "text": "Once approvals rise to twelve per day, another step may become the constraint. The original problem is not necessarily the next one.",
+              "action": "Set a date to remeasure throughput rather than assuming your first improvement solved everything."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Drafting increases from 12 to 18 layouts per day while approval stays at six. What happens to finished output, assuming no other changes?",
+              "options": [
+                "It immediately triples",
+                "It stays limited to six approvals per day",
+                "It becomes 18 per day"
+              ],
+              "answer": 1,
+              "explanation": "The approval limit has not changed, so extra drafts do not become finished work."
+            },
+            {
+              "question": "What should you measure after improving the approval step?",
+              "options": [
+                "The new limiting stage and completed output",
+                "Only the old approval backlog",
+                "How busy each designer looks"
+              ],
+              "answer": 0,
+              "explanation": "Measure the whole process again to identify what now limits results."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "fund-the-payment-gap",
+          "title": "A sale can be profitable and still leave you short of cash",
+          "subtitle": "Design payment terms around the timing of real expenses.",
+          "source": "Australian Government · Payment terms",
+          "sourceURL": "https://business.gov.au/finance/payments-and-invoicing/payment-terms",
+          "ideas": [
+            {
+              "title": "Calculate the funding gap",
+              "text": "In a fictional print job, the customer agrees to pay R20,000 in 30 days. You must pay the supplier R12,000 today. Before other expenses, the job has a gross margin of R8,000, but the supplier still needs cash before you collect the invoice.",
+              "action": "Plot the dates and amounts of the next three cash inflows and outflows."
+            },
+            {
+              "title": "Negotiate timing before accepting",
+              "text": "A deposit, staged billing or agreed supplier credit can reduce the gap without changing the quoted price. Confirm what is due and when in writing, rather than assuming a client will pay early.",
+              "action": "Draft two payment schedules for the same hypothetical sale."
+            },
+            {
+              "title": "Set a credit limit",
+              "text": "A customer who pays late can tie up money needed for other jobs. The appropriate credit limit depends on the cash available and the commercial risk of each relationship.",
+              "action": "Set an example maximum unpaid balance for a fictional new customer."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "A R20,000 sale has a R12,000 supplier cost due immediately and payment due in 30 days. What cash is needed today before other costs, if no deposit is paid?",
+              "options": [
+                "R8,000",
+                "R12,000",
+                "R0"
+              ],
+              "answer": 1,
+              "explanation": "The supplier requires R12,000 before the customer pays."
+            },
+            {
+              "question": "What does a R10,000 deposit reduce the immediate supplier funding gap to?",
+              "options": [
+                "R2,000",
+                "R10,000",
+                "R12,000"
+              ],
+              "answer": 0,
+              "explanation": "R12,000 less the R10,000 deposit leaves R2,000 to fund."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: Your print studio has R15,000 available. A new corporate customer proposes a R20,000 job payable after delivery in 30 days. The supplier requires R12,000 now, and an existing R6,000 bill is due this week.",
+            "evidence": [
+              "Without earlier customer payment, the company would be R3,000 short after both immediate bills.",
+              "A 50% deposit would add R10,000 before production, provided the customer agrees and actually pays."
+            ],
+            "question": "How would you protect working capital without abandoning a promising customer?",
+            "plays": [
+              [
+                "Request a deposit before production",
+                "LIQUIDITY",
+                "The client may accept or ask why a deposit is necessary.",
+                "If the client asks for an exception, what next?",
+                [
+                  [
+                    "Offer staged payment linked to delivery milestones",
+                    "You can lower upfront exposure while negotiating acceptable terms."
+                  ],
+                  [
+                    "Begin work before the deposit clears",
+                    "The contractual promise does not yet provide cash."
+                  ]
+                ]
+              ],
+              [
+                "Seek longer supplier terms",
+                "NEGOTIATION",
+                "The supplier may allow you to purchase on credit instead of paying immediately.",
+                "What do you confirm with the supplier?",
+                [
+                  [
+                    "Get written due dates and any added charges",
+                    "You can check whether the change actually covers the funding gap."
+                  ],
+                  [
+                    "Assume their verbal flexibility covers every expense",
+                    "Cash exposure remains uncertain."
+                  ]
+                ]
+              ],
+              [
+                "Accept only within a credit limit",
+                "RISK",
+                "You restrict how much working capital can be tied up by a new client.",
+                "What if the proposed job exceeds your limit?",
+                [
+                  [
+                    "Reduce the first order size or negotiate payment timing",
+                    "You establish the relationship without exceeding the limit."
+                  ],
+                  [
+                    "Raise the limit solely because the invoice is large",
+                    "A valuable sale does not necessarily make the timing risk affordable."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Profit and cash flow answer different questions. Negotiate the payment schedule and make sure the near-term funding gap is affordable before committing."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "william-coronation-1066",
+          "title": "1066: Christmas Day at Westminster Abbey",
+          "subtitle": "A coronation marked the beginning of a long institutional tradition.",
+          "source": "The Royal Family · 100 Coronation Facts",
+          "sourceURL": "https://www.royal.uk/100-coronation-facts",
+          "historicalDate": "1066-12-25",
+          "ideas": [
+            {
+              "title": "Locate the first ceremony",
+              "text": "On 25 December 1066, William I became the first sovereign to have a coronation in Westminster Abbey. The date and site give us a precise reference point for the tradition.",
+              "action": "Mark 1066 on a timeline and write the name of the monarch and the location."
+            },
+            {
+              "title": "Notice what came later",
+              "text": "The coronation chair associated with Edward I was commissioned in 1300. It was not present at William’s ceremony. A tradition can retain its venue while acquiring new objects and symbols over centuries.",
+              "action": "Put the coronation of William and construction of the chair in chronological order."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Who was crowned in Westminster Abbey on Christmas Day 1066?",
+              "options": [
+                "William I",
+                "Edward I",
+                "George VI"
+              ],
+              "answer": 0,
+              "explanation": "William I's coronation was the abbey's first monarchic coronation."
+            },
+            {
+              "question": "Was the chair made in 1300 already present at the 1066 coronation?",
+              "options": [
+                "Yes, it was commissioned in 1066",
+                "No, it was made centuries later",
+                "The chair was made in 1953"
+              ],
+              "answer": 1,
+              "explanation": "The chair's construction postdates the 1066 event by more than two centuries."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "test-the-estimate-driver",
+          "title": "Which assumption could flip the decision?",
+          "subtitle": "Test a single uncertain input before committing to a budget.",
+          "source": "U.S. GAO · Cost Estimating and Assessment Guide, chapter 11",
+          "sourceURL": "https://files.gao.gov/assets/gao-20-195g.pdf#page=146",
+          "ideas": [
+            {
+              "title": "Change one input at a time",
+              "text": "Sensitivity analysis shows how a cost estimate responds to different assumptions. For a fictional project expected to require 100 contractor hours at R300 each, a 20-hour overrun increases the estimate by R6,000 if the hourly rate stays fixed.",
+              "action": "Pick one uncertain input in a cost estimate and calculate low, base and high cases."
+            },
+            {
+              "title": "Find a threshold, not just a forecast",
+              "text": "If you have R36,000 for the labour example, the cost fits at 120 hours but exceeds the budget with further hours. The threshold tells you what evidence to seek before spending.",
+              "action": "Calculate the maximum affordable quantity for one cost driver."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "With a contractor charging R300 per hour, what does 120 hours cost?",
+              "options": [
+                "R30,000",
+                "R36,000",
+                "R6,000"
+              ],
+              "answer": 1,
+              "explanation": "120 multiplied by R300 equals R36,000."
+            },
+            {
+              "question": "Why vary hours while holding the rate constant during sensitivity testing?",
+              "options": [
+                "To isolate how hours affect the estimate",
+                "To guarantee the final invoice",
+                "To eliminate all uncertainty"
+              ],
+              "answer": 0,
+              "explanation": "Changing one factor independently makes its effect easier to interpret."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A website rebuild is estimated at R30,000 for 100 hours at R300 per hour. Your labour budget is R36,000. The developer says the estimate depends on the state of legacy integrations.",
+            "evidence": [
+              "A 20-hour increase uses the entire labour contingency.",
+              "A short diagnostic could identify integration risk before a fixed scope is agreed."
+            ],
+            "question": "How would you decide whether to proceed?",
+            "plays": [
+              [
+                "Test labour-hour sensitivity first",
+                "EVIDENCE",
+                "You calculate the total under 80, 100 and 130 hours.",
+                "If 130 hours looks plausible, what next?",
+                [
+                  [
+                    "Ask for scoped evidence and revise the plan",
+                    "The forecast can be improved before making a larger commitment."
+                  ],
+                  [
+                    "Use the optimistic figure because it fits",
+                    "The budget ignores a credible overrun."
+                  ]
+                ]
+              ],
+              [
+                "Use a phased agreement",
+                "REVERSIBILITY",
+                "You commit to diagnostic work before approving the full build.",
+                "What should release the next phase?",
+                [
+                  [
+                    "A revised estimate and defined deliverables",
+                    "The next commitment is based on better information."
+                  ],
+                  [
+                    "The passage of a week alone",
+                    "Time elapsed does not establish that the uncertainty is resolved."
+                  ]
+                ]
+              ],
+              [
+                "Reduce the initial scope",
+                "CAPITAL",
+                "Removing nonessential features might fit the initial budget, but some work remains uncertain.",
+                "Which features do you remove?",
+                [
+                  [
+                    "Items with little immediate value that can be added later",
+                    "You preserve the key outcome while keeping the first spend manageable."
+                  ],
+                  [
+                    "Critical controls simply because they are expensive",
+                    "The scope saving could create a more costly failure later."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Change one assumption at a time, find the threshold at which the choice changes, and acquire evidence before committing."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "adjust-exercise-for-heat",
+          "title": "Make the weather part of the exercise plan",
+          "subtitle": "Heat changes the demands of outdoor activity.",
+          "source": "CDC · Heat and Athletes",
+          "sourceURL": "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+          "ideas": [
+            {
+              "title": "Move the session, not the goal",
+              "text": "Exertion in hot weather raises the likelihood of dehydration and heat illness. Choosing a cooler part of the day and starting at an easier pace can reduce the heat burden.",
+              "action": "Check the forecast before planning an outdoor activity; identify a cooler time or indoor option."
+            },
+            {
+              "title": "Keep water available and heed warning signs",
+              "text": "Have water accessible during activity. If faintness or weakness develops in the heat, stop and move somewhere cool. Seek medical attention immediately if symptoms of heat illness occur.",
+              "action": "Identify a shaded rest area and how to get help before an outdoor session."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which is the better plan for an outdoor workout on a very hot day?",
+              "options": [
+                "Exercise at the hottest time to build toughness",
+                "Choose a cooler time and adjust the pace",
+                "Wear heavy clothing to sweat more"
+              ],
+              "answer": 1,
+              "explanation": "Cooler timing and adjusted exertion reduce heat strain."
+            },
+            {
+              "question": "What should someone do if they feel faint or weak while exercising in the heat?",
+              "options": [
+                "Push through until the end",
+                "Stop, move somewhere cool and seek medical care immediately if heat illness symptoms occur",
+                "Ignore it if the workout is short"
+              ],
+              "answer": 1,
+              "explanation": "Faintness or weakness can signal heat illness. Stop activity, cool down and seek care promptly."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
