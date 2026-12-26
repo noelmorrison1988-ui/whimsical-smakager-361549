@@ -5543,6 +5543,367 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "turn-the-meeting-into-a-test",
+          "title": "Turn a meeting into evidence",
+          "subtitle": "Distinguish talking about improvement from actually improving the work.",
+          "source": "Harvard Business Review Press · The Knowing-Doing Gap",
+          "sourceURL": "https://store.hbr.org/product/the-knowing-doing-gap-how-smart-companies-turn-knowledge-into-action/1240",
+          "book": {
+            "id": "knowing-doing-gap",
+            "title": "The Knowing-Doing Gap",
+            "author": "Jeffrey Pfeffer & Robert I. Sutton",
+            "category": "Business & Systems",
+            "sourceURL": "https://store.hbr.org/product/the-knowing-doing-gap-how-smart-companies-turn-knowledge-into-action/1240"
+          },
+          "ideas": [
+            {
+              "title": "Replace a recommendation with a trial",
+              "text": "The authors examine why organisations can understand a better way to operate yet fail to implement it. In a fictional support team, everyone agrees that handovers should be clearer. Rather than scheduling another discussion, try a short handover format on the next five tickets.",
+              "action": "Choose one agreed improvement and specify where it will be tried."
+            },
+            {
+              "title": "Make progress observable",
+              "text": "A document approving a new procedure does not show that anyone used it. Check how many of the five handovers contain enough information for the next person to act without a clarification.",
+              "action": "Define a visible result and a review date for the trial."
+            },
+            {
+              "title": "Learn without punishing disclosure",
+              "text": "If the format fails, ask the people using it what happened. A missing field is useful evidence about the experiment, not an automatic reason to blame the person reporting it.",
+              "action": "Invite the person doing the work to suggest one adjustment."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which provides the strongest evidence that a new handover method is useful?",
+              "options": [
+                "An enthusiastic meeting",
+                "A set of completed handovers with fewer avoidable clarification requests",
+                "A longer policy document"
+              ],
+              "answer": 1,
+              "explanation": "Observed outcomes show whether a change was implemented and helped."
+            },
+            {
+              "question": "A trial reveals a missing field. What should the team do next?",
+              "options": [
+                "Hide the failure",
+                "Declare the entire improvement impossible",
+                "Ask users what was missing and try an adjusted format"
+              ],
+              "answer": 2,
+              "explanation": "Treating problems as information makes the next attempt more useful."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "release-cash-from-stale-stock",
+          "title": "When old stock occupies tomorrow’s shelf",
+          "subtitle": "Measure what clearance frees up, not just what it costs.",
+          "source": "Australian Government · Improve your cash flow",
+          "sourceURL": "https://business.gov.au/finance/cash-flow/improve-your-cash-flow",
+          "ideas": [
+            {
+              "title": "Separate book value from a cash opportunity",
+              "text": "Imagine a shop with 40 unsold lamps purchased for R200 each. Their original R8,000 cost is not cash available today. Selling the lamps at R150 each would bring in R6,000 before selling expenses, but recognise a gross loss of R2,000.",
+              "action": "Pick a fictional slow-moving item and compare its recorded cost with potential clearance proceeds."
+            },
+            {
+              "title": "Measure the space and time released",
+              "text": "Holding slow stock can use space that faster sellers could occupy. Compare projected net proceeds from clearing now with expected proceeds and holding costs from waiting. The figures are forecasts, not guaranteed sales.",
+              "action": "Write down the alternative use of space and cash if the old stock sells."
+            },
+            {
+              "title": "Stop the problem repeating",
+              "text": "Check what caused the overstock: order size, a seasonal forecast, or a product that customers did not want. A clearance campaign without a purchasing adjustment can leave the same problem next quarter.",
+              "action": "Choose one purchasing rule to review after a clearance test."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "If all 40 lamps sell at R150 each, what is the sales revenue?",
+              "options": [
+                "R8,000",
+                "R2,000",
+                "R6,000"
+              ],
+              "answer": 2,
+              "explanation": "Forty times R150 is R6,000 before selling expenses."
+            },
+            {
+              "question": "What should guide the choice between clearing and continuing to hold old stock?",
+              "options": [
+                "Expected future net cash, storage and alternative uses",
+                "Only its original cost",
+                "The number of boxes on the shelf"
+              ],
+              "answer": 0,
+              "explanation": "The decision concerns the cash and capacity each option could produce from today."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A homeware shop has 40 slow-selling lamps costing R200 each. A clearance buyer offers R150 each today. The owner wants to free the shelf for a new product but is reluctant to recognise a loss.",
+            "evidence": [
+              "A full clearance yields R6,000 before selling costs and a gross loss of R2,000.",
+              "Keeping the lamps may yield higher prices, but the timing and volume of future sales are uncertain."
+            ],
+            "question": "Which approach would you take with the slow-moving stock?",
+            "plays": [
+              [
+                "Accept the clearance offer",
+                "CASH",
+                "Cash becomes available and shelf space is freed, but the gross loss is realised.",
+                "How do you prevent the same overstock?",
+                [
+                  [
+                    "Review purchasing quantities and sales history",
+                    "Buying can be adjusted to actual demand."
+                  ],
+                  [
+                    "Order more of the same lamps immediately",
+                    "The same exposure may recur."
+                  ]
+                ]
+              ],
+              [
+                "Try a timed retail markdown",
+                "EVIDENCE",
+                "You could learn whether customers respond to a less severe discount.",
+                "What would end the markdown test?",
+                [
+                  [
+                    "Set a date and a minimum sales target",
+                    "You create a clear point to reassess slow stock."
+                  ],
+                  [
+                    "Keep the promotion running indefinitely",
+                    "Holding time and uncertainty remain unresolved."
+                  ]
+                ]
+              ],
+              [
+                "Keep stock and estimate the cost of waiting",
+                "OPTION VALUE",
+                "Higher prices may be possible, but shelf space stays occupied.",
+                "What evidence should support waiting?",
+                [
+                  [
+                    "Use recent comparable sales and expected holding costs",
+                    "You compare a realistic alternative with the known clearance offer."
+                  ],
+                  [
+                    "Assume original price will return automatically",
+                    "Purchase cost alone does not predict demand."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Compare the expected cash and use of capacity from each realistic option, then correct the purchasing process that created slow stock."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "indian-ocean-tsunami-2004",
+          "title": "2004: The Indian Ocean tsunami and the warning gap",
+          "subtitle": "A disaster exposed why detection and communication both matter.",
+          "source": "NOAA · 2004 Indian Ocean Tsunami",
+          "sourceURL": "https://www.noaa.gov/jetstream/2004tsu_max",
+          "historicalDate": "2004-12-26",
+          "ideas": [
+            {
+              "title": "Trace the event",
+              "text": "On 26 December 2004, an earthquake near Sumatra generated waves that crossed the Indian Ocean and were recorded far beyond it. The event revealed that tsunami danger was not confined to the Pacific.",
+              "action": "Locate Sumatra and the Indian Ocean on a map."
+            },
+            {
+              "title": "Connect science with communication",
+              "text": "NOAA describes how the catastrophe prompted investment in regional warning and mitigation. Today national centres within the Indian Ocean system receive information, assess hazards and communicate alerts.",
+              "action": "Draw a simple chain from detection to assessment to public warning."
+            },
+            {
+              "title": "Information must reach the people at risk",
+              "text": "A detection instrument is useful only if reliable messages reach communities and people know how to respond. Preparedness includes both technical infrastructure and education.",
+              "action": "Explain why a sensor alone does not constitute a complete warning system."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What generated the tsunami on 26 December 2004?",
+              "options": [
+                "A severe windstorm",
+                "An earthquake near Sumatra",
+                "A routine tide"
+              ],
+              "answer": 1,
+              "explanation": "The undersea earthquake displaced water and generated tsunami waves."
+            },
+            {
+              "question": "Which is part of a complete warning system?",
+              "options": [
+                "Detection, threat assessment and public communication",
+                "Only a sensor at sea",
+                "Only an internet map"
+              ],
+              "answer": 0,
+              "explanation": "Detection must connect to assessment and a warning people can receive and understand."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "price-the-risk-not-just-the-average",
+          "title": "A small probability can still mean a large problem",
+          "subtitle": "Use expected cost and maximum exposure together when judging risk.",
+          "source": "UK Treasury · The Green Book, risk and uncertainty",
+          "sourceURL": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+          "ideas": [
+            {
+              "title": "Calculate an expected loss",
+              "text": "Imagine a delivery process has an estimated 10% chance of an R20,000 disruption. Multiplying the hypothetical probability by the loss gives an expected cost of R2,000. This is an average across many comparable cases, not the actual bill for one disruption.",
+              "action": "Calculate expected cost for a fictional risk of your own."
+            },
+            {
+              "title": "Check the worst plausible outcome",
+              "text": "Even when an expected cost appears small, the full loss can exceed the money available. An organisation with only R8,000 in reserves might not be able to absorb an R20,000 event.",
+              "action": "Compare the full potential loss with the available buffer."
+            },
+            {
+              "title": "Assess the cost of reducing risk",
+              "text": "A control that costs R1,500 and genuinely reduces the probability from 10% to 2% would reduce expected loss by R1,600 in this example. Check the evidence that the control actually works before treating the estimate as reliable.",
+              "action": "Write down the assumption that makes a proposed safeguard worthwhile."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What is the expected loss if a hypothetical 10% risk costs R20,000 when it occurs?",
+              "options": [
+                "R200",
+                "R2,000",
+                "R20,000"
+              ],
+              "answer": 1,
+              "explanation": "0.10 × R20,000 = R2,000."
+            },
+            {
+              "question": "Does an expected loss of R2,000 guarantee the maximum loss is R2,000?",
+              "options": [
+                "Yes",
+                "No, the event could still cost R20,000",
+                "Yes, if it was calculated correctly"
+              ],
+              "answer": 1,
+              "explanation": "The expected value is a probability-weighted average, not a cap."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: A small delivery company faces a hypothetical 10% chance of an R20,000 disruption during a planned campaign. It has R8,000 of available reserves. One supplier offers a R1,500 backup service that it claims reduces the probability to 2%.",
+            "evidence": [
+              "Estimated expected loss is R2,000 without the backup, R400 with it, if the probabilities are reliable.",
+              "A full disruption could exceed the company’s cash buffer even if the average cost seems affordable."
+            ],
+            "question": "How would you evaluate the backup?",
+            "plays": [
+              [
+                "Verify the supplier’s claim",
+                "EVIDENCE",
+                "The estimated reduction is valuable only if the backup works when needed.",
+                "How do you evaluate reliability?",
+                [
+                  [
+                    "Check service terms and prior performance",
+                    "You can test the central risk-reduction assumption."
+                  ],
+                  [
+                    "Accept the claim without checking",
+                    "The estimated probabilities may not reflect reality."
+                  ]
+                ]
+              ],
+              [
+                "Plan for the maximum exposure",
+                "RESILIENCE",
+                "A severe disruption could exceed the available reserve.",
+                "Which action would reduce exposure?",
+                [
+                  [
+                    "Negotiate a credible cap or alternate delivery arrangement",
+                    "You reduce the impact or ensure resources to respond."
+                  ],
+                  [
+                    "Ignore exposure because the expected loss is small",
+                    "The company could still face an unaffordable event."
+                  ]
+                ]
+              ],
+              [
+                "Compare total expected costs",
+                "ECONOMICS",
+                "The backup plus residual expected loss totals R1,900 on the stated assumptions.",
+                "What if the probability estimate is uncertain?",
+                [
+                  [
+                    "Calculate alternative probabilities and check the worst case",
+                    "You see when the preferred option changes."
+                  ],
+                  [
+                    "Treat estimated expected cost as a guaranteed bill",
+                    "You confuse a modelled average with an actual outcome."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Expected value helps compare choices, but examine evidence quality and maximum affordable exposure as separate questions."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "separate-raw-and-ready-to-eat",
+          "title": "Keep raw food and ready-to-eat food apart",
+          "subtitle": "Avoid transferring contamination during meal preparation.",
+          "source": "CDC · Preventing Food Poisoning",
+          "sourceURL": "https://www.cdc.gov/food-safety/prevention/index.html",
+          "ideas": [
+            {
+              "title": "Give different foods different preparation surfaces",
+              "text": "Raw meat and poultry may carry germs that spread to food eaten without further cooking. Use a separate board or plate for raw ingredients and for salad, bread or other ready-to-eat foods.",
+              "action": "Identify which utensils contact raw ingredients during a meal."
+            },
+            {
+              "title": "Plan the clean handoff",
+              "text": "Wash hands after handling raw animal products and clean used surfaces and utensils with hot, soapy water before reuse. Keeping the preparation stages separate reduces opportunities for contamination.",
+              "action": "Set out clean serving plates before preparing raw ingredients."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which plate should hold cooked food?",
+              "options": [
+                "The same unwashed plate that held raw meat",
+                "A clean serving plate",
+                "Either plate if it looks dry"
+              ],
+              "answer": 1,
+              "explanation": "A clean plate avoids transferring contamination from raw food."
+            },
+            {
+              "question": "Why use a separate board for salad and raw poultry?",
+              "options": [
+                "It makes the salad colder",
+                "It makes poultry cook faster",
+                "It reduces transfer of germs to food that may not be cooked"
+              ],
+              "answer": 2,
+              "explanation": "Ready-to-eat foods receive no additional cooking step to destroy transferred germs."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
