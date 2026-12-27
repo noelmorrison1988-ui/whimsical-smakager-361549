@@ -5904,6 +5904,353 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "make-the-work-inviting",
+          "title": "Make the next piece of work inviting",
+          "subtitle": "A small change to the experience can help you get started without demanding more willpower.",
+          "source": "Ali Abdaal · Feel-Good Productivity (author)",
+          "sourceURL": "https://aliabdaal.com/feel-good-productivity/",
+          "book": {
+            "id": "feel-good-productivity",
+            "title": "Feel-Good Productivity",
+            "author": "Ali Abdaal",
+            "category": "Productivity & Personal Growth",
+            "sourceURL": "https://celadonbooks.com/book/feel-good-productivity-ali-abdaal/"
+          },
+          "ideas": [
+            {
+              "title": "Change the experience, not the goal",
+              "text": "If a recurring task feels exhausting before you begin, try changing one part of the experience. For example, make a difficult report into a short detective exercise: find one surprising number and explain it. This is an experiment, not a guarantee that every task will become enjoyable.",
+              "action": "Choose a task you keep postponing and give it one interesting question to answer."
+            },
+            {
+              "title": "Check whether the change helped",
+              "text": "A new routine is useful only if it helps you complete meaningful work sustainably. Compare what you finished and how you felt afterward, rather than judging the new routine by how impressive it looks.",
+              "action": "After two attempts, note the finished output and whether you would repeat the routine."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which experiment changes the experience without changing the goal?",
+              "options": [
+                "Set a bigger deadline for the same work",
+                "Find one interesting question to answer while completing the same report",
+                "Replace the report with unrelated entertainment"
+              ],
+              "answer": 1,
+              "explanation": "An engaging question gives the original task a more inviting entry point."
+            },
+            {
+              "question": "How should you judge the experiment?",
+              "options": [
+                "By how elaborate the routine is",
+                "By whether it looks productive to others",
+                "By completed work and whether it is sustainable"
+              ],
+              "answer": 2,
+              "explanation": "A useful method supports both meaningful output and repeatability."
+            }
+          ],
+          "clip": {
+            "id": "h_TvzVO7LVk",
+            "title": "Ali Abdaal | Feel-Good Productivity: How to Do More of What Matters to You | Talks at Google",
+            "channel": "Talks at Google"
+          }
+        },
+        {
+          "track": "business",
+          "slug": "shopify-logistics-partner",
+          "title": "Shopify: When a service belongs with a partner",
+          "subtitle": "A customer can need a capability that you do not need to own outright.",
+          "source": "Shopify · June 6, 2023 transaction announcement",
+          "sourceURL": "https://www.shopify.com/investors/press-releases/shopify-completes-sale-shopify-logistics-flexport",
+          "ideas": [
+            {
+              "title": "Separate customer value from ownership",
+              "text": "Shopify transferred most of its former logistics business to Flexport in June 2023. In exchange it obtained an additional 13% equity stake in Flexport. A useful strategic question is whether delivering customer value requires operating every capability yourself.",
+              "action": "Name one service your customers need and list how you could deliver it without owning the entire operation."
+            },
+            {
+              "title": "Keep the connection accountable",
+              "text": "A partnership can reduce the direct operating burden, but it does not eliminate the need to manage service quality. A hypothetical retailer using a delivery partner still needs visibility into late shipments and a way to resolve exceptions.",
+              "action": "Choose one customer-facing outcome a potential partner would need to report regularly."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What did Shopify transfer in June 2023?",
+              "options": [
+                "Its entire commerce platform",
+                "Most of its former logistics business",
+                "Its ownership of Flexport entirely"
+              ],
+              "answer": 1,
+              "explanation": "It sold most of Shopify Logistics to Flexport."
+            },
+            {
+              "question": "Which question best tests the logic of a delivery partnership?",
+              "options": [
+                "Who owns the biggest warehouse?",
+                "Can the partner deliver a reliable customer outcome under clear responsibilities?",
+                "Can we stop tracking delivery complaints?"
+              ],
+              "answer": 1,
+              "explanation": "Service quality and accountability matter even when another business performs the work."
+            }
+          ],
+          "scenario": {
+            "brief": "A commerce platform has built a delivery operation, but running it takes engineering attention from the core product. A specialist offers to take over the delivery capability. This is a fictional simulation inspired by the Shopify transaction.",
+            "evidence": [
+              "Merchants rely on predictable fulfilment and need continuity if the operator changes.",
+              "The proposed specialist operates logistics at scale, but service levels and transition costs need agreement."
+            ],
+            "question": "How do you decide which capability to own?",
+            "plays": [
+              [
+                "Keep the operation internally",
+                "CONTROL",
+                "You keep direct control, but the team still splits its focus between software and fulfilment.",
+                "What is the first thing you measure?",
+                [
+                  [
+                    "Separate operating costs and customer outcomes",
+                    "You can compare both cost and the quality customers receive."
+                  ],
+                  [
+                    "Count only internal headcount",
+                    "The number hides service quality and the software work being deferred."
+                  ]
+                ]
+              ],
+              [
+                "Negotiate a partner handover",
+                "FOCUS",
+                "The specialist could run delivery while the platform retakes engineering capacity. The migration must be managed.",
+                "Which condition belongs in the agreement?",
+                [
+                  [
+                    "Clear service targets and an escalation route",
+                    "The arrangement links ownership changes to actual customer experience."
+                  ],
+                  [
+                    "Trust that the partner will handle everything",
+                    "Responsibility becomes ambiguous when a shipment fails."
+                  ]
+                ]
+              ],
+              [
+                "Trial a limited partner segment",
+                "REVERSIBILITY",
+                "A bounded transition could reveal how the partnership works before all merchants migrate.",
+                "What makes the trial useful?",
+                [
+                  [
+                    "Set baseline metrics and a review date",
+                    "The comparison helps you decide whether to expand, adjust or stop."
+                  ],
+                  [
+                    "Move the easiest orders without tracking them",
+                    "The trial may feel smooth but gives weak evidence about performance."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Focus ownership on the activities that justify it, and define customer outcomes and accountability wherever another provider delivers the work.",
+            "result": "On June 6, 2023, Shopify reported the completed sale of most of Shopify Logistics to Flexport and an additional 13% equity stake in Flexport. The transaction announcement does not by itself establish the long-term performance of the arrangement."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "imf-articles-agreement",
+          "title": "1945: The IMF becomes a formal institution",
+          "subtitle": "Distinguish the conference agreement, legal establishment and start of operations.",
+          "source": "International Monetary Fund · Overview of the IMF",
+          "sourceURL": "https://www.elibrary.imf.org/display/book/9781589066250/C1.xml",
+          "historicalDate": "1945-12-27",
+          "ideas": [
+            {
+              "title": "Three dates, three milestones",
+              "text": "Representatives negotiated a new monetary framework at Bretton Woods in July 1944. The IMF was established on December 27, 1945, when 29 countries signed its Articles of Agreement. It started operations in March 1947.",
+              "action": "Write the three milestones as design, establishment and operation on a timeline."
+            },
+            {
+              "title": "Why institutional rules mattered",
+              "text": "The Fund was created in the aftermath of economic instability and competing national monetary policies. International coordination was intended to support stability rather than rely solely on each country acting separately.",
+              "action": "Identify one modern example where cooperation requires more than an informal agreement."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What took place on December 27, 1945?",
+              "options": [
+                "The Bretton Woods conference began",
+                "The IMF's Articles of Agreement were signed by 29 countries, establishing the institution",
+                "France made the first drawing from the IMF"
+              ],
+              "answer": 1,
+              "explanation": "The conference had taken place in 1944; operations began later in 1947."
+            },
+            {
+              "question": "Why distinguish a negotiation date from an operating date?",
+              "options": [
+                "They may represent different stages of an institution's creation",
+                "They are always identical",
+                "Negotiations automatically make an institution operational"
+              ],
+              "answer": 0,
+              "explanation": "Agreement, legal establishment and practical operations do not necessarily occur together."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "correct-the-optimistic-estimate",
+          "title": "What did the last three projects really take?",
+          "subtitle": "Use actual durations from similar work to challenge an optimistic deadline.",
+          "source": "HM Treasury · Green Book supplementary guidance on optimism bias",
+          "sourceURL": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-optimism-bias",
+          "ideas": [
+            {
+              "title": "Start with completed projects",
+              "text": "An inside estimate often focuses on how the new plan should work. A comparison with similar completed projects can reveal how often apparently simple work takes longer. HM Treasury's appraisal guidance recommends adjustments based on evidence from past or comparable work.",
+              "action": "Find three completed tasks similar to one you are estimating and note their actual duration."
+            },
+            {
+              "title": "Explain the difference",
+              "text": "Historical data is a starting point rather than a rule that the next project must take the same time. If the new project has fewer dependencies, explain which work has actually been removed before reducing the estimate.",
+              "action": "Write down the reason for your most important adjustment and what would prove it wrong."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which evidence directly challenges the claim that a repeat project takes four days?",
+              "options": [
+                "Actual recorded durations of similar completed projects",
+                "The colour of the planning board",
+                "The confidence of the person submitting the estimate"
+              ],
+              "answer": 0,
+              "explanation": "Comparable observed performance provides a basis for adjusting the forecast."
+            },
+            {
+              "question": "Past projects took six days, but your team now proposes four. What justifies an adjustment?",
+              "options": [
+                "The team wants to finish earlier",
+                "A verified reduction in the work or dependencies",
+                "The date has already been printed"
+              ],
+              "answer": 1,
+              "explanation": "A specific changed condition can support an adjustment; a desired deadline cannot establish feasibility."
+            }
+          ],
+          "scenario": {
+            "brief": "In this fictional exercise, a team promises a new internal portal in four working days. Three comparable releases took six, seven and eight days. A sponsor needs an agreed launch date today.",
+            "evidence": [
+              "The new portal uses a template, but the team has not measured how much review time the template saves.",
+              "The sponsor can accept a small pilot earlier or a complete launch later."
+            ],
+            "question": "What commitment would you make?",
+            "plays": [
+              [
+                "Promise four days",
+                "SPEED",
+                "The sponsor gets an ambitious date, but it rests on an untested assumption.",
+                "How will you handle review delays?",
+                [
+                  [
+                    "Define a smaller pilot as the early milestone",
+                    "You can retain early value while being clearer about scope."
+                  ],
+                  [
+                    "Assume the reviews will be instant",
+                    "You leave a predictable dependency outside the estimate."
+                  ]
+                ]
+              ],
+              [
+                "Use seven days as the starting estimate",
+                "EVIDENCE",
+                "You use the median of three comparable actual durations rather than the desired date.",
+                "Can the estimate be improved?",
+                [
+                  [
+                    "Check the differences in scope and dependencies",
+                    "You account for real improvements rather than treating the past as destiny."
+                  ],
+                  [
+                    "Ignore the template entirely",
+                    "You may overlook a useful change that could shorten the work."
+                  ]
+                ]
+              ],
+              [
+                "Offer separate pilot and full launch dates",
+                "REVERSIBILITY",
+                "The sponsor sees an earlier smaller deliverable and a more cautious full launch.",
+                "What should qualify the pilot?",
+                [
+                  [
+                    "Agree its scope and acceptance criteria",
+                    "The early delivery has a measurable boundary."
+                  ],
+                  [
+                    "Call any unfinished screen a launch",
+                    "The wording conceals the work still required."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Use observed completion times as a base, adjust for differences you can explain, and make early partial scope explicit."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "blood-pressure-comparable-readings",
+          "title": "Make a blood pressure reading comparable",
+          "subtitle": "How setup, preparation and position affect the usefulness of a reading.",
+          "source": "American Heart Association · Home Blood Pressure Monitoring",
+          "sourceURL": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+          "ideas": [
+            {
+              "title": "Standardise the measurement",
+              "text": "The American Heart Association advises using a correctly sized validated upper-arm monitor, sitting quietly for at least five minutes and avoiding caffeine, smoking and exercise for thirty minutes beforehand. Measurements taken under different conditions can be harder to compare.",
+              "action": "If reading a device instruction sheet, locate the cuff-size and measurement-preparation sections."
+            },
+            {
+              "title": "Position can change the reading",
+              "text": "The recommended setup includes a supported back, feet flat rather than crossed, a bare upper arm and an arm supported near heart level. A single reading is not a diagnosis; a healthcare professional can advise on interpreting an individual's measurements.",
+              "action": "Identify the measurement conditions in a sample record before comparing readings."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What helps make two home readings comparable?",
+              "options": [
+                "Using the same preparation and body position",
+                "Measuring one immediately after exercise and one at rest",
+                "Putting the cuff over a thick sleeve"
+              ],
+              "answer": 0,
+              "explanation": "Consistent preparation and positioning reduce avoidable measurement differences."
+            },
+            {
+              "question": "Which arm position is recommended?",
+              "options": [
+                "Held unsupported overhead",
+                "Supported comfortably at heart level",
+                "Hanging down while walking"
+              ],
+              "answer": 1,
+              "explanation": "Supporting the arm at heart level is part of recommended measurement technique."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
