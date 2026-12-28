@@ -6251,6 +6251,353 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "keep-a-decision-owner",
+          "title": "Who can fix the rule when it fails?",
+          "subtitle": "Delegation needs a feedback path, not just a rulebook.",
+          "source": "University of Chicago Press · Dan Davies, The Unaccountability Machine",
+          "sourceURL": "https://press.uchicago.edu/ucp/books/book/chicago/U/bo252799883.html",
+          "book": {
+            "id": "the-unaccountability-machine",
+            "title": "The Unaccountability Machine",
+            "author": "Dan Davies",
+            "category": "Business & Systems",
+            "sourceURL": "https://press.uchicago.edu/ucp/books/book/chicago/U/bo252799883.html"
+          },
+          "ideas": [
+            {
+              "title": "Separate authority from procedure",
+              "text": "Davies examines how complex procedures can obscure responsibility for decisions. A practical application: when a routine request is rejected, make sure someone has authority to investigate an incorrect rejection without having to ignore the whole policy.",
+              "action": "Choose a repeatable rule and identify who can review exceptions."
+            },
+            {
+              "title": "Give feedback somewhere to go",
+              "text": "Imagine a booking system repeatedly rejects valid customer details. A count of rejected bookings is useful only if the team responsible for the rule can investigate and adjust it safely.",
+              "action": "Specify the evidence, owner and review deadline for a recurring exception."
+            },
+            {
+              "title": "Keep the guardrail",
+              "text": "An exception path need not mean every employee can override every control. Give staff a defined way to flag a problem and route it to an accountable reviewer.",
+              "action": "Write a one-sentence escalation rule with a clear threshold."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "A valid request is repeatedly rejected by an automated rule. What is missing?",
+              "options": [
+                "A way to submit evidence to an authorized reviewer",
+                "More rejection messages",
+                "A ban on all automation"
+              ],
+              "answer": 0,
+              "explanation": "The workflow needs a way to identify and fix errors without abandoning useful controls."
+            },
+            {
+              "question": "What makes a review route actionable?",
+              "options": [
+                "A vague inbox",
+                "A named owner, evidence and a response deadline",
+                "A longer rulebook with no escalation path"
+              ],
+              "answer": 1,
+              "explanation": "An accountable owner can act on evidence within a clear time window."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "southwest-seating-model",
+          "title": "Southwest: When a signature feature stops serving customers",
+          "subtitle": "Use evidence to distinguish a beloved tradition from a constraint.",
+          "source": "Southwest Airlines · 25 July 2024 SEC filing, Exhibit 99.2",
+          "sourceURL": "https://investors.southwest.com/sec-filings/all-sec-filings/content/0000092380-24-000108/initiativespressrelease_.htm",
+          "ideas": [
+            {
+              "title": "Test whether the tradition still fits",
+              "text": "In July 2024, Southwest announced a move away from unassigned seats towards reservations and premium seat options. It said internal customer research supported the change. That is evidence of reported preference, not proof of higher realised profit.",
+              "action": "Identify an established feature you would challenge if you had fresh customer evidence."
+            },
+            {
+              "title": "Account for the operational change",
+              "text": "A reserved-seat model affects systems for selling and boarding, not just the checkout screen. In any similar product shift, map the work, staff and costs needed to deliver what customers expect.",
+              "action": "List one new operating requirement and one success measure."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does the 2024 announcement establish?",
+              "options": [
+                "Every customer preferred assigned seats",
+                "The airline announced a change based on its customer research",
+                "The switch had already delivered guaranteed profit"
+              ],
+              "answer": 1,
+              "explanation": "A documented strategic decision is distinct from a proven financial outcome."
+            },
+            {
+              "question": "What should a company compare when changing an established feature?",
+              "options": [
+                "New demand, operating costs and effects on existing customers",
+                "Only the visual design",
+                "Only the founder's original preference"
+              ],
+              "answer": 0,
+              "explanation": "The business case depends on realised value and the cost and quality of delivery."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional simulation inspired by the airline decision: a small event venue uses open seating. Most regular customers are happy, but families frequently ask for guaranteed adjacent seats. A reservation tool would cost money and require trained staff.",
+            "evidence": [
+              "A small test can be done with a manual seating chart before buying software.",
+              "Open seating is familiar to existing guests, and paid reserved seats might alter their experience."
+            ],
+            "question": "How would you decide whether to add reservations?",
+            "plays": [
+              [
+                "Keep open seating",
+                "CONTINUITY",
+                "You avoid new costs, but customer requests for adjacent seats continue.",
+                "How would you learn what you might be missing?",
+                [
+                  [
+                    "Ask customers who declined to book",
+                    "You gather evidence from people the current offer may exclude."
+                  ],
+                  [
+                    "Ask only people already in the room",
+                    "You learn about regular attendees but risk overlooking lost demand."
+                  ]
+                ]
+              ],
+              [
+                "Pilot seat reservations",
+                "EVIDENCE",
+                "A manual pilot creates a chance to observe both demand and staff workload.",
+                "What would make the pilot useful?",
+                [
+                  [
+                    "Track conversion, complaints and extra time",
+                    "You can compare benefits with costs and unintended consequences."
+                  ],
+                  [
+                    "Count reservations only",
+                    "You measure uptake but cannot assess whether it improves overall service."
+                  ]
+                ]
+              ],
+              [
+                "Introduce reserved seats throughout",
+                "SPEED",
+                "The venue can market certainty quickly, but it must handle changes and errors immediately.",
+                "How do you protect the rollout?",
+                [
+                  [
+                    "Train staff and rehearse allocation before launch",
+                    "You reduce avoidable confusion and create a recovery plan."
+                  ],
+                  [
+                    "Deal with issues only after launch",
+                    "The first guests may experience avoidable allocation errors."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Look for demand evidence and operational readiness before changing a signature offering.",
+            "result": "On 25 July 2024, Southwest announced its decision to introduce assigned and premium seats following customer research. The filing described planned changes, rather than achieved revenue or profit effects."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "lumiere-public-screening",
+          "title": "1895: Cinema finds a paying audience",
+          "subtitle": "An invention becomes a shared experience.",
+          "source": "Institut Lumière · Musée Lumière historical guide",
+          "sourceURL": "https://www.institut-lumiere.org/francais/pdf/PlaquetteGoupes%20IL%202011%202012.pdf#page=14",
+          "historicalDate": "1895-12-28",
+          "ideas": [
+            {
+              "title": "Place the milestone",
+              "text": "The Institut Lumière records a paid public screening at the Grand Café in Paris on 28 December 1895, attended by 33 people. Louis and Auguste Lumière had developed the Cinématographe.",
+              "action": "Add the date to a timeline of photography, cinema and broadcasting."
+            },
+            {
+              "title": "Notice the audience model",
+              "text": "The event matters as a public commercial exhibition, not as a claim that no moving images had existed earlier. A technology can reach a different kind of audience when there is a place, schedule and way to pay for access.",
+              "action": "Name another invention whose audience expanded through a new method of distribution."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Where was the December 1895 screening?",
+              "options": [
+                "Grand Café, Paris",
+                "Lyon railway station",
+                "London's Royal Albert Hall"
+              ],
+              "answer": 0,
+              "explanation": "The museum's guide identifies the Grand Café in Paris as the venue."
+            },
+            {
+              "question": "What kind of milestone was this?",
+              "options": [
+                "The first photograph ever made",
+                "A public paid film exhibition",
+                "The first television broadcast"
+              ],
+              "answer": 1,
+              "explanation": "The event was a milestone in exhibiting films to a paying public."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "compare-loan-total-payments",
+          "title": "The smaller instalment with the longer tail",
+          "subtitle": "A lower monthly bill can conceal a higher total payment.",
+          "source": "Consumer Financial Protection Bureau · Comparing auto loan offers",
+          "sourceURL": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-compare-auto-loan-offers-what-should-i-look-at-besides-the-monthly-payment-en-753/",
+          "ideas": [
+            {
+              "title": "Compare the full obligation",
+              "text": "Monthly payments answer an affordability question; they do not by themselves answer how much a loan will cost. In a simplified fictional comparison, R2,000 for 36 months totals R72,000, while R1,500 for 60 months totals R90,000, assuming no other payments or fees.",
+              "action": "Multiply the instalment by the number of payments and identify any additional costs."
+            },
+            {
+              "title": "Use the same purchase and price",
+              "text": "Before comparing offers, check what is financed, applicable fees, the term, rate basis, and any end payment. A lower instalment may reflect a deposit or balloon rather than a cheaper loan.",
+              "action": "Make a comparison row for cash price, deposit, instalments, fees and end payment."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "With no other charges, which offer totals less?",
+              "options": [
+                "R1,500 × 60 months",
+                "R2,000 × 36 months",
+                "They are identical"
+              ],
+              "answer": 1,
+              "explanation": "R72,000 is less than R90,000, although its monthly payments are bigger."
+            },
+            {
+              "question": "What extra item could make the monthly payment misleading?",
+              "options": [
+                "A final balloon payment",
+                "The colour of the quote",
+                "The name of the salesperson"
+              ],
+              "answer": 0,
+              "explanation": "A balloon is an additional obligation that may be excluded from the advertised instalment."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional scenario: you need a work vehicle. Offer A has 36 payments of R2,000. Offer B has 60 payments of R1,500. Assume both cover the same purchase without a deposit or other fees for this exercise.",
+            "evidence": [
+              "A totals R72,000; B totals R90,000.",
+              "B leaves R500 more cash each month during the first three years, but continues for two extra years."
+            ],
+            "question": "Which way would you approach this choice?",
+            "plays": [
+              [
+                "Prefer the shorter term",
+                "TOTAL COST",
+                "You would spend R18,000 less on instalments, but must reliably afford R2,000 a month.",
+                "What do you check before committing?",
+                [
+                  [
+                    "Stress-test monthly affordability",
+                    "You evaluate whether a bad month could put repayment at risk."
+                  ],
+                  [
+                    "Ignore irregular costs",
+                    "You may underestimate the pressure of maintenance and other obligations."
+                  ]
+                ]
+              ],
+              [
+                "Consider the lower monthly payment",
+                "CASH FLOW",
+                "You preserve R500 of monthly headroom initially, in exchange for a higher total obligation.",
+                "What would make the tradeoff clearer?",
+                [
+                  [
+                    "Compare the total and the cash reserve needed",
+                    "You can decide whether the extra flexibility is worth the extra cost."
+                  ],
+                  [
+                    "Focus exclusively on the first payment",
+                    "You miss how much remains due when the shorter term would have ended."
+                  ]
+                ]
+              ],
+              [
+                "Seek a third comparable offer",
+                "OPTIONS",
+                "You may find a different combination of rate, term or fees, but need a consistent basis for comparing them.",
+                "How do you record another quote?",
+                [
+                  [
+                    "Include the deposit, fees and end payment",
+                    "You make the instalments comparable to the full cost."
+                  ],
+                  [
+                    "Write only the advertised monthly figure",
+                    "You cannot tell whether its lower price conceals a larger final charge."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Separate affordability from total cost; evaluate both before selecting a financing option."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "light-and-body-clock",
+          "title": "Light is a time signal for your body",
+          "subtitle": "Understand how brightness and timing influence sleep and alertness.",
+          "source": "CDC / NIOSH · Effects of Light on Circadian Rhythms",
+          "sourceURL": "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/light.html",
+          "ideas": [
+            {
+              "title": "Light conveys timing information",
+              "text": "The circadian clock is responsive to light. NIOSH describes brighter daytime conditions as supporting alertness and darkness as a signal associated with sleep. Exposure timing matters, rather than brightness being uniformly good or bad.",
+              "action": "Identify light sources in a typical daytime and nighttime environment."
+            },
+            {
+              "title": "Evening and morning differ",
+              "text": "The agency notes strong sensitivity around the usual bedtime and shortly after waking. Bright light late in the day can make falling asleep harder; this is general physiology, not a diagnosis for an individual's sleep difficulties.",
+              "action": "Compare the lighting in an example workspace and an example bedroom near bedtime."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Why can the same bright light have different effects?",
+              "options": [
+                "Timing relative to the body clock matters",
+                "Light has a fixed effect in every situation",
+                "Only temperature matters"
+              ],
+              "answer": 0,
+              "explanation": "The body's response varies with where exposure falls in its daily rhythm."
+            },
+            {
+              "question": "What does darkness generally signal to the circadian clock at night?",
+              "options": [
+                "A cue associated with sleep",
+                "A need to exercise immediately",
+                "That sleep is unnecessary"
+              ],
+              "answer": 0,
+              "explanation": "The daily light-dark cycle helps regulate the timing of alertness and sleep."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
