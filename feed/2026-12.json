@@ -7307,6 +7307,348 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "borrow-a-skill-across-fields",
+          "title": "Borrow a skill from another field",
+          "subtitle": "Learn by looking for a useful pattern outside your usual speciality.",
+          "source": "Penguin Random House · David Epstein, Range",
+          "sourceURL": "https://www.penguinrandomhouse.com/books/550188/range-by-david-epstein/9780735214507/",
+          "book": {
+            "id": "range-david-epstein",
+            "title": "Range",
+            "author": "David Epstein",
+            "category": "Learning & Psychology",
+            "sourceURL": "https://www.penguinrandomhouse.com/books/550188/range-by-david-epstein/9780735214507/"
+          },
+          "ideas": [
+            {
+              "title": "Explore before narrowing",
+              "text": "Epstein's book explores the value of broad experience, particularly in unpredictable settings. A transferable principle can be more useful than memorising one procedure that only works in a familiar environment.",
+              "action": "Pick a skill you could learn from a field outside your own."
+            },
+            {
+              "title": "Translate the pattern",
+              "text": "A theatre rehearsal and a software release both benefit from practising a handoff before an audience depends on it. The useful similarity is the rehearsal, not the costume or the code.",
+              "action": "Describe a technique from another field and adapt it to a current task."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "When is broad experience particularly useful?",
+              "options": [
+                "When problems are unfamiliar",
+                "Only when the rules never change",
+                "Only when avoiding practice"
+              ],
+              "answer": 0,
+              "explanation": "Unfamiliar problems can benefit from techniques learned in other contexts."
+            },
+            {
+              "question": "What makes an analogy useful?",
+              "options": [
+                "It uses the same terminology",
+                "It isolates a shared principle",
+                "It requires identical tools"
+              ],
+              "answer": 1,
+              "explanation": "A shared principle can travel across different tools and settings."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "ibm-red-hat-neutrality",
+          "title": "IBM and Red Hat: protect the ecosystem",
+          "subtitle": "An acquisition can gain value from partners it does not control.",
+          "source": "IBM Newsroom · Acquisition closes, 9 July 2019",
+          "sourceURL": "https://uk.newsroom.ibm.com/2019-07-09-IBM-Closes-Landmark-Acquisition-of-Red-Hat-for-34-Billion-Defines-Open-Hybrid-Cloud-Future",
+          "ideas": [
+            {
+              "title": "Buy a capability, not a captive customer",
+              "text": "IBM announced the closure of its roughly $34 billion Red Hat acquisition in July 2019. It emphasised continuing Red Hat's neutrality and relationships across competing cloud providers.",
+              "action": "Identify which partnership makes a product useful even when the partner is a competitor."
+            },
+            {
+              "title": "Measure trust alongside integration",
+              "text": "A useful acquisition exercise is to ask which integration choices might cause customers or partners to leave. The purchase does not itself establish that the hoped-for business benefits occurred.",
+              "action": "Choose a partner-retention measure to monitor after an imaginary acquisition."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What did IBM publicly commit to maintaining?",
+              "options": [
+                "Exclusivity on IBM infrastructure",
+                "Red Hat's independence and partnerships",
+                "Closing the open-source ecosystem"
+              ],
+              "answer": 1,
+              "explanation": "IBM described neutrality and continued partnerships as important to the acquisition."
+            },
+            {
+              "question": "What would test whether a proposed integration harms trust?",
+              "options": [
+                "The purchase price alone",
+                "Number of press releases",
+                "Partner retention and customer feedback"
+              ],
+              "answer": 2,
+              "explanation": "Retention and feedback reveal whether the ecosystem remains useful."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation inspired by the IBM–Red Hat acquisition: an enterprise software company buys a tool whose value depends on relationships with several competing vendors. Leadership wants faster integration.",
+            "evidence": [
+              "Many users rely on the acquired tool to work across multiple providers.",
+              "The new parent can offer distribution but customers value choice."
+            ],
+            "question": "What would you prioritise first?",
+            "plays": [
+              [
+                "Make the tool exclusive",
+                "CONTROL",
+                "Integration becomes easier but some customers question portability.",
+                "How would you address customer concern?",
+                [
+                  [
+                    "Offer a documented transition",
+                    "Users can evaluate the actual trade-off before committing."
+                  ],
+                  [
+                    "Dismiss the concern",
+                    "Uncertainty could drive users to alternatives."
+                  ]
+                ]
+              ],
+              [
+                "Preserve independent partnerships",
+                "TRUST",
+                "The tool remains accessible across providers; coordination takes effort.",
+                "What signal would show trust is holding?",
+                [
+                  [
+                    "Track renewals across providers",
+                    "You can detect whether non-parent customers stay."
+                  ],
+                  [
+                    "Track parent sales only",
+                    "Growth could obscure loss elsewhere."
+                  ]
+                ]
+              ],
+              [
+                "Pilot optional bundled features",
+                "REVERSIBILITY",
+                "The team tests whether joint features add value without making them mandatory.",
+                "How would you evaluate the pilot?",
+                [
+                  [
+                    "Compare voluntary adoption and retention",
+                    "You learn whether the combined offer serves users."
+                  ],
+                  [
+                    "Require every customer to enable it",
+                    "The test no longer measures voluntary demand."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Integrate what creates value while protecting the relationships that made the acquired product valuable.",
+            "result": "IBM closed the Red Hat acquisition on 9 July 2019 at an announced equity value of approximately $34 billion. IBM stated that Red Hat would maintain its neutrality and expand existing partnerships; this announcement is not evidence of later realised financial performance."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "first-times-square-ball",
+          "title": "1907: A public countdown becomes a tradition",
+          "subtitle": "The Times Square ball grew out of a technology for marking time.",
+          "source": "Times Square Alliance · History of the New Year's Eve Ball",
+          "sourceURL": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball?stream=top",
+          "historicalDate": "1907-12-31",
+          "ideas": [
+            {
+              "title": "A visible signal",
+              "text": "A large illuminated ball was lowered at midnight on 31 December 1907 to welcome 1908. The custom drew on time balls that helped observers synchronise their clocks.",
+              "action": "Imagine what a shared visual time signal could solve before smartphones."
+            },
+            {
+              "title": "A signal becomes a ritual",
+              "text": "The same simple event now serves as a collective celebration. The time signal remains recognisable even as the ball's construction and technology have changed.",
+              "action": "Name one technology that has become part of a social ritual."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which year was welcomed by the first Times Square ball?",
+              "options": [
+                "1904",
+                "1908",
+                "1920"
+              ],
+              "answer": 1,
+              "explanation": "The first lowering marked the transition from 1907 to 1908."
+            },
+            {
+              "question": "Why were time balls used before the celebration?",
+              "options": [
+                "To help people synchronise clocks",
+                "To measure rainfall",
+                "To display voting totals"
+              ],
+              "answer": 0,
+              "explanation": "A visible lowering marked a defined moment in time."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "reviews-before-you-buy",
+          "title": "Would you trust a perfect rating?",
+          "subtitle": "Read the evidence behind online reviews instead of relying on stars.",
+          "source": "U.S. FTC · How to evaluate online reviews",
+          "sourceURL": "https://consumer.ftc.gov/articles/how-evaluate-online-reviews",
+          "ideas": [
+            {
+              "title": "Check the details",
+              "text": "A review that describes the specific use case can be more informative than a generic claim of perfection. Even realistic-looking reviews may be manipulated, so appearance is not proof.",
+              "action": "Compare a detailed review with a generic one for the same product."
+            },
+            {
+              "title": "Look for independent evidence",
+              "text": "Consider reviewers' histories and whether incentives are disclosed. Multiple sources can reduce dependence on a single unreliable signal.",
+              "action": "Find one independent source or practical test before your next purchase."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does a five-star score prove by itself?",
+              "options": [
+                "The seller is honest",
+                "The reviews are genuine",
+                "Neither claim"
+              ],
+              "answer": 2,
+              "explanation": "Stars alone cannot establish whether reviewers genuinely used the product."
+            },
+            {
+              "question": "Which is the better next step?",
+              "options": [
+                "Check specific details across independent sources",
+                "Buy immediately because reviews agree",
+                "Assume all reviews are fake"
+              ],
+              "answer": 0,
+              "explanation": "Independent evidence and specific details help you make a more informed comparison."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional scenario: you want to buy a refurbished laptop. One seller has 400 excellent ratings, but recent comments are repetitive. Another has fewer reviews with detailed photos and a clear return policy.",
+            "evidence": [
+              "The first seller's average rating is higher, but many recent reviews use near-identical phrasing.",
+              "The second seller offers a written return window and photos of the actual item."
+            ],
+            "question": "How would you choose?",
+            "plays": [
+              [
+                "Trust the average score",
+                "SPEED",
+                "You can decide quickly, but the score alone does not resolve authenticity.",
+                "What would reduce the risk before paying?",
+                [
+                  [
+                    "Verify the seller's return terms",
+                    "You gain information about what happens if the product disappoints."
+                  ],
+                  [
+                    "Ignore the return terms",
+                    "You accept uncertainty about your options."
+                  ]
+                ]
+              ],
+              [
+                "Investigate the reviewers",
+                "EVIDENCE",
+                "You compare the dates and reviewer histories; some reviews offer little useful detail.",
+                "What would you do with that uncertainty?",
+                [
+                  [
+                    "Seek independent evidence",
+                    "You avoid treating suspicious patterns as definitive proof."
+                  ],
+                  [
+                    "Declare every positive review fake",
+                    "You overstate what the evidence establishes."
+                  ]
+                ]
+              ],
+              [
+                "Ask for a practical demonstration",
+                "VERIFIABILITY",
+                "A video or in-person test may verify a specific condition, but not every potential fault.",
+                "What would you document?",
+                [
+                  [
+                    "Confirm condition and return terms",
+                    "This combines direct evidence with a remedy."
+                  ],
+                  [
+                    "Rely only on the demonstration",
+                    "A successful test may miss a fault that appears later."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Ratings are signals, not guarantees. Combine specific reviews with independent evidence and practical protections."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "give-screen-work-eye-breaks",
+          "title": "Give your eyes a screen break",
+          "subtitle": "A simple pause can interrupt long periods of close-up screen focus.",
+          "source": "National Eye Institute · Keep your eyes healthy",
+          "sourceURL": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/keep-your-eyes-healthy",
+          "ideas": [
+            {
+              "title": "Look away occasionally",
+              "text": "The National Eye Institute suggests regular screen breaks, using the 20-20-20 approach: periodically look into the distance for a short time. It is a general habit for reducing eye fatigue, not a treatment for eye disease.",
+              "action": "During the next long screen session, take a short break to look at something far away."
+            },
+            {
+              "title": "Make the pause automatic",
+              "text": "A pause is easier to remember when it is attached to an existing transition, such as finishing a page or ending a call. Persistent eye symptoms deserve evaluation by an eye-care professional.",
+              "action": "Choose a recurring work transition as a reminder to rest your eyes."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What is the purpose of a screen break?",
+              "options": [
+                "To replace eye examinations",
+                "To give eyes a rest from prolonged close-up focus",
+                "To guarantee perfect vision"
+              ],
+              "answer": 1,
+              "explanation": "Screen breaks are a general eye-fatigue habit, not a guarantee or substitute for care."
+            },
+            {
+              "question": "Which is a practical prompt for a break?",
+              "options": [
+                "Finishing a call",
+                "Waiting for severe symptoms",
+                "Never looking away"
+              ],
+              "answer": 0,
+              "explanation": "A routine transition is an easy reminder."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
