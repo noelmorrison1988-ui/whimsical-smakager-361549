@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "date": "2027-01-01",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "make-room-by-choosing",
+          "title": "Make room by choosing what not to do",
+          "subtitle": "A new year is a chance to choose commitments, not just add them.",
+          "source": "Picador · Oliver Burkeman, Four Thousand Weeks",
+          "sourceURL": "https://us.macmillan.com/books/9781250849359/fourthousandweeks/",
+          "book": {
+            "id": "four-thousand-weeks",
+            "title": "Four Thousand Weeks",
+            "author": "Oliver Burkeman",
+            "category": "Personal Growth",
+            "sourceURL": "https://us.macmillan.com/books/9781250849359/fourthousandweeks/"
+          },
+          "ideas": [
+            {
+              "title": "Budget attention before making promises",
+              "text": "Burkeman's book challenges the pursuit of total productivity. An original exercise for January: choose a single commitment worth protecting even if other tasks remain unfinished.",
+              "action": "Write one commitment you will protect this week."
+            },
+            {
+              "title": "Give a new commitment a trade-off",
+              "text": "Adding another project to a full calendar means reducing something else. Naming that trade-off makes the choice more honest than planning on an imaginary spare afternoon.",
+              "action": "Name one existing activity to shorten, postpone or decline."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What makes a new commitment realistic?",
+              "options": [
+                "Adding it without changing anything",
+                "Identifying what will make room for it",
+                "Scheduling every spare minute"
+              ],
+              "answer": 1,
+              "explanation": "A commitment competes for limited time. A deliberate trade-off gives it a plausible place."
+            },
+            {
+              "question": "What does accepting limited time mean?",
+              "options": [
+                "Abandon every ambitious goal",
+                "Stop making plans",
+                "Choose priorities rather than expecting to finish everything"
+              ],
+              "answer": 2,
+              "explanation": "Limited time makes deliberate prioritisation valuable; it does not make ambition pointless."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "duolingo-free-versus-premium",
+          "title": "Duolingo: What should the free product do?",
+          "subtitle": "A freemium model needs a useful free experience and a distinct reason to pay.",
+          "source": "Duolingo · FY2025 Form 10-K, business description",
+          "sourceURL": "https://investors.duolingo.com/static-files/f19d76fb-dee4-4f13-96ae-138ebfd0f2d3#page=8",
+          "ideas": [
+            {
+              "title": "Make free use valuable",
+              "text": "Duolingo describes free learning content alongside subscriptions with extras and no ads. The free experience can build an audience; the subscription offers additional convenience and capabilities.",
+              "action": "List a useful free feature and an optional paid benefit for a fictional service."
+            },
+            {
+              "title": "Measure both sides of the offer",
+              "text": "A signup total is not a revenue total. For a subscription product, repeat usage, paying subscribers and the cost of serving users each tell you something different.",
+              "action": "Choose one engagement measure and one paid-customer measure for a test."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What distinguishes a freemium model from a time-limited free trial?",
+              "options": [
+                "All users pay immediately",
+                "A free version can remain available while extras cost money",
+                "It has no paid customers"
+              ],
+              "answer": 1,
+              "explanation": "Freemium can offer lasting free functionality and optional paid enhancements."
+            },
+            {
+              "question": "Why is a large free audience not the same as subscription revenue?",
+              "options": [
+                "Every free user pays indirectly",
+                "Free use and paid subscriptions are different measures",
+                "Audience size is never relevant"
+              ],
+              "answer": 1,
+              "explanation": "Subscriptions depend on customers actually paying; free use may still contribute to reach."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: a small online course business offers practice questions free and a paid feedback service. Free registrations have increased, but live feedback capacity is limited. You must decide how to make the offer sustainable.",
+            "evidence": [
+              "Free exercises require little staff time once published.",
+              "Paid feedback requires staff capacity; existing subscribers value specific comments."
+            ],
+            "question": "What would you change first?",
+            "plays": [
+              [
+                "Add more useful free exercises",
+                "REACH",
+                "Learners have more reasons to return, but the extra audience might not translate into paid requests.",
+                "What should you measure alongside registrations?",
+                [
+                  [
+                    "Track repeat use and paid enquiries",
+                    "You can assess whether new engagement is connected to potential revenue."
+                  ],
+                  [
+                    "Count only new accounts",
+                    "You may celebrate growth without understanding whether users return or pay."
+                  ]
+                ]
+              ],
+              [
+                "Improve the paid feedback offer",
+                "VALUE",
+                "A clearer feedback package could make the paid service easier to understand, but delivery time remains limited.",
+                "How do you manage delivery capacity?",
+                [
+                  [
+                    "Offer a defined turnaround and scope",
+                    "You set expectations and can estimate staffing needs."
+                  ],
+                  [
+                    "Promise unlimited instant feedback",
+                    "Staff may become overloaded, harming quality."
+                  ]
+                ]
+              ],
+              [
+                "Test a limited paid add-on",
+                "EXPERIMENT",
+                "A small optional service lets you test willingness to pay without removing the free exercises.",
+                "What makes the trial informative?",
+                [
+                  [
+                    "Record sales, fulfilment time and repeat demand",
+                    "You can compare revenue potential with the cost of delivery."
+                  ],
+                  [
+                    "Change all prices and features simultaneously",
+                    "You cannot easily tell which change drove the result."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Make the free service useful, define the extra value customers buy, and check whether you can deliver it sustainably.",
+            "result": "In its 2025 annual filing Duolingo reported that roughly 9% of monthly active users were paid subscribers at year end. Its stated model combines free course access with paid enhancements and advertising."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "euro-born-before-banknotes",
+          "title": "1999: The euro arrives before the banknotes",
+          "subtitle": "A currency can change in financial systems before it changes in people's wallets.",
+          "source": "European Central Bank · The euro: the birth of a new currency",
+          "sourceURL": "https://www.ecb.europa.eu/press/key/date/1999/html/sp990521.en.html",
+          "historicalDate": "1999-01-01",
+          "ideas": [
+            {
+              "title": "The first transition",
+              "text": "On 1 January 1999, eleven countries adopted the common currency arrangements and the Eurosystem assumed responsibility for their monetary policy. The new unit existed initially in financial records rather than cash.",
+              "action": "Explain the distinction between an accounting currency and physical cash in your own words."
+            },
+            {
+              "title": "The second transition",
+              "text": "The following cash changeover was planned for 2002. Banks, retailers and public authorities had different practical preparations to make: systems, cash handling and machines all needed attention.",
+              "action": "Imagine changing the currency of a shop and name two things that would need updating."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "When did the euro first enter use as a currency?",
+              "options": [
+                "1 January 1999",
+                "1 January 2002",
+                "1 January 1995"
+              ],
+              "answer": 0,
+              "explanation": "The electronic and monetary transition preceded the introduction of banknotes and coins."
+            },
+            {
+              "question": "Why was the cash transition a separate challenge?",
+              "options": [
+                "No financial systems existed",
+                "Physical notes, coins and cash-handling systems had to change",
+                "The euro did not have a name"
+              ],
+              "answer": 1,
+              "explanation": "Physical currency required additional logistical and retail preparations."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "brightness-before-wattage",
+          "title": "Which light bulb actually meets the need?",
+          "subtitle": "Choose the output first, then compare the energy used to produce it.",
+          "source": "U.S. Department of Energy · Energy 101: Lumens",
+          "sourceURL": "https://www.energy.gov/cmei/articles/energy-101-lumens",
+          "ideas": [
+            {
+              "title": "Distinguish output from input",
+              "text": "Lumens measure visible light output; watts measure power consumption. Two bulbs can deliver similar brightness while drawing different amounts of electricity.",
+              "action": "Find the lumens and watts on a light bulb package or specification."
+            },
+            {
+              "title": "Compare compatible options",
+              "text": "A low-power bulb is not automatically the right replacement if it is too dim or incompatible with the fitting. Decide what brightness you require first, then compare power among suitable options.",
+              "action": "Write down a target brightness and check the socket before comparing replacements."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which measure helps you compare brightness?",
+              "options": [
+                "Watts",
+                "Lumens",
+                "Price alone"
+              ],
+              "answer": 1,
+              "explanation": "Lumens describe light output, while wattage describes electrical power."
+            },
+            {
+              "question": "Two compatible bulbs both produce 800 lumens. One uses 8 W and the other 12 W. Which draws less power?",
+              "options": [
+                "The 8 W bulb",
+                "The 12 W bulb",
+                "They draw identical power"
+              ],
+              "answer": 0,
+              "explanation": "Both have the same stated output, but the 8 W bulb uses less electrical power."
+            }
+          ],
+          "scenario": {
+            "brief": "Fictional scenario: your reading lamp needs approximately 800 lumens. Three compatible bulbs cost R40, R60 and R75. Their brightness and power ratings differ.",
+            "evidence": [
+              "R40: 450 lumens, 5 W; R60: 800 lumens, 9 W.",
+              "R75: 800 lumens, 7 W. Lifetimes are not provided."
+            ],
+            "question": "What would you do?",
+            "plays": [
+              [
+                "Buy the cheapest bulb",
+                "UPFRONT COST",
+                "You pay R40, but the stated brightness falls below the reading lamp's target.",
+                "What can you do before buying more bulbs?",
+                [
+                  [
+                    "Check whether the light is adequate",
+                    "You can test suitability in the actual room."
+                  ],
+                  [
+                    "Assume price indicates brightness",
+                    "The purchase price alone does not tell you the light output."
+                  ]
+                ]
+              ],
+              [
+                "Choose the 800-lumen, 9 W bulb",
+                "FIT",
+                "You meet the brightness target at a lower upfront cost than the other suitable bulb.",
+                "What would help compare lifetime cost?",
+                [
+                  [
+                    "Estimate running hours and expected bulb lifespan",
+                    "You can compare long-term cost with more information."
+                  ],
+                  [
+                    "Ignore running cost entirely",
+                    "You may overlook energy and replacement expenses."
+                  ]
+                ]
+              ],
+              [
+                "Choose the 800-lumen, 7 W bulb",
+                "EFFICIENCY",
+                "You meet the target and use less power, but spend R15 more at purchase.",
+                "How would you judge whether the premium is worthwhile?",
+                [
+                  [
+                    "Compare expected electricity savings over use",
+                    "You can see whether the premium is plausible given operating hours and tariffs."
+                  ],
+                  [
+                    "Assume the premium always pays back",
+                    "Lower power alone does not guarantee savings exceed purchase costs."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Meet the actual service requirement before optimising efficiency or comparing price."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "make-water-easier-to-reach",
+          "title": "Make water easier to reach",
+          "subtitle": "Daily fluid needs vary, so use convenient routines rather than a universal target.",
+          "source": "CDC · About Water and Healthier Drinks",
+          "sourceURL": "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/",
+          "ideas": [
+            {
+              "title": "Needs change with circumstances",
+              "text": "Fluid intake supports normal body functions. Heat and physical activity can increase fluid needs, and food and beverages both contribute to overall intake. A single water target will not suit every person.",
+              "action": "Notice which ordinary activities leave you without convenient access to water."
+            },
+            {
+              "title": "Change the environment",
+              "text": "A refillable bottle or water served with meals makes water a more convenient choice. Replacing a sugary drink with plain water reduces the calories from that particular drink.",
+              "action": "Put a clean water bottle within reach before your next outing."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What can increase your fluid needs?",
+              "options": [
+                "Hot conditions and physical activity",
+                "The colour of your water bottle",
+                "The day of the week alone"
+              ],
+              "answer": 0,
+              "explanation": "Heat and activity can increase water loss; individual circumstances matter."
+            },
+            {
+              "question": "Can food contribute to total fluid intake?",
+              "options": [
+                "No, only bottled water counts",
+                "Yes, water-rich foods contribute too",
+                "Only salty foods count"
+              ],
+              "answer": 1,
+              "explanation": "Water-rich foods and beverages can contribute to daily fluid intake."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
