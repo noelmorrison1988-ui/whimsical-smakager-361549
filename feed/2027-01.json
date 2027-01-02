@@ -342,6 +342,353 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "lessons": [
+        {
+          "track": "daily",
+          "slug": "test-your-own-favourite-idea",
+          "title": "Try to disprove your favourite idea",
+          "subtitle": "Curiosity is more useful than defending an opinion at any cost.",
+          "source": "Portfolio · Julia Galef, The Scout Mindset",
+          "sourceURL": "https://www.penguinrandomhouse.com/books/555240/the-scout-mindset-by-julia-galef/",
+          "book": {
+            "id": "the-scout-mindset",
+            "title": "The Scout Mindset",
+            "author": "Julia Galef",
+            "category": "Personal Growth",
+            "sourceURL": "https://www.penguinrandomhouse.com/books/555240/the-scout-mindset-by-julia-galef/"
+          },
+          "clip": {
+            "id": "w4RLfVxTGH4",
+            "title": "Why you think you're right -- even if you're wrong | Julia Galef",
+            "channel": "TED"
+          },
+          "ideas": [
+            {
+              "title": "Make disagreement useful",
+              "text": "Galef distinguishes a truth-seeking approach from one that defends preferred beliefs. In a planning meeting, invite someone to name a specific weakness in the proposal rather than merely vote yes or no.",
+              "action": "Ask a colleague to identify your plan's weakest assumption."
+            },
+            {
+              "title": "Update without embarrassment",
+              "text": "Changing your position when new evidence arrives is not a defeat. It can save money and time that would otherwise be spent protecting an outdated idea.",
+              "action": "Write down one recent belief you changed and what evidence changed it."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which invitation best reflects a scout mindset?",
+              "options": [
+                "Tell me why my plan is brilliant",
+                "Find a reason my plan may fail",
+                "End the discussion if you disagree"
+              ],
+              "answer": 1,
+              "explanation": "Seeking counterevidence helps you see the situation more accurately."
+            },
+            {
+              "question": "What should happen when reliable evidence contradicts your view?",
+              "options": [
+                "Reconsider the view",
+                "Hide the evidence",
+                "Defend the view regardless"
+              ],
+              "answer": 0,
+              "explanation": "The objective is better understanding, not preserving your original position."
+            }
+          ]
+        },
+        {
+          "track": "business",
+          "slug": "cloudflare-limit-failure-spread",
+          "title": "Cloudflare: How far can one bad change spread?",
+          "subtitle": "A change that looks small can become a major reliability problem.",
+          "source": "Cloudflare · November 18, 2025 outage postmortem",
+          "sourceURL": "https://blog.cloudflare.com/18-november-2025-outage/",
+          "ideas": [
+            {
+              "title": "Check inputs, not only applications",
+              "text": "Cloudflare reported that a database permission change unexpectedly produced an oversized data file for its bot-detection service. The affected software could not handle it and errors spread across the network.",
+              "action": "List one automatically generated file or configuration your business depends on."
+            },
+            {
+              "title": "Keep a known-good version",
+              "text": "The company stopped distributing the problematic file and restored an earlier working one. An original takeaway: design a way to recover even if a new update behaves badly.",
+              "action": "Identify a recent update and document how you would restore the previous version."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What triggered the reported incident?",
+              "options": [
+                "A confirmed external attack",
+                "An unexpected file produced after a permissions change",
+                "A planned power cut"
+              ],
+              "answer": 1,
+              "explanation": "Cloudflare attributed the failure to internal data generation following a change, not an attack."
+            },
+            {
+              "question": "What helped restore core traffic?",
+              "options": [
+                "Deleting all historical records",
+                "Publishing more copies of the faulty file",
+                "Stopping distribution of the bad file and restoring an earlier version"
+              ],
+              "answer": 2,
+              "explanation": "Restoring a known-good configuration helped contain the incident."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: An online shop deploys an automated price-file update. Some checkouts now fail, and the team has a copy of yesterday's working file.",
+            "evidence": [
+              "Errors began immediately after the update.",
+              "The previous file passed the checks before the rollout."
+            ],
+            "question": "What would you do first?",
+            "plays": [
+              [
+                "Restore yesterday's file",
+                "RECOVERY",
+                "The team can return to a known working state while investigating.",
+                "How will you confirm recovery?",
+                [
+                  [
+                    "Track successful checkout attempts",
+                    "You verify the customer-facing process, not just the file upload."
+                  ],
+                  [
+                    "Assume deployment success means recovery",
+                    "The file may be restored while a downstream checkout remains broken."
+                  ]
+                ]
+              ],
+              [
+                "Stop new updates and investigate",
+                "DIAGNOSIS",
+                "This prevents further changes but existing failures may persist.",
+                "What will you investigate first?",
+                [
+                  [
+                    "Compare the two files and logs",
+                    "You narrow the search to evidence linked to the change."
+                  ],
+                  [
+                    "Change several unrelated systems",
+                    "You add new variables and make the actual cause harder to isolate."
+                  ]
+                ]
+              ],
+              [
+                "Limit the update to a test segment",
+                "CONTAINMENT",
+                "The problematic file might be isolated while other customers use the working version.",
+                "How will you decide when to expand?",
+                [
+                  [
+                    "Set measurable error limits first",
+                    "The next rollout has a clear stopping point."
+                  ],
+                  [
+                    "Expand as soon as one checkout works",
+                    "One success may conceal failures on other products or devices."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Make recovery practical, isolate new changes and check effects at the customer-facing point.",
+            "result": "Cloudflare reported core traffic was largely restored by 14:30 UTC on November 18, 2025, after stopping the problematic file and restoring a prior version. Error volume returned to normal at 17:06 UTC."
+          }
+        },
+        {
+          "track": "history",
+          "slug": "luna-one-misses-moon",
+          "title": "1959: The probe that missed the Moon",
+          "subtitle": "Missing the intended destination can still produce a scientific first.",
+          "source": "NASA History · 60 Years Ago: Luna 2 Makes Impact in Moon Race",
+          "sourceURL": "https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/",
+          "historicalDate": "1959-01-02",
+          "ideas": [
+            {
+              "title": "A launch with a different outcome",
+              "text": "The Soviet mission later named Luna 1 launched on 2 January 1959. It passed the Moon rather than reaching its intended impact target, then travelled into an orbit around the Sun.",
+              "action": "Sketch the intended Moon impact and the actual flyby as two separate paths."
+            },
+            {
+              "title": "Distinguish progress from the mission goal",
+              "text": "Despite missing its primary destination, Luna 1 reached a milestone as the first spacecraft to enter solar orbit. Luna 2 reached the lunar surface later in 1959.",
+              "action": "Write one intended objective and one unexpected outcome of the mission."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "When was Luna 1 launched?",
+              "options": [
+                "2 January 1959",
+                "12 September 1959",
+                "20 July 1969"
+              ],
+              "answer": 0,
+              "explanation": "NASA records the first Cosmic Rocket launch on 2 January 1959."
+            },
+            {
+              "question": "What happened to Luna 1?",
+              "options": [
+                "It landed on the Moon",
+                "It flew past the Moon and entered solar orbit",
+                "It returned samples to Earth"
+              ],
+              "answer": 1,
+              "explanation": "The mission missed its impact goal but became the first spacecraft in solar orbit."
+            }
+          ]
+        },
+        {
+          "track": "decisions",
+          "slug": "compare-price-per-kilogram",
+          "title": "Is the bigger pack really the better deal?",
+          "subtitle": "Compare the price for the same quantity, then consider how much you need.",
+          "source": "NIST · Unit Pricing Guide (2025)",
+          "sourceURL": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/1181e2025/NIST.SP.1181e2025.html",
+          "ideas": [
+            {
+              "title": "Normalize the price",
+              "text": "A fictional grocery example: 750 g of rice for R30 costs R40 per kilogram; 2 kg for R75 costs R37.50 per kilogram. The second package has the lower unit price.",
+              "action": "Choose two pack sizes and calculate each price per kilogram."
+            },
+            {
+              "title": "Use the amount you will actually consume",
+              "text": "A larger package may cost less per kilogram but ties up more cash. If you will not use it before it becomes unsuitable, the saved unit cost may not help you.",
+              "action": "Before choosing a bulk pack, write down how much you expect to use."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Which is cheaper per kilogram in the example?",
+              "options": [
+                "750 g at R30",
+                "2 kg at R75",
+                "They are equal"
+              ],
+              "answer": 1,
+              "explanation": "R75 divided by two equals R37.50 per kilogram, compared with R40."
+            },
+            {
+              "question": "Why might the smaller pack still make sense?",
+              "options": [
+                "Unit price is never useful",
+                "It might avoid waste or fit available cash",
+                "Larger packs are always worse"
+              ],
+              "answer": 1,
+              "explanation": "A lower unit price is only one factor in a practical purchasing decision."
+            }
+          ],
+          "scenario": {
+            "brief": "Simulation: You need rice for the next two weeks. Shop A offers 750 g for R30. Shop B offers 2 kg for R75. Your budget is R100 and you have other essentials to purchase.",
+            "evidence": [
+              "The larger pack costs R37.50 per kg.",
+              "The smaller pack costs R40 per kg, and leaves R70 of your budget."
+            ],
+            "question": "What is your first move?",
+            "plays": [
+              [
+                "Buy the larger pack",
+                "UNIT VALUE",
+                "You save R2.50 per kg but spend R75 now.",
+                "What will you check before paying?",
+                [
+                  [
+                    "Check storage and your remaining essentials",
+                    "The bulk saving makes sense only if you can use it and afford the other items."
+                  ],
+                  [
+                    "Ignore the rest of the shopping list",
+                    "The apparent saving may leave you without funds for something needed today."
+                  ]
+                ]
+              ],
+              [
+                "Buy the smaller pack",
+                "CASH FLOW",
+                "You preserve cash but pay slightly more per kg.",
+                "What matters for the next trip?",
+                [
+                  [
+                    "Check your likely consumption",
+                    "You can plan the next purchase using how much you actually need."
+                  ],
+                  [
+                    "Assume a small pack is always cheapest",
+                    "You may repeatedly miss sensible bulk discounts."
+                  ]
+                ]
+              ],
+              [
+                "Compare a third size and price",
+                "INFORMATION",
+                "Another pack could offer a better balance of cost and quantity.",
+                "How will you compare offers?",
+                [
+                  [
+                    "Convert all prices to rand per kg",
+                    "The comparison is consistent across package sizes."
+                  ],
+                  [
+                    "Compare package prices alone",
+                    "The lowest sticker price may hide a much higher cost per kg."
+                  ]
+                ]
+              ]
+            ],
+            "lesson": "Normalize the prices and then consider cash, storage and actual consumption."
+          }
+        },
+        {
+          "track": "health",
+          "slug": "make-social-connection-practical",
+          "title": "Build a connection you can count on",
+          "subtitle": "Supportive relationships matter to health, not just entertainment.",
+          "source": "CDC · Social Connection",
+          "sourceURL": "https://www.cdc.gov/social-connectedness/about/",
+          "ideas": [
+            {
+              "title": "Quality matters alongside quantity",
+              "text": "The CDC describes social connection as including the number, variety and quality of relationships. A reliable friend who can listen or help may offer something that a long contact list cannot.",
+              "action": "Think of one person you can reach out to for mutual support."
+            },
+            {
+              "title": "Use shared routines",
+              "text": "Regular community activities, such as a walking group or a hobby club, offer opportunities to build supportive relationships. Social connections are associated with better wellbeing and can help people cope with stress.",
+              "action": "Choose one enjoyable group activity you could attend regularly."
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What is part of social connection?",
+              "options": [
+                "Only the number of followers",
+                "The quality and purpose of relationships",
+                "Only attending large events"
+              ],
+              "answer": 1,
+              "explanation": "Social connection includes the structure and quality of relationships as well as their roles."
+            },
+            {
+              "question": "Which is a practical way to build connection?",
+              "options": [
+                "A regular shared activity you enjoy",
+                "Avoiding everyone who disagrees with you",
+                "Counting contacts without talking to anyone"
+              ],
+              "answer": 0,
+              "explanation": "Shared routines create opportunities for meaningful interactions."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
